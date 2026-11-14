@@ -52,16 +52,19 @@ Banks, insurers and real estate are left out, because these returns mean little 
 The screener reads it on every run:
 
 - **Eliminated** companies are never shown again.
-- **Survived** companies are listed separately and not checked again for 3 years (`RECHECK_YEARS`).
-- Everything else is on the **To check** list: never checked, a weak pass (too much couldn't be
-  checked), or a check older than 3 years.
+- **Survived** companies (every test was done on its full material and none eliminated them) are
+  listed separately and not checked again for 3 years (`RECHECK_YEARS`).
+- **Not proven** companies (nothing eliminated them, but some test lacked the material to clear them)
+  are listed separately and tried again after a year, when a new annual report is out.
+- Everything else is on the **To check** list: never checked, a check older than the limits above,
+  or a pass under the old method (before 14 Nov 2026, when "couldn't check" still counted as a pass).
 
 After a takeover, merger, new CEO or anything else that changes a company, send it back:
 
     python screener.py recheck BAHN-B.ST "Telenor takeover"
 
-The report (`reports/screen_<market>_<date>.html` and `.csv`) has two parts: **To check**
-and **Survived**. Give the "To check" list to the elimination check.
+The report (`reports/screen_<market>_<date>.html` and `.csv`) has three parts: **To check**,
+**Survived** and **Not proven**. Give the "To check" list to the elimination check.
 
 ## The weekly routine
 

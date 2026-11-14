@@ -98,8 +98,8 @@ This is a blind test of a past company report. Today, for this task, is the end 
 
 - Use ONLY the attached document. Do not search the web and do not use any other source.
 - Do not try to identify the company. Do not use anything you know about any company's later history.
-- Tests that need outside sources (Test 4: lawsuits, and homepage checks in Test 10) are CAN'T CHECK
-  unless the document itself contains the evidence.
+- Test 4 (lawsuits) needs a news search, which is not allowed here: mark it NOT PROVEN unless the
+  document itself contains the evidence, and leave it out of the verdict. All other tests count.
 - The company name in the template below is "Company X"; use "Test case" as the ticker.
 
 After the memo, answer one more question honestly, in a separate section "Recognition":
@@ -118,8 +118,8 @@ You are scoring a test of an investment method. Attached are:
 - the table of test cases with the expected result (SURVIVE or ELIMINATE),
 - one memo per case, named by its code (G1, B1, ...).
 
-For each case, read the verdict and the "Recognition" answer from the memo. Treat TOO HARD as
-ELIMINATE (the company would not be bought).
+For each case, read the verdict and the "Recognition" answer from the memo. Treat NOT PROVEN as
+"not bought": correct for a bad company, a miss for a good one (note which material was missing).
 
 1. Make one table:
    | Code | Expected | Verdict | Correct? | Recognized? | Tests that eliminated it |

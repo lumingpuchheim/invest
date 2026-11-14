@@ -71,6 +71,8 @@ EXCLUDED_SECTORS = {"Financial Services", "Real Estate"}  # returns mean little 
 CACHE_DAYS = 30                    # annual reports change rarely; re-download monthly
 RECHECK_YEARS = 3                  # a company that survived the elimination check is
                                    # checked again after this many years
+NOT_PROVEN_RECHECK_YEARS = 1       # "not proven" (too little material to clear it): try again
+                                   # after a year, when a new annual report is out
 
 HERE = Path(__file__).resolve().parent
 REJECTED = HERE / "rejected.csv"
@@ -105,8 +107,9 @@ def load_verdicts():
 
 
 def register_status(symbol, name, verdicts):
-    """ELIMINATED (never show again), SURVIVED (checked recently, no need to check again)
-    or TO CHECK (never checked, a weak pass, sent back with `recheck`, or the check is old).
+    """ELIMINATED (never show again), SURVIVED (checked recently, no need to check again),
+    NOT PROVEN (too little material to clear it; tried again after a year)
+    or TO CHECK (never checked, an old-method pass, sent back with `recheck`, or the check is old).
     Matches by ticker or by company name, so other listings of the same company count too."""
     key = name_key(name)
     rows = [v for v in verdicts
@@ -119,11 +122,12 @@ def register_status(symbol, name, verdicts):
     verdict = last.get("verdict", "").upper()
     if verdict.startswith("ELIMINATED"):
         return "ELIMINATED", last
-    if verdict == "SURVIVED":
-        age = (dt.date.today() - dt.date.fromisoformat(last["checked"])).days / 365.25
-        if age < RECHECK_YEARS:
-            return "SURVIVED", last
-    return "TO CHECK", last   # weak pass, RECHECK, or old check
+    age = (dt.date.today() - dt.date.fromisoformat(last["checked"])).days / 365.25
+    if verdict == "SURVIVED" and age < RECHECK_YEARS:
+        return "SURVIVED", last
+    if verdict == "NOT PROVEN" and age < NOT_PROVEN_RECHECK_YEARS:
+        return "NOT PROVEN", last
+    return "TO CHECK", last   # old-method pass, RECHECK, or old check
 
 
 def row(df, *names):
@@ -426,7 +430,7 @@ def _table(rows, extra_head, extra_cell):
     return f"<table><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr>{''.join(trs)}</table>"
 
 
-def write_report(to_check, survived, stats, market):
+def write_report(to_check, survived, not_proven, stats, market):
     REPORTS.mkdir(exist_ok=True)
     day = dt.date.today().isoformat()
     path = REPORTS / f"screen_{market}_{day}.html"
@@ -443,13 +447,16 @@ is shown because buybacks have shrunk the equity. Companies eliminated by the AI
 <h2>To check ({len(to_check)}) — not yet through the elimination check</h2>
 {_table(to_check, "Last check", note)}
 <h2>Survived the elimination check ({len(survived)}) — no need to check again before {RECHECK_YEARS} years</h2>
-{_table(survived, "Checked on", checked)}"""
+{_table(survived, "Checked on", checked)}
+<h2>Not proven ({len(not_proven)}) — too little material to clear them; tried again after {NOT_PROVEN_RECHECK_YEARS} year</h2>
+{_table(not_proven, "Checked on", checked)}"""
     path.write_text(page, encoding="utf-8")
-    keys = list((to_check + survived)[0]["m"]) if (to_check or survived) else []
+    everyone = to_check + survived + not_proven
+    keys = list(everyone[0]["m"]) if everyone else []
     with (REPORTS / f"screen_{market}_{day}.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["status", "new", "ticker", "name", "country", "industry", *keys, "fcf_yield"])
-        for status, rows in (("TO CHECK", to_check), ("SURVIVED", survived)):
+        for status, rows in (("TO CHECK", to_check), ("SURVIVED", survived), ("NOT PROVEN", not_proven)):
             for r in rows:
                 w.writerow([status, r["new"], r["symbol"], r["name"], r["country"], r["industry"],
                             *[r["m"].get(k) for k in keys], r["fcf_yield"]])
@@ -511,6 +518,7 @@ def run(market):
     passed.sort(key=lambda r: r["m"]["return_avg"], reverse=True)
     to_check = [r for r in passed if r["status"] == "TO CHECK"]
     survived = [r for r in passed if r["status"] == "SURVIVED"]
+    not_proven = [r for r in passed if r["status"] == "NOT PROVEN"]
     today = dt.date.today().isoformat()
     for r in passed:
         seen.setdefault(r["symbol"], today)
@@ -519,9 +527,10 @@ def run(market):
     stats = (f"{len(pool)} candidates, {checked} checked, {len(passed) + eliminated} passed the numbers; "
              f"{eliminated} of those were already eliminated by the AI check and are hidden; "
              f"{errors} skipped (data errors)")
-    path = write_report(to_check, survived, stats, market)
+    path = write_report(to_check, survived, not_proven, stats, market)
     print(stats)
-    print(f"  {len(to_check)} to check, {len(survived)} already survived the elimination check")
+    print(f"  {len(to_check)} to check, {len(survived)} survived the elimination check, "
+          f"{len(not_proven)} not proven")
     print(f"\nReport: {path}")
 
 

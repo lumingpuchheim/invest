@@ -9,14 +9,16 @@ Usage
 
 Where the reports come from
   - US companies (ticker without a suffix, e.g. ANET, INFY): found automatically on SEC EDGAR
-    (latest 10-K, or 20-F / 40-F for foreign companies). No link needed.
+    (latest 10-K, or 20-F / 40-F for foreign companies, plus the latest proxy statement DEF 14A,
+    which has the board biographies). No link needed.
   - Everyone else: the link in the "url" column of elimination/report_links.csv
     (Claude fills that file in before you run this).
 
 Output
   elimination/reports/<TICKER>/<TICKER>_<file>   the downloaded report (PDF or HTML)
   elimination/reports/<TICKER>/<TICKER>.txt      plain text with page markers, for the AI
-                                                 (<TICKER>_letter.txt for a separate shareholder letter)
+                                                 (<TICKER>_letter.txt: separate shareholder letter,
+                                                  <TICKER>_governance.txt: governance report / proxy)
   elimination/reports/manifest.csv              what was downloaded, or why it failed
 
 Needs: pip install pypdf  (only for turning PDFs into text)
@@ -40,6 +42,7 @@ SEC_USER_AGENT = "PUT YOUR NAME AND E-MAIL HERE"
 BROWSER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                  "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 SEC_FORMS = ("10-K", "20-F", "40-F")
+SEC_PROXY = ("DEF 14A",)
 
 HERE = Path(__file__).resolve().parent
 LINKS = HERE / "elimination" / "report_links.csv"
@@ -65,8 +68,8 @@ def is_us(ticker):
 _SEC_TICKERS = None
 
 
-def sec_latest_annual(ticker):
-    """URL of the latest 10-K / 20-F / 40-F main document on SEC EDGAR, or None."""
+def sec_latest_annual(ticker, forms=SEC_FORMS):
+    """URL of the latest filing of one of `forms` (default: 10-K / 20-F / 40-F) on SEC EDGAR."""
     global _SEC_TICKERS
     if "PUT YOUR" in SEC_USER_AGENT:
         raise RuntimeError("set SEC_USER_AGENT at the top of fetch_reports.py first")
@@ -81,7 +84,7 @@ def sec_latest_annual(ticker):
     recent = json.loads(raw)["filings"]["recent"]
     for form, acc, doc, rdate in zip(recent["form"], recent["accessionNumber"],
                                      recent["primaryDocument"], recent["reportDate"]):
-        if form in SEC_FORMS:
+        if form in forms:
             url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}"
             return url, f"{form} {rdate}"
     return None, None
@@ -160,14 +163,23 @@ def write_manifest(rows):
             w.writerow({k: r.get(k, "") for k in fields})
 
 
+def _kind(doc):
+    d = (doc or "").lower()
+    if "letter" in d:
+        return "_letter"
+    if any(w in d for w in ("governance", "proxy", "board")):
+        return "_governance"
+    return ""
+
+
 def fetch_one(link):
     t = link["ticker"].upper()
     url, source = (link.get("url") or "").strip(), (link.get("doc") or "").strip()
-    kind = "_letter" if "letter" in source.lower() else ""   # separate shareholder letter
+    kind = _kind(source)   # "", "_letter" or "_governance"
     rec = {"ticker": t + kind, "date": dt.date.today().isoformat()}
     try:
         if not url and is_us(t):
-            url, source = sec_latest_annual(t)
+            url, source = sec_latest_annual(t, SEC_PROXY if kind == "_governance" else SEC_FORMS)
             if not url:
                 return {**rec, "status": "FAILED: not found on SEC EDGAR"}
             data, ctype, final = get(url, SEC_USER_AGENT)
@@ -213,6 +225,10 @@ def main(argv):
                 [{"ticker": t} for t in wanted - known]
     if not links:
         print(f"Nothing to do: {LINKS.relative_to(HERE)} is empty or missing."); return
+    # US companies: also fetch the proxy statement (board biographies), unless a row already asks for it
+    for t in sorted({l["ticker"].upper() for l in links if is_us(l["ticker"])}):
+        if not any(l["ticker"].upper() == t and _kind(l.get("doc")) == "_governance" for l in links):
+            links.append({"ticker": t, "doc": "proxy statement"})
     results = []
     for i, link in enumerate(links, 1):
         r = fetch_one(link)
