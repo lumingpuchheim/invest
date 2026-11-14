@@ -9,8 +9,10 @@
     python screener.py run us       # only US (Nasdaq, NYSE, NYSE American; no over-the-counter stocks)
     python screener.py run hk       # only Hong Kong
 
-The first run downloads annual reports for several hundred companies and can take an hour or more (the US alone has many). Start with one market if you are in a hurry.
-After that, reports are cached for 30 days, so weekly runs take a few minutes.
+The first run downloads the annual figures of about 5,000 companies and takes a few hours
+(4 parallel downloads; `DOWNLOAD_WORKERS`). After that, each company's figures are kept in `cache/`
+until its next annual report is due (fiscal year end + 15 months), so weekly runs only download
+companies that are new to the list or have a new report out: usually a few minutes.
 The result opens as `reports/screen_<market>_<date>.html`. Companies marked **NEW** weren't on any earlier list.
 
 ## Rejecting a company

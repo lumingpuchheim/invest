@@ -20,6 +20,7 @@ import statistics
 import sys
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from io import StringIO
 from pathlib import Path
 
@@ -68,7 +69,11 @@ EUROPE_COUNTRIES = {
     "Portugal", "Sweden", "Denmark", "Norway", "Finland", "Iceland", "Poland", "Greece",
     "Cyprus", "Malta", "Czech Republic", "Hungary", "Liechtenstein", "Monaco"}
 EXCLUDED_SECTORS = {"Financial Services", "Real Estate"}  # returns mean little for banks/insurers
-CACHE_DAYS = 30                    # annual reports change rarely; re-download monthly
+# Speed: annual figures change once a year, so a company's downloaded data is kept until its
+# next annual report is due (fiscal year end + 15 months), then checked at most weekly.
+NEW_REPORT_AFTER_DAYS = 456        # ~15 months after the last fiscal year end
+RECHECK_MISSING_DAYS = 7           # how often to look again when the new report isn't out yet
+DOWNLOAD_WORKERS = 4               # parallel downloads from Yahoo (lower it if Yahoo blocks you)
 RECHECK_YEARS = 3                  # a company that survived the elimination check is
                                    # checked again after this many years
 NOT_PROVEN_RECHECK_YEARS = 1       # "not proven" (too little material to clear it): try again
@@ -186,6 +191,15 @@ def candidates(market):
 # -------------------------------------------- step 2: annual report metrics ---
 def metrics_from_statements(inc, bs, cf):
     """Pure function: turn yfinance annual statements into the numbers we judge on."""
+    # Line the three statements up on the same fiscal years (newest first), so year i means
+    # the same year everywhere even when one statement has an extra or missing column.
+    if inc is None or bs is None or inc.empty or bs.empty:
+        return None
+    cols = sorted(set(inc.columns) & set(bs.columns), reverse=True)
+    if not cols:
+        return None
+    inc, bs = inc[cols], bs[cols]
+    cf = cf.reindex(columns=cols) if cf is not None and not cf.empty else cf
     revenue = row(inc, "Total Revenue", "Operating Revenue")
     ebit = row(inc, "EBIT", "Operating Income")
     net_income = row(inc, "Net Income", "Net Income Common Stockholders")
@@ -208,7 +222,9 @@ def metrics_from_statements(inc, bs, cf):
         def g(s, default=None):
             return s[i] if s and i < len(s) and s[i] is not None else default
         rev, e = g(revenue), g(ebit)
-        if not rev or e is None:
+        # Skip a year with missing figures instead of treating blanks as zero
+        # (Yahoo often leaves the oldest year's balance sheet empty).
+        if not rev or e is None or g(equity) is None or g(net_income) is None:
             continue
         tax = g(tax_rate, 0.25)
         tax = min(max(tax, 0.0), 0.5)
@@ -302,16 +318,42 @@ def _df_from_json(txt):
     return None if not txt else pd.read_json(StringIO(txt), orient="split")
 
 
-def company_data(symbol, quote_name=""):
-    """Raw annual reports + company info for one ticker, cached on disk for CACHE_DAYS.
-    The raw reports are cached (not the results), so changing a formula needs no re-download."""
-    CACHE.mkdir(exist_ok=True)
+def _cache_fresh(c):
+    """Keep the cached data until the company's next annual report is due."""
+    if "inc" not in c:
+        return False                                   # old cache format
+    age = (dt.date.today() - dt.date.fromisoformat(c["date"])).days
+    if age < RECHECK_MISSING_DAYS:
+        return True
+    try:
+        newest = max(json.loads(c["inc"])["columns"])  # last fiscal year end, e.g. 2025-12-31
+        fye = dt.date.fromisoformat(str(newest)[:10])
+    except Exception:
+        return False                                   # no annual figures: try again
+    return dt.date.today() < fye + dt.timedelta(days=NEW_REPORT_AFTER_DAYS)
+
+
+def cached(symbol):
     f = CACHE / f"{symbol.replace('/', '_')}.json"
     if f.exists():
-        c = json.loads(f.read_text())
-        fresh = (dt.date.today() - dt.date.fromisoformat(c["date"])).days < CACHE_DAYS
-        if fresh and "inc" in c:
-            return c
+        try:
+            c = json.loads(f.read_text())
+            if _cache_fresh(c):
+                return c
+        except Exception:
+            pass
+    return None
+
+
+def company_data(symbol, quote_name=""):
+    """Raw annual reports + company info for one ticker, cached on disk until the next annual
+    report is due. The raw reports are cached (not the results), so changing a formula needs no
+    re-download."""
+    CACHE.mkdir(exist_ok=True)
+    f = CACHE / f"{symbol.replace('/', '_')}.json"
+    c = cached(symbol)
+    if c:
+        return c
     t = yf.Ticker(symbol)
     try:
         info = t.info or {}
@@ -481,12 +523,27 @@ def run(market):
     print("Step 2: checking several years of annual reports (first run is slow, then cached) ...")
     verdicts = load_verdicts()
     passed, checked, errors, eliminated = {}, 0, 0, 0
-    for i, (sym, q) in enumerate(pool.items(), 1):
-        print(f"  {i}/{len(pool)} {sym:<12}", end="\r")
+    data = {s: cached(s) for s in pool}
+    todo = [s for s, c in data.items() if c is None]
+    print(f"  {len(pool) - len(todo)} from the local cache, {len(todo)} to download")
+    if todo:
+        with ThreadPoolExecutor(max_workers=DOWNLOAD_WORKERS) as ex:
+            futs = {ex.submit(company_data, s, pool[s].get("longName") or pool[s].get("shortName") or ""): s
+                    for s in todo}
+            for i, fut in enumerate(as_completed(futs), 1):
+                print(f"  downloaded {i}/{len(todo)}", end="\r")
+                try:
+                    data[futs[fut]] = fut.result()
+                except Exception:   # network hiccup, Yahoo limit: skip this one, keep going
+                    pass
+        print()
+    for sym, q in pool.items():
         try:
-            c = company_data(sym, q.get("longName") or q.get("shortName") or "")
+            c = data.get(sym)
+            if c is None:
+                raise ValueError("no data")
             m = company_metrics(c)
-        except Exception:  # network hiccup, odd data: skip this one, keep going
+        except Exception:  # odd data: skip this one, keep going
             errors += 1
             continue
         checked += 1
