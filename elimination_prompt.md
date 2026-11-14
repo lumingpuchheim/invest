@@ -33,6 +33,9 @@ Plain, dull, factual writing is a good sign, not a bad one.
 
 ## Evidence rules
 
+- **This check is about language only.** Judge what management writes and how. Do not compute ratios
+  or compare figures yourself; the investor's screener checks the numbers.
+
 - **No quote, no finding.** Every finding must include the exact sentence, the document, and the page
   number or URL. If the text is not in English, give the original sentence and an English translation.
 - Use only what the documents say. Do not use what you know about how the company's story ended later.
@@ -74,14 +77,19 @@ choose it over the alternatives.
 - Does the letter celebrate the share price or "beating market expectations"?
 - **ELIMINATED** if the scoreboard clearly dominates and customers and products are barely mentioned.
 
-### Test 3 — Dishonest numbers
-*Material: the annual report's figures, including any adjusted-figure reconciliation, and the letter.*
-- Does the company steer readers to adjusted figures (EBITDA, EBITA, "adjusted", "underlying",
-  "non-GAAP") that leave out real costs, while hiding or downplaying the reported figures?
+### Test 3 — How the numbers are presented
+*Material: the shareholder letter and the text of the management report.*
+This is a language test. Do not do your own calculations: the figures themselves are checked by
+the investor's screener. Judge only how management writes about its numbers.
+- Does the letter steer readers to adjusted figures (EBITDA, EBITA, "adjusted", "underlying",
+  "non-GAAP") while leaving out or downplaying the reported ones?
 - Are key numbers suspiciously round ("over 10 million", "15% growth") where exact figures would be normal?
-- Does it report growth without saying whether that growth earns money?
-- **ELIMINATED** if adjusted figures are used to make a weak business look strong, or if growth is
-  presented with the economics left out.
+- Does it praise growth without saying whether that growth earns money?
+- Does it give a cause for a result (for example "efficiency gains") that the report's own text
+  contradicts or never supports?
+- **ELIMINATED** if the language is used to make results look better than the report itself describes
+  them, for example a letter that shows only the adjusted figure, or credits a cause the report's own
+  words contradict.
 
 ### Test 4 — Lawsuits against critics
 *Material: a news search (at least two searches). In historical tests this test is left out of the verdict.*

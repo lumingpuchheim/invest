@@ -33,7 +33,7 @@ fine sorting afterwards, so the screener only needs to throw out what clearly is
 | Return in the worst year | ≥ 8 % | not just one lucky year |
 | Operating margin | never a loss, swings ≤ 8 points | stable business |
 | Free cash flow | at most one negative year, ≥ 60 % of profit | profits are real cash |
-| Capex ÷ depreciation | ≤ 2 | not a capital-hungry business |
+| Capital spending ÷ operating cash flow | ≤ 30 % on average | the business doesn't eat its own cash |
 | Debt minus cash ÷ average free cash flow | ≤ 4 years | the company could repay its debt from its own cash |
 | New shares | ≤ 3 % a year | no heavy dilution |
 | Sales | shrinking at most 2 % a year | |
@@ -45,6 +45,15 @@ the debt is easy to repay. Years of free cash flow isn't distorted by buybacks.
 **When return on equity is distorted:** if equity is negative, or return on equity averages above
 100 %, buybacks have shrunk the equity. Then the screener uses return on capital instead
 (after-tax operating profit ÷ (equity + debt)), marked "(ROC)" in the report.
+
+**The "Check" column** marks figures to verify before trusting them. A return above 100 % is kept
+(it can be real, e.g. customers paying subscriptions upfront) but marked "check figures". For US
+companies, the screener also compares Yahoo's latest profit and equity with the company's own SEC
+filing and marks differences above 10 %. For that, put your name and e-mail into `SEC_USER_AGENT`
+at the top of `screener.py` (the SEC requires it; without it this comparison is skipped).
+There is no free equivalent for Europe and Hong Kong.
+
+The screener judges the figures; the elimination check judges only the language.
 
 Banks, insurers and real estate are left out, because these returns mean little for them.
 

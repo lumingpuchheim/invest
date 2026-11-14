@@ -11,10 +11,9 @@ where available, the separate shareholder letter (`_letter.txt`). Read them all.
 ## What to read
 
 1. The documents above. The annual report is long: read every part that matters for the tests —
-   the shareholder/CEO letter, the business description, the management report, the risk section,
-   any "adjusted"/"non-GAAP"/"alternative performance
-   measure" reconciliation, and the notes on related parties, acquisitions and debt.
-   You may skim the detailed financial tables and accounting notes.
+   the shareholder/CEO letter, the business description, the management report and the risk section.
+   You may skip the financial statements and accounting notes: this check is about language,
+   and the figures are checked by the screener.
 2. **Test 4 only:** at most 2 web searches for lawsuits, disputes with journalists, short sellers
    or regulators, and at most 2 fetches of news articles they turn up. No other web use.
 

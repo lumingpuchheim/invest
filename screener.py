@@ -52,11 +52,13 @@ MIN_RETURN_WORST = 0.08            # ...and no year below this
 ROE_DISTORTED_ABOVE = 1.0          # ROE above 100 % (or negative equity) usually means buybacks
                                    # have shrunk the equity; then return on capital is used:
                                    # after-tax operating profit / (equity + debt)
-MAX_RETURN_AVG = 1.0               # still above 100 % on that basis -> data error, left out
+CHECK_FIGURES_ABOVE = 1.0          # still above 100 % on that basis: kept, but marked "check figures"
+                                   # (can be real, e.g. prepaid subscriptions, or a data error)
 MAX_MARGIN_SWING = 0.08            # operating margin may not swing more than 8 points (std dev)
 MAX_NEGATIVE_FCF_YEARS = 1         # at most one year with negative free cash flow
 MIN_FCF_TO_PROFIT = 0.60           # profit must turn into cash (free cash flow / net income)
-MAX_CAPEX_TO_DEPRECIATION = 2.0    # not a capital-hungry business
+MAX_CAPEX_SHARE = 0.30             # capital spending may eat at most 30 % of the cash the business
+                                   # brings in (operating cash flow), on average
 # Debt: could the company repay it from its own cash? Debt minus cash, divided by average
 # yearly free cash flow. Unlike debt/equity, buybacks don't distort this.
 MAX_DEBT_YEARS_OF_FCF = 4.0        # repayable within 4 years of free cash flow
@@ -74,6 +76,12 @@ EXCLUDED_SECTORS = {"Financial Services", "Real Estate"}  # returns mean little 
 NEW_REPORT_AFTER_DAYS = 456        # ~15 months after the last fiscal year end
 RECHECK_MISSING_DAYS = 7           # how often to look again when the new report isn't out yet
 DOWNLOAD_WORKERS = 4               # parallel downloads from Yahoo (lower it if Yahoo blocks you)
+
+# US companies: Yahoo's profit and equity are compared with the official SEC filing.
+# The SEC asks every program to identify itself: put your name and e-mail here once,
+# e.g. "Ming Lu ming@example.com" (the same as in fetch_reports.py). Without it the check is skipped.
+SEC_USER_AGENT = "PUT YOUR NAME AND E-MAIL HERE"
+SEC_DIFF_LIMIT = 0.10              # mark the company when Yahoo and the SEC differ by more than 10 %
 RECHECK_YEARS = 3                  # a company that survived the elimination check is
                                    # checked again after this many years
 NOT_PROVEN_RECHECK_YEARS = 1       # "not proven" (too little material to clear it): try again
@@ -212,6 +220,7 @@ def metrics_from_statements(inc, bs, cf):
     shares = row(bs, "Ordinary Shares Number", "Share Issued")
     fcf = row(cf, "Free Cash Flow")
     capex = row(cf, "Capital Expenditure")
+    ocf = row(cf, "Operating Cash Flow", "Cash Flow From Continuing Operating Activities")
     dep = row(cf, "Depreciation And Amortization", "Depreciation Amortization Depletion")
 
     if not (revenue and ebit and equity):
@@ -242,6 +251,9 @@ def metrics_from_statements(inc, bs, cf):
             "ni": g(net_income),
             "capex": abs(g(capex, 0)),
             "dep": g(dep),
+            # operating cash flow; if missing, rebuild it as free cash flow + capital spending
+            "ocf": g(ocf) if g(ocf) is not None else (
+                g(fcf) + abs(g(capex, 0)) if g(fcf) is not None else None),
         })
     if len(years) < MIN_YEARS:
         return None
@@ -258,6 +270,9 @@ def metrics_from_statements(inc, bs, cf):
     ni_sum = sum(y["ni"] for y in years if y["ni"] is not None and y["fcf"] is not None)
     capex_sum = sum(y["capex"] for y in years if y["dep"])
     dep_sum = sum(y["dep"] for y in years if y["dep"])
+    ocf_years = [y for y in years if y["ocf"] is not None]
+    ocf_sum = sum(y["ocf"] for y in ocf_years)
+    capex_share = (sum(y["capex"] for y in ocf_years) / ocf_sum) if ocf_sum > 0 else None
     last = -1
     nd = (debt[last] if debt and debt[last] is not None else 0) - \
          (cash[last] if cash and cash[last] is not None else 0)
@@ -282,6 +297,7 @@ def metrics_from_statements(inc, bs, cf):
         "negative_fcf_years": sum(1 for v in fcfs if v <= 0) if fcfs else None,
         "fcf_to_profit": (fcf_sum / ni_sum) if ni_sum > 0 else None,
         "capex_to_dep": (capex_sum / dep_sum) if dep_sum > 0 else None,
+        "capex_share_ocf": capex_share,
         "net_debt_to_ebitda": (nd / eb) if eb and eb > 0 else (None if nd > 0 else -1.0),
         "share_growth": cagr(shares),
         "revenue_growth": cagr(revenue),
@@ -297,14 +313,13 @@ def fails(m):
         return ["capital not measurable"]
     why = []
     if m["return_avg"] < MIN_RETURN_AVG: why.append("return avg")
-    if m["return_avg"] > MAX_RETURN_AVG: why.append("return implausibly high")
     if m["return_min"] < MIN_RETURN_WORST: why.append("return bad year")
     if m["debt_years_fcf"] is None or m["debt_years_fcf"] > MAX_DEBT_YEARS_OF_FCF: why.append("debt")
     if m["min_margin"] <= 0: why.append("loss year")
     if m["margin_std"] > MAX_MARGIN_SWING: why.append("unstable margin")
     if m["negative_fcf_years"] is None or m["negative_fcf_years"] > MAX_NEGATIVE_FCF_YEARS: why.append("negative FCF years")
     if m["fcf_to_profit"] is None or m["fcf_to_profit"] < MIN_FCF_TO_PROFIT: why.append("weak cash conversion")
-    if m["capex_to_dep"] is not None and m["capex_to_dep"] > MAX_CAPEX_TO_DEPRECIATION: why.append("capital heavy")
+    if m["capex_share_ocf"] is None or m["capex_share_ocf"] > MAX_CAPEX_SHARE: why.append("capital heavy")
     if m["share_growth"] is not None and m["share_growth"] > MAX_SHARE_GROWTH: why.append("dilution")
     if m["revenue_growth"] is not None and m["revenue_growth"] < MIN_REVENUE_GROWTH: why.append("shrinking sales")
     return why
@@ -409,6 +424,100 @@ def dedupe(quotes):
     return {s: quotes[s] for s in best.values()}
 
 
+# ---------------------------------------------------------- SEC cross-check ---
+def _sec_get(url):
+    import gzip
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": SEC_USER_AGENT, "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = r.read()
+        if r.headers.get("Content-Encoding") == "gzip":
+            data = gzip.decompress(data)
+    time.sleep(0.15)                      # the SEC allows about 10 requests a second
+    return json.loads(data)
+
+
+def _sec_ciks():
+    f = CACHE / "_sec_tickers.json"
+    if f.exists() and (time.time() - f.stat().st_mtime) < 30 * 86400:
+        return json.loads(f.read_text())
+    raw = _sec_get("https://www.sec.gov/files/company_tickers.json")
+    m = {v["ticker"].upper(): int(v["cik_str"]) for v in raw.values()}
+    f.write_text(json.dumps(m))
+    return m
+
+
+def _sec_value(cik, concepts, fye, currency, duration):
+    """The value the company itself filed for fiscal year end `fye` (annual filings only)."""
+    for taxonomy, concept in concepts:
+        try:
+            raw = _sec_get(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/{taxonomy}/{concept}.json")
+        except Exception:
+            continue                      # concept not filed under this name: try the next one
+        units = raw.get("units", {})
+        entries = units.get(currency) or next(iter(units.values()), [])
+        best = None
+        for e in entries:
+            if e.get("form", "").split("/")[0] not in ("10-K", "20-F", "40-F"):
+                continue
+            end = dt.date.fromisoformat(e["end"])
+            if abs((end - fye).days) > 7:
+                continue
+            if duration:                  # profit: must cover about one year
+                if "start" not in e or not 340 <= (end - dt.date.fromisoformat(e["start"])).days <= 380:
+                    continue
+            if best is None or e.get("filed", "") > best.get("filed", ""):
+                best = e
+        if best:
+            return float(best["val"])
+    return None
+
+
+def sec_check(rows):
+    """Mark US companies whose Yahoo profit or equity differs from their own SEC filing."""
+    us = [r for r in rows if r.get("market") == "us"]
+    if not us:
+        return
+    if "PUT YOUR" in SEC_USER_AGENT:
+        print("  SEC check skipped: set SEC_USER_AGENT at the top of screener.py")
+        return
+    try:
+        ciks = _sec_ciks()
+    except Exception as e:
+        print(f"  SEC check skipped: {e}")
+        return
+    print(f"  comparing {len(us)} US companies with their SEC filings ...")
+    for i, r in enumerate(us, 1):
+        print(f"  SEC {i}/{len(us)}", end="\r")
+        c = r.pop("cache")
+        cik = ciks.get(r["symbol"].upper().replace("-", "."), ciks.get(r["symbol"].upper()))
+        if not cik:
+            continue
+        f = CACHE / f"{r['symbol']}.sec.json"
+        try:
+            inc, bs = _df_from_json(c["inc"]), _df_from_json(c["bs"])
+            cols = sorted(set(inc.columns) & set(bs.columns), reverse=True)
+            fye = cols[0].date()
+            y_ni = row(inc[cols], "Net Income", "Net Income Common Stockholders")[-1]
+            y_eq = row(bs[cols], "Stockholders Equity", "Common Stock Equity")[-1]
+            cur = c.get("financial_currency") or "USD"
+            saved = json.loads(f.read_text()) if f.exists() else {}
+            if saved.get("fye") != str(fye):
+                saved = {"fye": str(fye),
+                         "ni": _sec_value(cik, [("us-gaap", "NetIncomeLoss"), ("ifrs-full", "ProfitLossAttributableToOwnersOfParent"), ("ifrs-full", "ProfitLoss")], fye, cur, True),
+                         "eq": _sec_value(cik, [("us-gaap", "StockholdersEquity"), ("ifrs-full", "EquityAttributableToOwnersOfParent"), ("ifrs-full", "Equity")], fye, cur, False)}
+                f.write_text(json.dumps(saved))
+        except Exception:
+            continue
+        notes = []
+        for label, y, s_ in (("profit", y_ni, saved.get("ni")), ("equity", y_eq, saved.get("eq"))):
+            if y is not None and s_ is not None and abs(y - s_) > SEC_DIFF_LIMIT * max(abs(s_), 1):
+                notes.append(f"{label}: Yahoo {y / 1e6:,.0f}m vs SEC {s_ / 1e6:,.0f}m")
+        if notes:
+            r["check"] = "; ".join(filter(None, [r["check"], "SEC differs: " + ", ".join(notes)]))
+    print()
+
+
 # ------------------------------------------------------------------- report ---
 _FX = {}
 
@@ -451,8 +560,8 @@ def market_cap_in(quote, fin_currency):
 
 def _table(rows, extra_head, extra_cell):
     head = ["", "Ticker", "Company", "Country", "Industry", "Return avg", "Return worst",
-            "Op. margin", "FCF / profit", "Capex / depr.", "Debt (years of FCF)",
-            "Shares / yr", "Sales / yr", "FCF yield", extra_head]
+            "Op. margin", "FCF / profit", "Capex / op. cash", "Debt (years of FCF)",
+            "Shares / yr", "Sales / yr", "FCF yield", "Check", extra_head]
     trs = []
     for r in rows:
         m = r["m"]
@@ -464,9 +573,10 @@ def _table(rows, extra_head, extra_cell):
             f'<span title="{html.escape(r["summary"])}">{html.escape(r["name"])}</span>',
             html.escape(r["country"] or ""), html.escape(r["industry"] or ""),
             fmt(m["return_avg"], True) + basis, fmt(m["return_min"], True), fmt(m["margin_avg"], True),
-            fmt(m["fcf_to_profit"], True, 0), fmt(m["capex_to_dep"]),
+            fmt(m["fcf_to_profit"], True, 0), fmt(m["capex_share_ocf"], True, 0),
             "net cash" if dy == 0 else fmt(dy), fmt(m["share_growth"], True),
-            fmt(m["revenue_growth"], True), fmt(r["fcf_yield"], True), extra_cell(r),
+            fmt(m["revenue_growth"], True), fmt(r["fcf_yield"], True),
+            f'<span style="color:#b00">{html.escape(r["check"])}</span>', extra_cell(r),
         ]
         trs.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
     return f"<table><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr>{''.join(trs)}</table>"
@@ -485,7 +595,8 @@ td:nth-child(-n+5),th:nth-child(-n+5){{text-align:left}}td:first-child{{color:#c
 th{{background:#f4f4f4;position:sticky;top:0}}p{{color:#555;max-width:900px}}</style>
 <h1>Buffett-style screen ({market}) — {day}</h1>
 <p>{stats}. Hover a company name for its business description. "(ROC)" = return on capital
-is shown because buybacks have shrunk the equity. Companies eliminated by the AI check are not shown.</p>
+is shown because buybacks have shrunk the equity. "Check": figures to verify before trusting them
+(a return above 100 %, or, for US companies, Yahoo's profit or equity differing from the SEC filing). Companies eliminated by the AI check are not shown.</p>
 <h2>To check ({len(to_check)}) — not yet through the elimination check</h2>
 {_table(to_check, "Last check", note)}
 <h2>Survived the elimination check ({len(survived)}) — no need to check again before {RECHECK_YEARS} years</h2>
@@ -497,11 +608,11 @@ is shown because buybacks have shrunk the equity. Companies eliminated by the AI
     keys = list(everyone[0]["m"]) if everyone else []
     with (REPORTS / f"screen_{market}_{day}.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["status", "new", "ticker", "name", "country", "industry", *keys, "fcf_yield"])
+        w.writerow(["status", "new", "ticker", "name", "country", "industry", *keys, "fcf_yield", "check"])
         for status, rows in (("TO CHECK", to_check), ("SURVIVED", survived), ("NOT PROVEN", not_proven)):
             for r in rows:
                 w.writerow([status, r["new"], r["symbol"], r["name"], r["country"], r["industry"],
-                            *[r["m"].get(k) for k in keys], r["fcf_yield"]])
+                            *[r["m"].get(k) for k in keys], r["fcf_yield"], r["check"]])
     return path
 
 
@@ -564,6 +675,9 @@ def run(market):
             "symbol": sym, "name": name, "status": status, "verdict_row": vrow,
             "country": c["country"], "industry": c["industry"], "summary": c["summary"],
             "m": m, "fcf_yield": fy, "new": sym not in seen, "liq": liquidity(q),
+            "check": "check figures: return above 100 %" if m["return_avg"] > CHECK_FIGURES_ABOVE else "",
+            "market": q.get("_market"),
+            "cache": c,
         }
         # second duplicate check: identical annual reports = same company
         other = passed.get(m["fingerprint"])
@@ -571,6 +685,7 @@ def run(market):
             passed[m["fingerprint"]] = r
     print()
     passed = list(passed.values())
+    sec_check(passed)
 
     passed.sort(key=lambda r: r["m"]["return_avg"], reverse=True)
     to_check = [r for r in passed if r["status"] == "TO CHECK"]
