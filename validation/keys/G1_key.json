@@ -1,0 +1,1762 @@
+{
+ "year0": 2010,
+ "replacements": [
+  [
+   "Burlington Northern Santa Fe Corporation",
+   "Subsidiary O"
+  ],
+  [
+   "United States Liability Insurance Group",
+   "Subsidiary J"
+  ],
+  [
+   "New York Stock\nExchange Composite List",
+   "[removed]"
+  ],
+  [
+   "New York Stock Exchange Composite List",
+   "[removed]"
+  ],
+  [
+   "Berkshire Hathaway Homestate Companies",
+   "Subsidiary B"
+  ],
+  [
+   "Berkshire Hathaway Credit Corporation",
+   "Subsidiary C"
+  ],
+  [
+   "Berkshire Hathaway Reinsurance Group",
+   "Subsidiary A"
+  ],
+  [
+   "Kern River Gas Transmission Company",
+   "Subsidiary T"
+  ],
+  [
+   "MidAmerican Energy Holdings Company",
+   "Subsidiary P"
+  ],
+  [
+   "Government Employees Insurance Co.",
+   "Subsidiary E"
+  ],
+  [
+   "United Consumer Financial Services",
+   "Subsidiary BZ"
+  ],
+  [
+   "wellsfargo.com/shareownerservices",
+   "[removed]"
+  ],
+  [
+   "Bill and Melinda Gates Foundation",
+   "Company 36"
+  ],
+  [
+   "U.S. Liability Insurance Company",
+   "Subsidiary J"
+  ],
+  [
+   "National Indemnity Primary Group",
+   "Subsidiary G"
+  ],
+  [
+   "Central States Indemnity Company",
+   "Subsidiary K"
+  ],
+  [
+   "Northern and Yorkshire Electric",
+   "Subsidiary Q"
+  ],
+  [
+   "Allen and Company Incorporated",
+   "Company 41"
+  ],
+  [
+   "R. C. Willey Home Furnishings",
+   "Subsidiary AU"
+  ],
+  [
+   "Burlington Northern Santa Fe",
+   "Subsidiary O"
+  ],
+  [
+   "Iscar Metalworking Companies",
+   "Subsidiary BJ"
+  ],
+  [
+   "The Procter & Gamble Company",
+   "Company 12"
+  ],
+  [
+   "Other Scott Fetzer Companies",
+   "Subsidiary BC"
+  ],
+  [
+   "R.C. Willey Home Furnishings",
+   "Subsidiary AU"
+  ],
+  [
+   "BERKSHIRE HA THA W A Y INC.",
+   "Company X"
+  ],
+  [
+   "MidAmerican Energy Holdings",
+   "Subsidiary P"
+  ],
+  [
+   "BerkshireQuestions@cnbc.com",
+   "[removed]"
+  ],
+  [
+   "National Indemnity Company",
+   "Subsidiary G"
+  ],
+  [
+   "Munger, Tolles & Olson LLP",
+   "Company 3"
+  ],
+  [
+   "FlightSafety International",
+   "Subsidiary AR"
+  ],
+  [
+   "MidAmerican Energy Company",
+   "Subsidiary P"
+  ],
+  [
+   "Medical Protective Company",
+   "Subsidiary H"
+  ],
+  [
+   "Cypress Insurance Company",
+   "Subsidiary M"
+  ],
+  [
+   "Precision Steel Warehouse",
+   "Subsidiary BU"
+  ],
+  [
+   "www.berkshirehathaway.com",
+   "[removed]"
+  ],
+  [
+   "International Dairy Queen",
+   "Subsidiary BF"
+  ],
+  [
+   "Woodstock for Capitalism",
+   "Event 1"
+  ],
+  [
+   "Horizon Wine and Spirits",
+   "Subsidiary AD"
+  ],
+  [
+   "Helzberg\u2019s Diamond Shops",
+   "Subsidiary AY"
+  ],
+  [
+   "American Express Company",
+   "Company 4"
+  ],
+  [
+   "Central States Indemnity",
+   "Subsidiary K"
+  ],
+  [
+   "Poor Charlie\u2019s Almanack",
+   "Product 3"
+  ],
+  [
+   "Berkshire Hathaway Inc.",
+   "Company X"
+  ],
+  [
+   "HomeServices of America",
+   "Subsidiary V"
+  ],
+  [
+   "cloomis@fortunemail.com",
+   "[removed]"
+  ],
+  [
+   "BERKSHIRE HATHAWAY INC.",
+   "Company X"
+  ],
+  [
+   "New York Stock Exchange",
+   "[removed]"
+  ],
+  [
+   "Peter Kiewit Sons\u2019 Inc.",
+   "Company 44"
+  ],
+  [
+   "First Manhattan Company",
+   "Company 39"
+  ],
+  [
+   "Cleveland Wood Products",
+   "Subsidiary BT"
+  ],
+  [
+   "First Manhattan\nCompany",
+   "Company 39"
+  ],
+  [
+   "Nebraska Furniture Mart",
+   "Subsidiary AT"
+  ],
+  [
+   "Fruit of the Loom, Inc.",
+   "Subsidiary AK"
+  ],
+  [
+   "John Kenneth Galbraith",
+   "Person 37"
+  ],
+  [
+   "Level 3 Communications",
+   "Company 43"
+  ],
+  [
+   "CORT Business Services",
+   "Subsidiary AA"
+  ],
+  [
+   "H. H. Brown Shoe Group",
+   "Subsidiary AP"
+  ],
+  [
+   "Wells Fargo Bank, N.A.",
+   "Company 17"
+  ],
+  [
+   "Helzberg Diamond Shops",
+   "Subsidiary AY"
+  ],
+  [
+   "Deloitte & Touche LLP",
+   "the auditor"
+  ],
+  [
+   "Wells Fargo & Company",
+   "Company 17"
+  ],
+  [
+   "Kansas Bankers Surety",
+   "Subsidiary L"
+  ],
+  [
+   "The Coca-Cola Company",
+   "Company 6"
+  ],
+  [
+   "Wal-Mart Stores, Inc.",
+   "Company 16"
+  ],
+  [
+   "Yorkshire Electricity",
+   "Subsidiary Q"
+  ],
+  [
+   "Deloitte &\nTouche LLP",
+   "the auditor"
+  ],
+  [
+   "Wesco Financial Corp.",
+   "Subsidiary CB"
+  ],
+  [
+   "H.H. Brown Shoe Group",
+   "Subsidiary AP"
+  ],
+  [
+   "Northern Natural Gas",
+   "Subsidiary U"
+  ],
+  [
+   "Acme Building Brands",
+   "Subsidiary AI"
+  ],
+  [
+   "Applied Underwriters",
+   "Subsidiary I"
+  ],
+  [
+   "Rocky Mountain Power",
+   "Subsidiary S"
+  ],
+  [
+   "Who\u2019s Who in America",
+   "Company 45"
+  ],
+  [
+   "WILLIAM H. GATES III",
+   "Director 4"
+  ],
+  [
+   "Carefree of Colorado",
+   "Subsidiary BR"
+  ],
+  [
+   "arsorkin@nytimes.com",
+   "[removed]"
+  ],
+  [
+   "Empire Distributors",
+   "Subsidiary AC"
+  ],
+  [
+   "Western Enterprises",
+   "Subsidiary CC"
+  ],
+  [
+   "\u201cBerkshire Weekend\u201d",
+   "Event 2"
+  ],
+  [
+   "Wayne Water Systems",
+   "Subsidiary CA"
+  ],
+  [
+   "Personal for Warren",
+   "the Chairman"
+  ],
+  [
+   "Fechheimer Brothers",
+   "Subsidiary AO"
+  ],
+  [
+   "Ben Bridge Jeweler",
+   "Subsidiary AZ"
+  ],
+  [
+   "Berkshire Hathaway",
+   "Company X"
+  ],
+  [
+   "MidAmerican Energy",
+   "Subsidiary P"
+  ],
+  [
+   "FORREST N. KRUTTER",
+   "the Secretary"
+  ],
+  [
+   "Capital Cities/ABC",
+   "Company 42"
+  ],
+  [
+   "Jordan\u2019s Furniture",
+   "Subsidiary AW"
+  ],
+  [
+   "Capital\nCities/ABC",
+   "Company 42"
+  ],
+  [
+   "DAVID S. GOTTESMAN",
+   "Director 5"
+  ],
+  [
+   "3555 Farnam Street",
+   "City A"
+  ],
+  [
+   "Medical Protective",
+   "Subsidiary H"
+  ],
+  [
+   "Andrew Ross Sorkin",
+   "Person 31"
+  ],
+  [
+   "BERKSHIRE HATHAWAY",
+   "Company X"
+  ],
+  [
+   "Vanity Fair Brands",
+   "Subsidiary AM"
+  ],
+  [
+   "The New York Times",
+   "Company 30"
+  ],
+  [
+   "Charles T. Munger",
+   "the Vice Chairman"
+  ],
+  [
+   "WARREN E. BUFFETT",
+   "the Chairman"
+  ],
+  [
+   "BYD Company, Ltd.",
+   "Company 5"
+  ],
+  [
+   "Northern Electric",
+   "Subsidiary Q"
+  ],
+  [
+   "Winston Churchill",
+   "Person 36"
+  ],
+  [
+   "Warren E. Buffett",
+   "the Chairman"
+  ],
+  [
+   "Pacific Northwest",
+   "Region Q"
+  ],
+  [
+   "Montgomery Ward\u2019s",
+   "Company 22"
+  ],
+  [
+   "WALTER SCOTT, JR.",
+   "Director 10"
+  ],
+  [
+   "The Pampered Chef",
+   "Subsidiary BG"
+  ],
+  [
+   "CHARLES T. MUNGER",
+   "the Vice Chairman"
+  ],
+  [
+   "Johnson & Johnson",
+   "Company 8"
+  ],
+  [
+   "Dodge and Pacific",
+   "City S"
+  ],
+  [
+   "DANIEL J. JAKSICH",
+   "the Controller"
+  ],
+  [
+   "Fruit of the Loom",
+   "Subsidiary AK"
+  ],
+  [
+   "Montgomery\nWard\u2019s",
+   "Company 22"
+  ],
+  [
+   "HOWARD G. BUFFETT",
+   "Director 1"
+  ],
+  [
+   "Campbell Hausfeld",
+   "Subsidiary BQ"
+  ],
+  [
+   "CTB International",
+   "Subsidiary BE"
+  ],
+  [
+   "Borsheims Jewelry",
+   "Subsidiary AX"
+  ],
+  [
+   "The Buffalo News",
+   "Subsidiary BA"
+  ],
+  [
+   "THOMAS S. MURPHY",
+   "Director 8"
+  ],
+  [
+   "Elliott Aviation",
+   "Company 32"
+  ],
+  [
+   "STEPHEN B. BURKE",
+   "Director 2"
+  ],
+  [
+   "DONALD R. KEOUGH",
+   "Director 7"
+  ],
+  [
+   "Northern Natural",
+   "Subsidiary U"
+  ],
+  [
+   "Kraft Foods Inc.",
+   "Company 9"
+  ],
+  [
+   "Gates Foundation",
+   "Company 36"
+  ],
+  [
+   "REBECCA K. AMICK",
+   "the Director of Internal Auditing"
+  ],
+  [
+   "The Marmon Group",
+   "Subsidiary AE"
+  ],
+  [
+   "CHARLOTTE GUYMAN",
+   "Director 6"
+  ],
+  [
+   "American Express",
+   "Company 4"
+  ],
+  [
+   "General Electric",
+   "Company 20"
+  ],
+  [
+   "Lorimer Davidson",
+   "Person 1"
+  ],
+  [
+   "Eitan Wertheimer",
+   "Person 15"
+  ],
+  [
+   "Shaw Industries",
+   "Subsidiary AF"
+  ],
+  [
+   "P. O. Box 64854",
+   "[removed]"
+  ],
+  [
+   "MARC D. HAMBURG",
+   "the CFO"
+  ],
+  [
+   "SUSAN L. DECKER",
+   "Director 3"
+  ],
+  [
+   "MARK D. MILLARD",
+   "Officer 2"
+  ],
+  [
+   "Sears Roebuck\u2019s",
+   "Company 21"
+  ],
+  [
+   "Montgomery Ward",
+   "Company 22"
+  ],
+  [
+   "RONALD L. OLSON",
+   "Director 9"
+  ],
+  [
+   "First Manhattan",
+   "Company 39"
+  ],
+  [
+   "Buffett family",
+   "the Chairman\u2019s family"
+  ],
+  [
+   "SHARON L. HECK",
+   "Officer 1"
+  ],
+  [
+   "Richline Group",
+   "Subsidiary BL"
+  ],
+  [
+   "1-877-602-7411",
+   "[removed]"
+  ],
+  [
+   "Benjamin Moore",
+   "Subsidiary AG"
+  ],
+  [
+   "Kern River Gas",
+   "Subsidiary T"
+  ],
+  [
+   "North Carolina",
+   "Region L"
+  ],
+  [
+   "Johns Manville",
+   "Subsidiary AH"
+  ],
+  [
+   "1-800-847-7536",
+   "[removed]"
+  ],
+  [
+   "McLane Company",
+   "Subsidiary AB"
+  ],
+  [
+   "Charlie Munger",
+   "the Vice Chairman"
+  ],
+  [
+   "ConocoPhillips",
+   "Company 7"
+  ],
+  [
+   "Douglas/Quikut",
+   "Subsidiary BV"
+  ],
+  [
+   "BH Reinsurance",
+   "Subsidiary A"
+  ],
+  [
+   "Star Furniture",
+   "Subsidiary AV"
+  ],
+  [
+   "Carol Pedersen",
+   "Person 23"
+  ],
+  [
+   "Vic Mancinelli",
+   "Person 8"
+  ],
+  [
+   "Grady Rosier\u2019s",
+   "Person 13"
+  ],
+  [
+   "Sanofi-Aventis",
+   "Company 13"
+  ],
+  [
+   "Goldman Sachs",
+   "Company 19"
+  ],
+  [
+   "See\u2019s Candies",
+   "Subsidiary BB"
+  ],
+  [
+   "Clayton Homes",
+   "Subsidiary Y"
+  ],
+  [
+   "Patrick Wolff",
+   "Person 25"
+  ],
+  [
+   "Business Wire",
+   "Subsidiary BI"
+  ],
+  [
+   "Justin Brands",
+   "Subsidiary AQ"
+  ],
+  [
+   "Farnam Street",
+   "City A"
+  ],
+  [
+   "Sears Roebuck",
+   "Company 21"
+  ],
+  [
+   "Sharon Osberg",
+   "Person 28"
+  ],
+  [
+   "www.GEICO.com",
+   "[removed]"
+  ],
+  [
+   "Susan Jacques",
+   "Person 24"
+  ],
+  [
+   "J.C. Penney\u2019s",
+   "Company 35"
+  ],
+  [
+   "MidAmerican\u2019s",
+   "Subsidiary P"
+  ],
+  [
+   "Sharon\nOsberg",
+   "Person 28"
+  ],
+  [
+   "Buffett Farms",
+   "Company 2"
+  ],
+  [
+   "Danny\nGoldman",
+   "Person 17"
+  ],
+  [
+   "Pacific Power",
+   "Subsidiary R"
+  ],
+  [
+   "Danny Goldman",
+   "Person 17"
+  ],
+  [
+   "FlightSafety",
+   "Subsidiary AR"
+  ],
+  [
+   "800-799-6634",
+   "[removed]"
+  ],
+  [
+   "72 nd Street",
+   "City R"
+  ],
+  [
+   "St. Paul, MN",
+   "City F"
+  ],
+  [
+   "Scott Fetzer",
+   "Subsidiary BC"
+  ],
+  [
+   "Frank Rooney",
+   "Person 10"
+  ],
+  [
+   "Paul Andrews",
+   "Person 6"
+  ],
+  [
+   "Carrie Kizer",
+   "Person 22"
+  ],
+  [
+   "Methuselah\u2019s",
+   "Person 43"
+  ],
+  [
+   "402-551-3733",
+   "[removed]"
+  ],
+  [
+   "Qwest Center",
+   "Company 31"
+  ],
+  [
+   "402-342-9038",
+   "[removed]"
+  ],
+  [
+   "Boat America",
+   "Subsidiary N"
+  ],
+  [
+   "Dave Sokol\u2019s",
+   "Person 11"
+  ],
+  [
+   "Forest River",
+   "Subsidiary BH"
+  ],
+  [
+   "Frank\nRooney",
+   "Person 10"
+  ],
+  [
+   "General Re\u2019s",
+   "Subsidiary F"
+  ],
+  [
+   "Tad Montross",
+   "Person 5"
+  ],
+  [
+   "HomeServices",
+   "Subsidiary V"
+  ],
+  [
+   "Grady Rosier",
+   "Person 13"
+  ],
+  [
+   "Jacob Harpaz",
+   "Person 16"
+  ],
+  [
+   "NBCUniversal",
+   "Company 37"
+  ],
+  [
+   "Carol Loomis",
+   "Person 29"
+  ],
+  [
+   "elephant gun",
+   "[removed]"
+  ],
+  [
+   "U.S. Bancorp",
+   "Company 15"
+  ],
+  [
+   "Blizzards \u00ae",
+   "Product 1"
+  ],
+  [
+   "Becky Quick",
+   "Person 30"
+  ],
+  [
+   "Kansas City",
+   "City D"
+  ],
+  [
+   "David Sokol",
+   "Person 11"
+  ],
+  [
+   "Norman Beck",
+   "Person 26"
+  ],
+  [
+   "Tony Nicely",
+   "Person 3"
+  ],
+  [
+   "Lou Simpson",
+   "Person 20"
+  ],
+  [
+   "H. H. Brown",
+   "Subsidiary AP"
+  ],
+  [
+   "MidAmerican",
+   "Subsidiary P"
+  ],
+  [
+   "Wells Fargo",
+   "Company 17"
+  ],
+  [
+   "Berkshire\u2019s",
+   "Company X"
+  ],
+  [
+   "UW Medicine",
+   "Company 40"
+  ],
+  [
+   "Ray DeVoe\u2019s",
+   "Person 38"
+  ],
+  [
+   "Freddie Mac",
+   "Company 23"
+  ],
+  [
+   "Yahoo! Inc.",
+   "Company 38"
+  ],
+  [
+   "Vanity Fair",
+   "Subsidiary AM"
+  ],
+  [
+   "Mr. Buffett",
+   "the Chairman"
+  ],
+  [
+   "Larson-Juhl",
+   "Subsidiary BD"
+  ],
+  [
+   "Dairy Queen",
+   "Subsidiary BF"
+  ],
+  [
+   "Mr. Munger",
+   "the Vice Chairman"
+  ],
+  [
+   "Fannie Mae",
+   "Company 24"
+  ],
+  [
+   "Uncle Fred",
+   "Person 32"
+  ],
+  [
+   "Pete Liegl",
+   "Person 7"
+  ],
+  [
+   "State\nFarm",
+   "Competitor 1"
+  ],
+  [
+   "World Book",
+   "Subsidiary CD"
+  ],
+  [
+   "Jim Issler",
+   "Person 9"
+  ],
+  [
+   "Todd Combs",
+   "Person 21"
+  ],
+  [
+   "Acme Brick",
+   "Subsidiary AI"
+  ],
+  [
+   "BH Finance",
+   "Subsidiary D"
+  ],
+  [
+   "Merschmans",
+   "Person 40"
+  ],
+  [
+   "Frank Ptak",
+   "Person 12"
+  ],
+  [
+   "Ben Graham",
+   "Person 2"
+  ],
+  [
+   "Aunt Alice",
+   "Person 33"
+  ],
+  [
+   "PacifiCorp",
+   "Subsidiary W"
+  ],
+  [
+   "General Re",
+   "Subsidiary F"
+  ],
+  [
+   "MiTek Inc.",
+   "Subsidiary AJ"
+  ],
+  [
+   "Bob Hamman",
+   "Person 27"
+  ],
+  [
+   "Fechheimer",
+   "Subsidiary AO"
+  ],
+  [
+   "Born brand",
+   "Brand 1"
+  ],
+  [
+   "Borsheims\u2019",
+   "Subsidiary AX"
+  ],
+  [
+   "55164-0854",
+   "[removed]"
+  ],
+  [
+   "Kern River",
+   "Subsidiary T"
+  ],
+  [
+   "David Kahn",
+   "Person 14"
+  ],
+  [
+   "Sam Walton",
+   "Person 35"
+  ],
+  [
+   "Washington",
+   "City C"
+  ],
+  [
+   "State Farm",
+   "Competitor 1"
+  ],
+  [
+   "Berkshire",
+   "Company X"
+  ],
+  [
+   "Ajit Jain",
+   "Person 4"
+  ],
+  [
+   "Matt Rose",
+   "Person 18"
+  ],
+  [
+   "BERKSHIRE",
+   "Company X"
+  ],
+  [
+   "Tennessee",
+   "Region M"
+  ],
+  [
+   "CalEnergy",
+   "Subsidiary X"
+  ],
+  [
+   "Greg Abel",
+   "Person 19"
+  ],
+  [
+   "Borsheims",
+   "Subsidiary AX"
+  ],
+  [
+   "TTI, Inc.",
+   "Subsidiary BK"
+  ],
+  [
+   "Tesco plc",
+   "Company 14"
+  ],
+  [
+   "Ray DeVoe",
+   "Person 38"
+  ],
+  [
+   "Blizzards",
+   "Product 1"
+  ],
+  [
+   "Piccolo\u2019s",
+   "Company 34"
+  ],
+  [
+   "Northland",
+   "Subsidiary BS"
+  ],
+  [
+   "Coca-Cola",
+   "Company 6"
+  ],
+  [
+   "Charlie\u2019s",
+   "the Vice Chairman"
+  ],
+  [
+   "Munich Re",
+   "Company 10"
+  ],
+  [
+   "Columbia",
+   "Company 47"
+  ],
+  [
+   "Deloitte",
+   "the auditor"
+  ],
+  [
+   "Altaquip",
+   "Subsidiary BP"
+  ],
+  [
+   "Swiss Re",
+   "Company 18"
+  ],
+  [
+   "Blumkins",
+   "Person 39"
+  ],
+  [
+   "NetJets\u2019",
+   "Subsidiary AS"
+  ],
+  [
+   "Bookworm",
+   "Company 46"
+  ],
+  [
+   "BoatU.S.",
+   "Subsidiary N"
+  ],
+  [
+   "Pritzker",
+   "Person 41"
+  ],
+  [
+   "Kingston",
+   "Subsidiary BM"
+  ],
+  [
+   "St. Paul",
+   "City F"
+  ],
+  [
+   "Nebraska",
+   "Region G"
+  ],
+  [
+   "Equitas",
+   "Company 26"
+  ],
+  [
+   "Buffett",
+   "the Chairman"
+  ],
+  [
+   "NetJets",
+   "Subsidiary AS"
+  ],
+  [
+   "Wyoming",
+   "Region I"
+  ],
+  [
+   "GEICO\u2019s",
+   "Subsidiary E"
+  ],
+  [
+   "Charlie",
+   "the Vice Chairman"
+  ],
+  [
+   "Clayton",
+   "Subsidiary Y"
+  ],
+  [
+   "Salomon",
+   "Company 27"
+  ],
+  [
+   "Iscar\u2019s",
+   "Subsidiary BJ"
+  ],
+  [
+   "Midwest",
+   "Region P"
+  ],
+  [
+   "Goldman",
+   "Company 19"
+  ],
+  [
+   "Georgia",
+   "Region K"
+  ],
+  [
+   "Russell",
+   "Subsidiary AL"
+  ],
+  [
+   "Fortune",
+   "Company 28"
+  ],
+  [
+   "Qwest\u2019s",
+   "Company 31"
+  ],
+  [
+   "Gorat\u2019s",
+   "Company 33"
+  ],
+  [
+   "Alabama",
+   "Region N"
+  ],
+  [
+   "McLane",
+   "Subsidiary AB"
+  ],
+  [
+   "Todd\u2019s",
+   "Person 21"
+  ],
+  [
+   "France",
+   "Subsidiary BW"
+  ],
+  [
+   "Justin",
+   "Subsidiary AQ"
+  ],
+  [
+   "Dave\u2019s",
+   "Person 11"
+  ],
+  [
+   "Gen Re",
+   "Subsidiary F"
+  ],
+  [
+   "Marmon",
+   "Subsidiary AE"
+  ],
+  [
+   "Dallas",
+   "City E"
+  ],
+  [
+   "BHRG\u2019s",
+   "Subsidiary A"
+  ],
+  [
+   "Munger",
+   "the Vice Chairman"
+  ],
+  [
+   "Quikut",
+   "Product 2"
+  ],
+  [
+   "Tony\u2019s",
+   "Person 3"
+  ],
+  [
+   "WEB/db",
+   "[removed]"
+  ],
+  [
+   "Lehman",
+   "Company 25"
+  ],
+  [
+   "Ernest",
+   "Person 34"
+  ],
+  [
+   "Adalet",
+   "Subsidiary BN"
+  ],
+  [
+   "Coke\u2019s",
+   "Company 6"
+  ],
+  [
+   "\u201cDavy\u201d",
+   "Person 1"
+  ],
+  [
+   "Warren",
+   "the Chairman"
+  ],
+  [
+   "BNSF\u2019s",
+   "Subsidiary O"
+  ],
+  [
+   "TTI\u2019s",
+   "Subsidiary BK"
+  ],
+  [
+   "GEICO",
+   "Subsidiary E"
+  ],
+  [
+   "POSCO",
+   "Company 11"
+  ],
+  [
+   "Halex",
+   "Subsidiary BY"
+  ],
+  [
+   "Garan",
+   "Subsidiary AN"
+  ],
+  [
+   "MiTek",
+   "Subsidiary AJ"
+  ],
+  [
+   "Ben\u2019s",
+   "Person 2"
+  ],
+  [
+   "Kirby",
+   "Subsidiary BO"
+  ],
+  [
+   "David",
+   "Person 14"
+  ],
+  [
+   "Stahl",
+   "Subsidiary BX"
+  ],
+  [
+   "Iscar",
+   "Subsidiary BJ"
+  ],
+  [
+   "See\u2019s",
+   "Subsidiary BB"
+  ],
+  [
+   "Omaha",
+   "City B"
+  ],
+  [
+   "Qwest",
+   "Company 31"
+  ],
+  [
+   "BRK.B",
+   "[removed]"
+  ],
+  [
+   "Aesop",
+   "Person 42"
+  ],
+  [
+   "68131",
+   "[removed]"
+  ],
+  [
+   "BRK.A",
+   "[removed]"
+  ],
+  [
+   "Alice",
+   "Person 33"
+  ],
+  [
+   "BNSF",
+   "Subsidiary O"
+  ],
+  [
+   "CNBC",
+   "Company 29"
+  ],
+  [
+   "Acme",
+   "Subsidiary AI"
+  ],
+  [
+   "BHRG",
+   "Subsidiary A"
+  ],
+  [
+   "Todd",
+   "Person 21"
+  ],
+  [
+   "Tony",
+   "Person 3"
+  ],
+  [
+   "CORT",
+   "Subsidiary AA"
+  ],
+  [
+   "Ohio",
+   "Region O"
+  ],
+  [
+   "Ajit",
+   "Person 4"
+  ],
+  [
+   "XTRA",
+   "Subsidiary Z"
+  ],
+  [
+   "Utah",
+   "Region J"
+  ],
+  [
+   "Coke",
+   "Company 6"
+  ],
+  [
+   "Shaw",
+   "Subsidiary AF"
+  ],
+  [
+   "Fred",
+   "Person 32"
+  ],
+  [
+   "Dave",
+   "Person 11"
+  ],
+  [
+   "Davy",
+   "Person 1"
+  ],
+  [
+   "Iowa",
+   "Region H"
+  ],
+  [
+   "NFM",
+   "Subsidiary AT"
+  ],
+  [
+   "BYD",
+   "Company 5"
+  ],
+  [
+   "CTB",
+   "Subsidiary BE"
+  ],
+  [
+   "Tad",
+   "Person 5"
+  ],
+  [
+   "Lou",
+   "Person 20"
+  ],
+  [
+   "TTI",
+   "Subsidiary BK"
+  ],
+  [
+   "Jim",
+   "Person 9"
+  ]
+ ],
+ "counts": {
+  "Burlington Northern Santa Fe Corporation": 1,
+  "United States Liability Insurance Group": 1,
+  "New York Stock\nExchange Composite List": 1,
+  "Berkshire Hathaway Homestate Companies": 2,
+  "Berkshire Hathaway Credit Corporation": 1,
+  "Berkshire Hathaway Reinsurance Group": 2,
+  "Kern River Gas Transmission Company": 1,
+  "MidAmerican Energy Holdings Company": 1,
+  "Government Employees Insurance Co.": 1,
+  "United Consumer Financial Services": 1,
+  "wellsfargo.com/shareownerservices": 1,
+  "Bill and Melinda Gates Foundation": 1,
+  "National Indemnity Primary Group": 1,
+  "Central States Indemnity Company": 1,
+  "Northern and Yorkshire Electric": 1,
+  "Allen and Company Incorporated": 1,
+  "R. C. Willey Home Furnishings": 1,
+  "Burlington Northern Santa Fe": 2,
+  "Iscar Metalworking Companies": 1,
+  "The Procter & Gamble Company": 1,
+  "Other Scott Fetzer Companies": 1,
+  "R.C. Willey Home Furnishings": 1,
+  "BERKSHIRE HA THA W A Y INC.": 1,
+  "MidAmerican Energy Holdings": 1,
+  "BerkshireQuestions@cnbc.com": 1,
+  "National Indemnity Company": 1,
+  "Munger, Tolles & Olson LLP": 1,
+  "FlightSafety International": 1,
+  "MidAmerican Energy Company": 1,
+  "Medical Protective Company": 1,
+  "Cypress Insurance Company": 1,
+  "Precision Steel Warehouse": 1,
+  "www.berkshirehathaway.com": 1,
+  "Helzberg\u2019s Diamond Shops": 1,
+  "American Express Company": 1,
+  "Central States Indemnity": 1,
+  "Poor Charlie\u2019s Almanack": 1,
+  "BERKSHIRE HATHAWAY INC.": 8,
+  "Berkshire Hathaway Inc.": 4,
+  "HomeServices of America": 2,
+  "cloomis@fortunemail.com": 1,
+  "New York Stock Exchange": 1,
+  "Peter Kiewit Sons\u2019 Inc.": 1,
+  "Cleveland Wood Products": 1,
+  "First Manhattan\nCompany": 1,
+  "Nebraska Furniture Mart": 3,
+  "Fruit of the Loom, Inc.": 1,
+  "John Kenneth Galbraith": 1,
+  "Level 3 Communications": 1,
+  "CORT Business Services": 1,
+  "H. H. Brown Shoe Group": 1,
+  "Wells Fargo Bank, N.A.": 1,
+  "Helzberg Diamond Shops": 1,
+  "Wells Fargo & Company": 1,
+  "Kansas Bankers Surety": 2,
+  "The Coca-Cola Company": 1,
+  "Wal-Mart Stores, Inc.": 1,
+  "Yorkshire Electricity": 1,
+  "Deloitte &\nTouche LLP": 1,
+  "Wesco Financial Corp.": 1,
+  "Northern Natural Gas": 2,
+  "Acme Building Brands": 1,
+  "Applied Underwriters": 2,
+  "Rocky Mountain Power": 2,
+  "Who\u2019s Who in America": 1,
+  "WILLIAM H. GATES III": 1,
+  "Carefree of Colorado": 1,
+  "arsorkin@nytimes.com": 1,
+  "Empire Distributors": 1,
+  "Western Enterprises": 1,
+  "\u201cBerkshire Weekend\u201d": 1,
+  "Wayne Water Systems": 1,
+  "Personal for Warren": 1,
+  "Fechheimer Brothers": 1,
+  "Ben Bridge Jeweler": 1,
+  "Berkshire Hathaway": 8,
+  "MidAmerican Energy": 3,
+  "FORREST N. KRUTTER": 1,
+  "Jordan\u2019s Furniture": 2,
+  "Capital\nCities/ABC": 1,
+  "DAVID S. GOTTESMAN": 1,
+  "3555 Farnam Street": 1,
+  "Medical Protective": 1,
+  "Andrew Ross Sorkin": 1,
+  "Vanity Fair Brands": 1,
+  "The New York Times": 1,
+  "CHARLES T. MUNGER": 2,
+  "Charles T. Munger": 1,
+  "WARREN E. BUFFETT": 2,
+  "BYD Company, Ltd.": 1,
+  "Northern Electric": 1,
+  "Winston Churchill": 1,
+  "Warren E. Buffett": 5,
+  "Pacific Northwest": 1,
+  "WALTER SCOTT, JR.": 1,
+  "The Pampered Chef": 1,
+  "Johnson & Johnson": 1,
+  "Dodge and Pacific": 1,
+  "DANIEL J. JAKSICH": 1,
+  "Fruit of the Loom": 2,
+  "Montgomery\nWard\u2019s": 1,
+  "HOWARD G. BUFFETT": 1,
+  "Campbell Hausfeld": 1,
+  "CTB International": 1,
+  "Borsheims Jewelry": 1,
+  "The Buffalo News": 2,
+  "THOMAS S. MURPHY": 1,
+  "Elliott Aviation": 1,
+  "STEPHEN B. BURKE": 1,
+  "DONALD R. KEOUGH": 1,
+  "Northern Natural": 2,
+  "Kraft Foods Inc.": 1,
+  "Gates Foundation": 1,
+  "REBECCA K. AMICK": 1,
+  "The Marmon Group": 2,
+  "CHARLOTTE GUYMAN": 1,
+  "American Express": 1,
+  "General Electric": 2,
+  "Lorimer Davidson": 1,
+  "Eitan Wertheimer": 1,
+  "Shaw Industries": 2,
+  "P. O. Box 64854": 1,
+  "MARC D. HAMBURG": 1,
+  "SUSAN L. DECKER": 1,
+  "MARK D. MILLARD": 1,
+  "Sears Roebuck\u2019s": 1,
+  "RONALD L. OLSON": 1,
+  "Buffett family": 2,
+  "SHARON L. HECK": 1,
+  "Richline Group": 2,
+  "1-877-602-7411": 1,
+  "Benjamin Moore": 2,
+  "Kern River Gas": 1,
+  "North Carolina": 1,
+  "Johns Manville": 4,
+  "1-800-847-7536": 1,
+  "McLane Company": 2,
+  "Charlie Munger": 1,
+  "ConocoPhillips": 1,
+  "Douglas/Quikut": 1,
+  "BH Reinsurance": 1,
+  "Star Furniture": 2,
+  "Carol Pedersen": 1,
+  "Vic Mancinelli": 1,
+  "Grady Rosier\u2019s": 1,
+  "Sanofi-Aventis": 1,
+  "Goldman Sachs": 3,
+  "See\u2019s Candies": 3,
+  "Clayton Homes": 3,
+  "Patrick Wolff": 1,
+  "Business Wire": 3,
+  "Justin Brands": 2,
+  "www.GEICO.com": 1,
+  "Susan Jacques": 1,
+  "J.C. Penney\u2019s": 1,
+  "MidAmerican\u2019s": 1,
+  "Sharon\nOsberg": 1,
+  "Buffett Farms": 1,
+  "Danny\nGoldman": 1,
+  "Pacific Power": 2,
+  "FlightSafety": 1,
+  "800-799-6634": 1,
+  "72 nd Street": 1,
+  "St. Paul, MN": 1,
+  "Scott Fetzer": 2,
+  "Paul Andrews": 1,
+  "Carrie Kizer": 1,
+  "Methuselah\u2019s": 1,
+  "402-551-3733": 1,
+  "Qwest Center": 1,
+  "402-342-9038": 1,
+  "Boat America": 1,
+  "Dave Sokol\u2019s": 1,
+  "Forest River": 4,
+  "Frank\nRooney": 1,
+  "General Re\u2019s": 2,
+  "Tad Montross": 1,
+  "HomeServices": 1,
+  "Jacob Harpaz": 1,
+  "NBCUniversal": 1,
+  "Carol Loomis": 1,
+  "elephant gun": 1,
+  "U.S. Bancorp": 1,
+  "Blizzards \u00ae": 1,
+  "Becky Quick": 1,
+  "Kansas City": 1,
+  "David Sokol": 1,
+  "Norman Beck": 1,
+  "Tony Nicely": 1,
+  "Lou Simpson": 1,
+  "H. H. Brown": 1,
+  "MidAmerican": 13,
+  "Wells Fargo": 6,
+  "Berkshire\u2019s": 36,
+  "UW Medicine": 1,
+  "Ray DeVoe\u2019s": 1,
+  "Freddie Mac": 1,
+  "Yahoo! Inc.": 1,
+  "Vanity Fair": 1,
+  "Mr. Buffett": 1,
+  "Larson-Juhl": 2,
+  "Dairy Queen": 2,
+  "Mr. Munger": 1,
+  "Fannie Mae": 1,
+  "Uncle Fred": 1,
+  "Pete Liegl": 1,
+  "State\nFarm": 1,
+  "World Book": 1,
+  "Jim Issler": 1,
+  "Todd Combs": 1,
+  "Acme Brick": 1,
+  "BH Finance": 1,
+  "Merschmans": 1,
+  "Frank Ptak": 1,
+  "Ben Graham": 1,
+  "Aunt Alice": 1,
+  "PacifiCorp": 1,
+  "General Re": 10,
+  "MiTek Inc.": 2,
+  "Bob Hamman": 1,
+  "Fechheimer": 1,
+  "Born brand": 1,
+  "Borsheims\u2019": 1,
+  "55164-0854": 1,
+  "Kern River": 1,
+  "David Kahn": 1,
+  "Sam Walton": 1,
+  "Washington": 1,
+  "Berkshire": 72,
+  "Ajit Jain": 1,
+  "Matt Rose": 1,
+  "Tennessee": 1,
+  "CalEnergy": 1,
+  "Greg Abel": 1,
+  "Borsheims": 5,
+  "Tesco plc": 1,
+  "Piccolo\u2019s": 3,
+  "Northland": 1,
+  "Coca-Cola": 1,
+  "Charlie\u2019s": 1,
+  "Munich Re": 1,
+  "Columbia": 2,
+  "Altaquip": 1,
+  "Swiss Re": 1,
+  "Blumkins": 1,
+  "NetJets\u2019": 1,
+  "Bookworm": 1,
+  "BoatU.S.": 1,
+  "Pritzker": 2,
+  "Kingston": 1,
+  "Nebraska": 1,
+  "Equitas": 1,
+  "NetJets": 12,
+  "Wyoming": 1,
+  "GEICO\u2019s": 5,
+  "Charlie": 29,
+  "Clayton": 3,
+  "Salomon": 1,
+  "Iscar\u2019s": 1,
+  "Midwest": 1,
+  "Goldman": 1,
+  "Georgia": 1,
+  "Russell": 2,
+  "Fortune": 1,
+  "Qwest\u2019s": 1,
+  "Gorat\u2019s": 3,
+  "Alabama": 1,
+  "McLane": 2,
+  "Todd\u2019s": 1,
+  "France": 1,
+  "Justin": 1,
+  "Dave\u2019s": 1,
+  "Gen Re": 1,
+  "Marmon": 3,
+  "Dallas": 1,
+  "BHRG\u2019s": 2,
+  "Quikut": 1,
+  "Tony\u2019s": 1,
+  "WEB/db": 1,
+  "Lehman": 1,
+  "Ernest": 4,
+  "Adalet": 1,
+  "Coke\u2019s": 1,
+  "\u201cDavy\u201d": 1,
+  "Warren": 1,
+  "BNSF\u2019s": 3,
+  "TTI\u2019s": 1,
+  "GEICO": 30,
+  "POSCO": 1,
+  "Halex": 1,
+  "Garan": 2,
+  "MiTek": 2,
+  "Ben\u2019s": 1,
+  "Kirby": 1,
+  "David": 1,
+  "Stahl": 1,
+  "Iscar": 3,
+  "See\u2019s": 1,
+  "Omaha": 7,
+  "BRK.B": 1,
+  "Aesop": 1,
+  "68131": 1,
+  "BRK.A": 1,
+  "BNSF": 15,
+  "CNBC": 1,
+  "Acme": 2,
+  "BHRG": 3,
+  "Todd": 2,
+  "Tony": 3,
+  "CORT": 3,
+  "Ohio": 1,
+  "Ajit": 5,
+  "XTRA": 4,
+  "Utah": 1,
+  "Coke": 3,
+  "Shaw": 2,
+  "Dave": 1,
+  "Davy": 4,
+  "Iowa": 3,
+  "NFM": 2,
+  "BYD": 1,
+  "CTB": 4,
+  "Tad": 1,
+  "Lou": 7,
+  "TTI": 4,
+  "Jim": 1
+ },
+ "years_replaced": 284
+}

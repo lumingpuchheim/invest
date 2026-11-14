@@ -1,0 +1,151 @@
+{
+ "year0": 2014,
+ "replacements": [
+  [
+   "\"Launching The Evolution of Cooperation\"",
+   "\"Book 1 article\""
+  ],
+  [
+   "Total Specific Solutions (TSS) B.V.",
+   "Subsidiary A"
+  ],
+  [
+   "Journal of Theoretical Biology",
+   "Journal 1"
+  ],
+  [
+   "The Evolution of Cooperation",
+   "Book 1"
+  ],
+  [
+   "Cons tellation Software Inc.",
+   "Company X"
+  ],
+  [
+   "Conste llation Software Inc.",
+   "Company X"
+  ],
+  [
+   "CONSTELLATION SOFTWARE INC.",
+   "Company X"
+  ],
+  [
+   "Constellation Software Inc.",
+   "Company X"
+  ],
+  [
+   "Total Specific Solutions",
+   "Subsidiary A"
+  ],
+  [
+   "Constellation Software",
+   "Company X"
+  ],
+  [
+   "hierarchical bullies",
+   "[removed]"
+  ],
+  [
+   "Constellation\u2019s",
+   "Company X\u2019s"
+  ],
+  [
+   "Cons tellation",
+   "Company X"
+  ],
+  [
+   "Robert Axelrod",
+   "Person 1"
+  ],
+  [
+   "Club Solutions",
+   "Subsidiary B"
+  ],
+  [
+   "Conste llation",
+   "Company X"
+  ],
+  [
+   "Google Scholar",
+   "Company 2"
+  ],
+  [
+   "Softw are Inc.",
+   "Company X"
+  ],
+  [
+   "Constellation",
+   "Company X"
+  ],
+  [
+   "www.sedar.com",
+   "[removed]"
+  ],
+  [
+   "CONSTELLATION",
+   "Company X"
+  ],
+  [
+   "Mark Leonard",
+   "the President"
+  ],
+  [
+   "Axelrod",
+   "Person 1"
+  ],
+  [
+   "Leonard",
+   "the President"
+  ],
+  [
+   "CSI\u2019s",
+   "Company X\u2019s"
+  ],
+  [
+   "SEDAR",
+   "[removed]"
+  ],
+  [
+   "Jamal",
+   "the CFO"
+  ],
+  [
+   "TSS",
+   "Subsidiary A"
+  ],
+  [
+   "EoC",
+   "Book 1"
+  ],
+  [
+   "CSI",
+   "Company X"
+  ]
+ ],
+ "counts": {
+  "\"Launching The Evolution of Cooperation\"": 1,
+  "Total Specific Solutions (TSS) B.V.": 2,
+  "Journal of Theoretical Biology": 1,
+  "The Evolution of Cooperation": 1,
+  "Cons tellation Software Inc.": 1,
+  "Conste llation Software Inc.": 1,
+  "CONSTELLATION SOFTWARE INC.": 1,
+  "Constellation Software Inc.": 3,
+  "hierarchical bullies": 1,
+  "Constellation\u2019s": 1,
+  "Robert Axelrod": 1,
+  "Club Solutions": 1,
+  "Softw are Inc.": 4,
+  "Constellation": 8,
+  "www.sedar.com": 4,
+  "Mark Leonard": 1,
+  "Axelrod": 2,
+  "CSI\u2019s": 8,
+  "SEDAR": 4,
+  "Jamal": 1,
+  "TSS": 20,
+  "EoC": 5,
+  "CSI": 20
+ },
+ "years_replaced": 234
+}

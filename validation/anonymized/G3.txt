@@ -1,0 +1,1027 @@
+
+
+[Document 1, page 1]
+Company X 
+  
+TO OUR SHAREHOLDERS    
+  
+Table 1 contains non -IFRS metrics for Company X (“Company X”).  The definitions for these 
+metrics appear in the Glossary at the end of this document.  Unless otherwise indicated, all dollar amounts 
+are expressed in millions of U.S. dollars.  Several of the statements included below constitute forward 
+looking statements and should not be read as guarantees of future results. See “Forward Looking 
+Statements”. 
+ 
+ 
+  
+Adjusted Net Income (“ANI”) increased 32% in 2014, and average ANI growth per share over the last five 
+years has been  36%. This is an impressive but unmaintainable performance. The ubiquitous “Past 
+performance is no guarantee of future results” disclaimer really does apply in this instance.   
+ 
+Our shareholders’ Average Invested Capital grew 26 % in Year 0 .  This , in conjunction with a slower 
+acquisition pace, allowed us to reduce our overall debt from $477 million on Dec. 31, Year -1 to $295 million 
+on Dec. 31 , Year 0.  I am not comfortable using short term debt or long -term debt with highly restrictive 
+covenants to finance the parent company.     
+ 
+Year 0 ROIC, at 37%, was the highest we’ve ever achieved.  In a well-managed, organically growing vertical 
+market software business, less tangible assets tend to be required over time, hence you would expect to see 
+increasing ROIC’s.  In Company X’s case, there are a couple of countervailing factors: Our cash tax rates are likely 
+to increase over the next few years , and we are willing to make acquisitions that generat e IRR’s that are 
+much lower than 37%.  Even if new acquisitions track according t o plan, they will nearly alwa ys depress 
+our overall ROIC to some degree.  If we are successful in deploying large amounts of capital, ROIC could 
+drop sharply for a time.      
+ 
+Company X’s Organic Net Revenue Growth was 3% in 2014, below our long -term average but better than GNP 
+growth. We’d like our Organic Net Revenue Growth to be higher. 
+Adjusted Net 
+Income 
+(a)
+Average 
+Invested 
+Capital ROIC
+Organic Net 
+Revenue Growth 
+(YoY)
+ROIC + Organic 
+Net Revenue 
+Growth
+Year -11 22 83 26% 11% 37%
+Year -10 13 84 15% 9% 24%
+Year -9 17 101 17% 18% 35%
+Year -8 26 123 21% 8% 29%
+Year -7 33 154 22% 1% 23%
+Year -6 54 195 28% 5% 33%
+Year -5 62 256 24% -3% 21%
+Year -4 (b) 84 325 26% -2% 24%
+Year -3 140 394 36% 7% 43%
+Year -2 172 491 35% 2% 37%
+Year -1 207 585 35% 4% 39%
+Year 0 274 739 37% 3% 40%
+(a) Historical figures restated to comply with revised definition.
+(b) Year -4 and subsequent year information is presented in accordance with IFRS
+Table 1
+
+[Document 1, page 2]
+We achieved a very high combined ratio (the sum of ROIC and Organic Net Revenue Growth) of 40% in 
+Year 0.  If we had to pick a single metric to reflect the growth in the intrinsic value of our businesses, this is 
+the one that we’d choose.    
+ 
+Table 2 parses our Total Maintenance Revenue Growth into organic and acquired, and further divides the 
+organic growth in to its  components.  We made a very large acquisition (Subsidiary A) in late 2013, which 
+contributed to another year of rapid (40%) Total Maintenance Growth in Year 0.  One very important caveat 
+about Maintenance Revenue as presented below: it is a gross number… i.e. it is not net of third party costs.  
+For instance, if we have a  business which incorporates third party databases or development tools and/or 
+utilises third party hosting, the Net Maintenance Revenue received by Company X may be far less than the gross. 
+ 
+Maintenance Revenue growth due to acquisitions was 33% in Year 0.  Based upon the acquisitions that we 
+completed in Year 0 and those done year to date in 2015, we anticipate far slower acquired Maintenance 
+Revenue growth in Year +1. 
+   
+ 
+  
+The Total Organic Growth in Maintenance Revenue was 7% in Year 0.  Lost module attrition nearly doubled 
+in 2014, primarily due to newer acquisitions.  
+SaaS revenues are becoming increasingly important to us:  Our 17 "SaaS'y" businesses (those where SaaS 
+revenues are over half of total revenues and where our customers do not host their own applications) now 
+constitute 13% of Maintenance R evenues.  This is u p from less than 1% of Maintenance R evenues five 
+years ago.  In addition, most o f our traditional (i.e. non-SaaS’y) businesses have some SaaS offerings of 
+add-on or core products, so I'd guess that SaaS revenues overall are now almost one fifth of our total 
+Maintenance Revenues.  The SaaS’y businesses also have higher organic growth rates in recurring revenues 
+than do our traditional businesse s.  Unfortunately,  our SaaS’y businesses ha ve higher average attrition, 
+lower profitability and require a far higher percentage of new name client acquisition per annum to maintain 
+their revenues. We continue to buy and invest in SaaS businesses and products.  We'll either learn to run 
+them better, or they will prove to be less financially attractive than our traditional businesses - I expect the 
+former, but suspect that the latter will also prove to be true.  
+ 
+A note of caution with regard to the organic and acquired Maintenance Revenue growth numbers… while 
+the totals in Table 2 are materially the same as our Maintenance Revenue for financial reporting purposes, 
+the individual  components reflected in this table are generated by examining and categor ising tens of 
+thousands of records.  The complexity of the analysis is compounded by the movements in foreign exchange 
+and transactional revenues (which are currently categorised in “Price Increases & Other”).  We are working 
+Year -8 Year -7 Year -6 Year -5 Year -4 Year -3 Year -2 Year -1 Year 0
+Maintenance Revenue (US$MM) 116 148 193 252 337 417 510 725 1015
+Growth from:
+Acquisitions 17% 11% 21% 27% 26% 15% 15% 34% 33%
+Organic Sources
+a) New Maintenance 15% 9% 9% 7% 8% 8% 8% 10% 10%
+b) Price Increases & Other 5% 8% 8% 3% 6% 6% 5% 5% 5%
+c) Attrition - Lost Modules -2% -2% -3% -3% -3% -2% -2% -2% -3%
+d) Attrition - Lost Customers -4% -4% -4% -4% -4% -3% -4% -5% -5%
+Total Organic Growth 14% 11% 10% 3% 8% 9% 7% 8% 7%
+Total Maintenance Growth 31% 23% 31% 31% 34% 24% 22% 42% 40%
+Table 2
+
+[Document 1, page 3]
+to improve the accuracy of the unde rlying data so that we can better manage this critically important part 
+of our business.  For the time being, we believe that the data presented is a fair illustration of the trends in 
+our maintenance base.  
+  
+Table 3 contains some metrics that we started to present  a few years ago  in response to a request for 
+GAAP/IFRS information.   
+  
+In 2014, revenue per share increased 38% and Cash Flow from Operating Activities per Share (“CFO/Shr”) 
+increased 55%.  We don’t aspire to grow revenue per share at this sort of rate in the future nor do we think 
+that the growth in CFO/Shr will be able to consistently outpace revenue per share.   
+ 
+ 
+We hope that shareholders are as proud of our last decade’s performance as we are.    
+  
+A quick observation before we leave the discussion of Maintenance Revenues and cash flows.  In assessing 
+Company X’s value, it is tempting to look at cash flows after tax , interest and capex as the “real” return on 
+shareholders’ capital.  However, you should only do that if you can convince yourself that the underlying 
+(mostly intangible) assets of our businesses are not deteriorating.  The analysis of Maintenance Revenues 
+in Table 2 is designed to give you some tools to assess the health of those intangible assets.  If Maintenance 
+Revenue continues to grow organically, there’s  reason to believe that our intangible assets are not 
+deteriorating.  A nice byproduct of isolating the Organic Growth in Maintenance Revenue, is that you can 
+also see how much Maintenance Revenue has been acquired and compare that to the amount spent on 
+acquisitions.  
+ 
+* * * * * * * * * * * * * * * * 
+Last year I asked the board to reduce my salary to zero and to lower my bonus factor.  Company X had a great year, 
+so despite those modifications, my total compensation actually increased. This year I'll take no sal ary, no 
+incentive compensation, and I am no longer charging any expenses to the company. 
+I've been the President of Company X for its first 20 years.  I have waived all compensation because I don't want to 
+work as hard in the future as I did during the last 20 years.  Cutting my compensation will allow me to lead 
+a more balanced life, with a less oppressive sense of personal obligation.  I'm paying my own expenses for 
+Total Revenue 
+per Share YoY r
+Cash Flow from 
+Operating 
+Activities 
+per Share YoY r
+Total Share 
+Count
+(000's)
+Year -9 8.11 48% 1.21 106%  20,392
+Year -8 10.01 23% 1.36 12%  21,065
+Year -7 11.47 15% 1.62 19%  21,192
+Year -6 15.60 36% 2.96 83%  21,192
+Year -5 20.67 32% 3.85 30%  21,192
+Year -4 29.92 45% 5.06 32%  21,192
+Year -3 36.49 22% 6.49 28%  21,192
+Year -2 42.05 15% 6.83 5%  21,192
+Year -1 57.13 36% 10.40 52%  21,192
+Year 0 78.77 38% 16.11 55%  21,192
+CAGR 31% 39%
+          Note: Year -4 and subsequent year information is presented in accordance with IFRS
+Table 3
+
+[Document 1, page 4]
+a different reason.  I've traditionally travelled on economy tickets and stayed at modest hotel s because I 
+wasn't happy freeloading on the Company X shareholders and I wanted to set a good example for the thousands of 
+Company X employees who travel every month.  I'm getting older and wealthier and find that I'm willing to trade 
+more of my own cash for comfort, convenience, and speed … so I’m afraid you’ll mostly see me in the 
+front of the plane from here on out. 
+I love what I'm doing, and don't want to stop unless my health deteriorates or the board figures it's time for 
+me to go.  We have an impressive board.  I trust them to determine when I'm no longer adding value as the 
+senior executive in the company. 
+I recognise that some of our directors, shareholders and employees have, or are going to have, misgivings 
+about this arrangement.  I’m still planning to do the work that I’ve always done: acquisitions, monitoring, 
+best practice development, investor relations and financing.  I’m just not going to do the weekends, all -
+nighters and a constant grind of 60 hour plus weeks that characterised my earlier career.  Keep in mind that 
+Company X has an unconventional organisational structure, and we seem to have prospered to date without a lot of 
+centralised command and control.  While I may not be travelling as much as before nor putting in as many 
+hours, Company X has lots of seasoned and accomplished managers at the Operating Group level who have become 
+far better coaches, culture bearers, and hypothesis generators than I ever was. 
+One of the results of this compensation change is that I get to side-step the agent-principal problem.  My 
+compensation for being president is now tied solely to my current ownership of Company X shares.  In essence, I'm 
+your partner in Company X, not your employee.  I like the feel of the partner relationship a whole lot better. 
+I'm currently campaigning for a couple of changes in emphasis at Company X, and I'm hoping that my new "partner" 
+status will lend me increased credibility as I make the case for those changes. 
+First, I'd like Company X to experiment with modifying its employee bonus program.  The idea is to make any such 
+changes totally optional from the employee’s perspective, so that there is no loss of trust.  My experience 
+with long-term compensation programs is that they require many years of consistent application before 
+employees believe in them enough to make the short-term / long-term trade-offs necessary in the software 
+business.  The objective of the comp ensation plan changes will be t o allow our newest generation of 
+employees to build wealth more quickly.  In a zero sum game, whatever incremental compensation we 
+deliver to these employees will come out of the hides of shareholders, mine included.  The trick, of course, 
+is to make sure that we aren't operating in a zero sum environment.  There’s reticence in the organisation 
+about “fixing” an existing bonus program that isn’t obviously broken.  I'm trying to convince our managers 
+and directors that pre-emptive change is worthwhile. 
+Second, I'd like to over-capitalise the company with reliable capital.  We've had poor results with this tactic 
+historically.  In 1999, we raised a $60 million second round of equity capital. We didn't end up using the 
+capital for several years, and eventually our investors insisted on a special dividend to return some of it. 
+The good news was that we maintained our investment discipline d espite holding "excess cash" for many 
+years and we acquired a second institutional investor to help balance out our shareholder group.  The bad 
+news was that our employee shareholders suffered more dilution than was necessary.  Why is a historically 
+bad idea worth trying a second time?  Currently, we're using debentures to build our long term capital. The 
+debentures are less costly than our second round equity financing, and they will only be a net cost to 
+shareholders if Company X is unable to deploy the capital at attractive returns in a reasonable time -frame.  Our 
+confidence is growing that we can compete effectively with Private Equity firms for larger vertical market 
+software company acquisitions.  This feels like a much bigger opportunity for capital deployment than the 
+market in which we've historically played, and is not a market where we can finance the “equity” portion 
+of transactions from our revolver.  Of course, what may appear to be prudent funding when it leads to excess 
+
+[Document 1, page 5]
+cash of $100 million, may appear to be foolhardy funding if it has $1 billion floating around in our coffers.  
+And therein lie the seeds of debates that I'm sure our board will be having for years to come. 
+While we are on the capital raising topic, the CFO has presented our lead bank with a draft agreement for a 
+new revolving line of credit that is more reliable: one with less restrictive covenants, and with room and 
+flexibility enough to allow us to buy significant businesses (or pieces of businesses) during a recession.  
+We are hopeful that our existing banks and perhaps some new ones will find the proposal attractive. 
+Shareholders sometimes ask why we don’t pursue economies of scale by centralising functions such as 
+Research & Development and Sales & Marketing.  My personal preference is to instead focus on keeping 
+our business units small, and the majority of the decision making down at the business unit level .  Partly 
+this is a function of my experience with small high performance teams when I was a venture capitalist, and 
+partly it is a function of seeing that most vertical markets have several viable competitors who exhibit little 
+correlation between their profitability and relative scale.  Some of our Operating Group GM’s agree with 
+me, while others are less convinced.  There are a number of implications if you share my view:  We should 
+a) regularly divide our largest business units into smaller, more focused business units unless there is an  
+overwhelmingly obvious reason to keep them whole , b) operate the majority of the businesses that we 
+acquire as separate units rather than merge them with existing Company X businesses, and c ) drive down cost at 
+the head office and Operating Group level.       
+I find that some of our shareholders confuse Company X’s strategy with that of our business units.  While there are 
+terrific moats around our individual business units, the barrier to starting a “conglomerate of vertical market 
+software businesses” is pretty much a cheque book and a telephone.  Nevertheless, Company X does have  a 
+compelling asset that is difficult to both replicate and maintain: We have 199 separately tracked business 
+units and an open, collegial, and analytical culture. This provides us with a large group of businesses on 
+which to test hypotheses , a ready source of ideas to test, and a receptive audience who can benefit from 
+their application.  More quickly and cheaply than any company that  I know, we can figure out if a new  
+business process works.  This sort of ad hoc experimentation doesn’t require e normous systems or the 
+peddling of a new dogma to the unreceptive.  It requires curious managers at a few dozen business units 
+and a couple of clever analysts to plausibly test if a process works.  Once a new best practice starts working 
+within Company X, wide  access to benchmarking information tends to rapidly breed emulation.   We’ve found a 
+few other examples of high performance conglomerates built around the idea of continuously refining their 
+business processes and then driving ever more acquired businesses up their business process learning curve 
+as quickly as possible.          
+When Company X was much smaller, we used to run annual offsite meetings.  Working on the curriculum for one 
+of the offsites, I asked our academic advisor about game theory.  He said "tit-for-tat, that's pretty much all 
+you need to know".  That clever but unsatisfying explanation eventually led me to the book and article that 
+I'm recommending this year - Book 1  by Person 1, and a related journal 
+article1 (jointly, "Book 1").  Book 1 is a short and accessible introduction to the prisoner's dilemma game.  Google 
+Scholar has 28,000 scientific citations for the original Book 1 article in the journal Science, so I'm not going 
+out on much of a limb by recommending it.  Despite that, it doesn’t seem to get much coverage in the 
+business press.  
+Book 1 has provided me with models for thinking about a number of business problems.  Perhaps the best way 
+to illustrate that the sort of reciprocal trust advocated by Person 1 can be profitably applied in a business, is 
+                                                 
+1 "Book 1 article": Person 1, Journal 1 April Year -3 
+ 
+
+[Document 1, page 6]
+to look at some statistics from Company X’s history.  In Chart 1, you’ll see that our head office expense as a percent 
+of Net Revenues has halved from 1.9% in Year -9 to 0.9% in Year 0  while ROIC has increased from 17% to 
+37%.  Clearly trust trumped central bureaucracy in our case.   
+Chart 1 
+ 
+ 
+If you ask me about “[removed]” at our Annual General Meeting, I’ll be happy to give you another 
+example of how Book 1 helped clarify my thinking in a practical application at Company X. 
+We will be hosting the annual general meeting on Thursday, April 30th.  Many of our Directors and Officers 
+and a number of our employee  shareholders will be in attendance. We look forward to talking about our 
+business and answering your questions.  We hope to see you there. 
+  
+  
+  
+the President                                                                April 6th, Year +1 
+President  
+Company X 
+  
+  
+ 
+  
+
+
+[Document 1, page 7]
+Glossary 
+ 
+Effective Q1 2008, the term ‘‘Adjusted net income’ is derived by adjusting GAAP or IFRS net income for 
+the non -cash amortization of intangibles, future income taxes, and charges related to appreciation in 
+common shares eligible for redemption (a charge that we no longer incur now that Company X’s common shares 
+are publicly traded).  Prior to Q 1 2008, Adjusted net income was derived by adjusting GAAP net income 
+for the non-cash amortization of intangibles and charges related to appreciation in common shares eligible 
+for redemption.   The computation was changed to include future income taxes since the majority of future 
+income taxes relate to the amortization of intangible assets, and thus are being added back to more closely 
+match the non -cash future tax recovery with the amortization of intangibles. All previously reported 
+Adjusted net income f igures have been restated in the table above to reflect the new method of 
+computations.  We use Adjusted net income because it is generally a better measure of cash flow than 
+GAAP or IFRS net income and it is closely aligned with the calculation of net income that we use for bonus 
+purposes. 
+“Average Invested Capital” is based on the Company’s estimate of the amount of money that our 
+shareholders had invested in Company X. Subsequent to that estimate, each period we have kept a running tally, 
+adding Adjusted net income, subtracting any dividends, adding any amounts related to share issuances and 
+making some small adjustments, including adjustments relating to our use of certain incentive programs 
+and the amortization of impaired intangibles. 
+“ROIC” represents a ratio of Adjusted net income to Average Invested Capital. 
+ “Net Revenue” is gross revenue for GAAP or IFRS purposes less any third party and flow -through 
+expenses. We use Net Revenue since it captures 100% of the license, maintenance and services revenues 
+associated with Company X’s own products, but only the margin on the lower value -added revenues such as 
+commodity hardware or third party software. “Maintenance Revenue” primarily consists of fees charged 
+for customer support on our software products post-delivery and also includes, to a lesser extent, recurring 
+fees derived from software as a service, subscriptions, combined software/support contracts, transaction -
+related revenues, and hosted products. 
+ 
+Forward Looking Statements 
+ 
+Certain statements in this letter may contain “forward looking” statements that involve risks, uncertainties 
+and other factors that may cause the actual results, performance or achievements of the Company or industry 
+to be materially different from any future results, performance or achiev ements expressed or implied by 
+such forward-looking statements.  Words such as “may”, “will”, “expect”, “believe”, “plan”, “intend”, 
+“should”, “anticipate” and other similar terminology are intended to identify forward looking statements.  
+These statements  reflect current assumptions and expectations regarding future events and operating 
+performance as of the date of this letter.  Forward looking statements involve significant risks and 
+uncertainties, should not be read as guarantees of future performance or results, and will not necessarily be 
+accurate indications of whether or not such results will be achieved.  A number of factors could cause actual 
+results to vary significantly from the results discussed in the forward looking statements .  Although the 
+forward looking statements contained in this letter are based upon what management of the Company 
+believes are reasonable assumptions, the Company cannot assure investors that actual results will be 
+consistent with these forward looking statements.  These f orward looking statements are made as of the 
+date of this letter and the Company assumes no obligation, except as required by law, to update any forward 
+looking statements to reflect new events or circumstances.   This report should be viewed in conjunctio n 
+with the Company’s other publicly available filings, copies of which can be obtained electronically on 
+[removed] at [removed]. 
+ 
+
+[Document 1, page 8]
+Non-GAAP/IFRS Measures 
+ 
+Adjusted net income and Organic Net Revenue Growth are not recognized measures under GAAP or IFRS 
+and, accordingly, shareholders are cautioned that Adjusted net income and Organic Net Revenue Growth 
+should not be construed as alternatives to net income determined in accordance with GAAP or IFRS as an 
+indicator of the financial performance of the Company or as a measure of the Company’s liquidity and cash 
+flows. The Company’s method of calculating Adjusted net income and Organic Net Revenue Growth may 
+differ from other issuers and, accordingly, may not be comparable to similar measures presented by other 
+issuers. Please refer to Company X’s most recently filed Management’s Discussion and Analysis for reconciliation, 
+where applicable, between the IFRS, GAAP and non-GAAP/IFRS measures referred to above. 
+ 
+
+[Document 2, page 1]
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Company X 
+ 
+FINANCIAL REPORT 
+ 
+Fourth Quarter Fiscal Year Year 0 
+ 
+ 
+ 
+ 
+ 
+For the three months and fiscal year ended 
+December 31, Year 0 
+ 
+                    
+ 
+
+[Document 2, page 2]
+ 1  
+Company X 
+MANAGEMENT’S DISCUSSION AND ANALYSIS (“MD&A”)  
+The following discussion and analysis should be read in conjunc tion with the Annual Consolidated 
+Financial Statements for the year ended December 31, 2014, whic h we prepared in accordance with International 
+Financial Reporting Standards (“IFRS”).  Certain information in cluded herein is forward-looking and based upon 
+assumptions and anticipated results that are subject to uncerta inties.  Should one or more of these uncertainties 
+materialize or should the underlying assumptions prove incorrec t, actual results may vary significantly from those 
+expected.  See “Forward-Looking Statements” and “Risks and Uncertainties”.   
+ 
+Unless otherwise indicated, all dollar amounts are expressed in  U.S. dollars.  All references to “$” are to 
+U.S. dollars and all references to “C$” are to Canadian dollars . Certain totals, subtotals and percentages may not 
+reconcile due to rounding. 
+ 
+Additional information about Company X (the “ Company” or “Company X”), including 
+our most recently filed Annual Information Form ("AIF"), is available on [removed] at [removed]. 
+ 
+Forward Looking Statements 
+Certain statements in this report may contain “forward looking” statements that involve risks, uncertainties 
+and other factors that may cause the actual results, performance or achievements of the Company or industry to be 
+materially different from any future results, performance or ac hievements expressed or implied by such forward-
+looking statements.  Words such as “may”, “will”, “expect”, “believe”, “plan”, “intend”, “should”, “anticipate” and 
+other similar terminology are intended to identify forward look ing statements.  These statements reflect current 
+assumptions and expectations regarding future events and operat ing performance as of the date of this MD&A, 
+February 25, Year +1.  Forward looking statements involve signific ant risks and uncertainties, should not be read as 
+guarantees of future performance or results, and will not necessarily be accurate indications of whether or not such 
+results will be achieved.  A number of factors could cause actu al results to vary significantly from the results 
+discussed in the forward looking statements, including, but not  limited to, the factors discussed under “Risks and 
+Uncertainties”.  Although the forward looking statements contai ned in this MD&A are based upon what 
+management of the Company believes are reasonable assumptions, the Company cannot assure investors that actual 
+results will be consistent with these forward looking statements.  These forward looking statements are made as of 
+the date of this MD&A and the Company assumes no obligation, except as required by law, to update any forward 
+looking statements to reflect new events or circumstances.    This report s hould be viewed in conjunction with the 
+Company’s other publicly available filings, copies of which can  be obtained electronically on [removed] at 
+[removed]. 
+ 
+Non-IFRS Measures 
+This MD&A includes certain measures which have not been prepare d in accordance with IFRS such as 
+Adjusted EBITA, Adjusted EBITA margin, Adjusted net income, Adj usted net income margin, Average Invested 
+Capital, ROIC and Net Revenue.  
+The term ‘‘Adjusted EBITA’’ refers to net income before adjusti ng for finance and other income, finance 
+costs, income taxes, share in net income or loss of equity inve stees, impairment of non-financial assets, 
+amortization, and foreign exchange gain or loss.  The Company b elieves that Adjusted EBITA is useful 
+supplemental information as it pr ovides an indication of the re sults generated by the Company’s main business 
+activities prior to taking into consideration how those activities are financed and taxed and also prior to taking into 
+consideration intangible asset amortization and the other items  listed above.  ‘‘Adjusted EBITA margin’’ refers to 
+the percentage that Adjusted EBITA for any period represents as a portion of total revenue for that period.  Prior to 
+D e c e m b e r  2 0 1 3 ,  t h e  C o m p a n y  h a d  reported “Adjusted EBITDA” in it s MD&A.  Adjusted EBITDA refers to 
+Adjusted EBITA as defined above then further excludes depreciation.  The Company uses depreciation as a proxy 
+
+[Document 2, page 3]
+ 2  
+for the cash flows used to purchase property and equipment requ ired to support the Company’s main business 
+activities.  As such, the Company believes Adjusted EBITA is a more useful measure then Adjusted EBITDA. 
+‘‘Adjusted net income’’ means ne t income adjusted for non-cash expenses (income) such as amortization 
+of intangible assets, deferred income taxes, and certain other expenses (income).  The Company believes that 
+Adjusted net income is useful supplemental information as it provides an indication of the results generated by the 
+Company’s main business activities prior to taking into conside ration amortization of intangible assets, deferred 
+income taxes, and certain other non-cash expenses (income) incu rred or recognized by the Company from time to 
+time.  ‘‘Adjusted net income margi n’’ refers to the percentage that Adjusted net income for any period represents 
+as a portion of total revenue for that period. 
+Adjusted EBITA and Adjusted net income are not recognized measu res under IFRS and, accordingly, 
+readers are cautioned that Adjusted EBITA and Adjusted net income should not be construed as alternatives to net 
+income determined in accordance with IFRS.  The Company’s method of calculating Adjusted EBITA and Adjusted 
+net income may differ from other issuers and, accordingly, Adju sted EBITA and Adjusted net income may not be 
+comparable to similar measures presented by other issuers.  See  ‘‘Results of Operations —Adjusted EBITA’’ and 
+‘‘— Adjusted net income’’ for a reconciliation of Adjusted EBITA and Adjusted net income to Net income. 
+“Average Invested Capital” represents the average equity capita l of the Company, and is based on the 
+Company’s estimate of the amount of money that its common shareholders had invested in Company X. Subsequent to that 
+estimate, each period the Company has kept a running tally, adding Adjusted net income, subtracting any dividends, 
+adding any amounts related to share issuances and making some minor adjustments, including adjustments relating 
+to our use of certain incentive programs and the amortization o f impaired intangibles.  The Company believes that 
+Average Invested Capital is a useful measure as it approximates  the retained earnings of the Company’s prior to 
+taking into consideration amortization of intangible assets, de ferred income taxes, and certain other non-cash 
+expenses (income) incurred or recognized by the Company from time to time. 
+“ROIC” means Return on Invested Capital and represents a ratio of Adjusted net income to Average 
+Invested Capital.  The Company believes this is a useful profit ability measure as it excludes non-cash expenses 
+(income) from both the numerator and denominator. 
+“Net Revenue”. Net Revenue is gross revenue for IFRS purposes l ess any third party and flow-through 
+expenses. The Company believes Net Revenue is a useful measure since it captures 100% of the license, 
+maintenance and services revenues associated with Company X’s own products, and only the margin on the lower 
+value-added revenues such as commodity hardware or third party software. 
+ 
+Overview 
+We acquire, manage and build vertical market software (“VMS”) b usinesses.  Generally, these businesses 
+provide mission critical software solutions that address the sp ecific needs of our customers in particular markets.  
+Our focus on acquiring businesses with growth potential, managing them well and then building them, has allowed 
+us to generate significant cash flows and revenue growth during the past several years.   
+Our revenue consists primarily of software license fees, maintenance and other recurring fees, professional 
+service fees and hardware sales.  Software license revenue is c omprised of license fees charged for the use of our 
+software products generally licensed under multiple-year or per petual arrangements in which the fair value of 
+maintenance and/or professional service fees are determinable, where applicable.  Maintenance and other recurring 
+revenue primarily consists of fees charged for customer support  on our software products post-delivery and also 
+includes, to a lesser extent, recurring fees derived from softw are as a service, subscriptions, combined 
+software/support contracts, transaction-related revenues, and hosted products.  Maintenance and other recurring fee 
+arrangements generally include ongoing customer support and rig hts to certain product updates “when and if 
+available” and products sold on a subscription basis.  Professi onal service revenue consists of fees charged for 
+
+[Document 2, page 4]
+ 3  
+implementation and integration services, customized programming , product training and consulting.  Hardware 
+sales include the resale of third party hardware that forms par t of our customer solutions, as well as sales of 
+customized hardware assembled internally.  Our customers typica lly purchase a combination of software, 
+maintenance, professional services and hardware, although the type, mix and quantity of each vary by customer and 
+by product. 
+Expenses consist primarily of staff costs, the cost of hardware , third party licenses, maintenance and 
+professional services to fulfill our customer arrangements, tra vel and occupancy costs and other general operating 
+expenses. 
+ 
+Results of Operations 
+(In millions of dollars, except percentages and per share amounts)
+Year ended 
+December 
+31,
+Year 0 Year -1 $ % Year 0 Year -1 $ % Year -2
+Revenue 439.8    340.3   99.5     29% 1,669.3  1,210.8   458.6    38% 891.2        
+Expenses 335.8    264.2   71.6     27% 1,321.3  977.0      344.3    35% 712.9        
+Adjusted EBITA 103.9    76.1     27.9     37% 348.1    233.8      114.3    49% 178.3        
+Adjusted EBITA margin 24% 22% 21% 19%
+Amortization of intangible assets 43.2     29.1     14.1     48% 173.2    119.1      54.0     45% 85.1          
+Foreign exchange (gain) loss 1.8       (1.3)      3.1       NM 10.5      (0.8)        11.3     NM 0.8            
+Share in net (income) loss of equity investees (0.1)     (0.1)      (0.0)      18% (0.8)       (0.8)        (0.1)      6% 0.8            
+Finance and other income (1.4)      (0.2)      (1.2)      745% (4.1)       (1.0)        (3.1)      295% (23.2)         
+Bargain purchase gain (2.2)      (8.1)      5.9       -72% (2.2)       (8.1)        5.9       -72% -               
+Finance costs 5.8       2.2       3.6       169% 16.7      7.1         9.6       134% 4.0            
+Income before income taxes 56.9     54.5     2.4       4% 154.9    118.3      36.6     31% 110.7        
+Income taxes  expens e (recovery)
+Current income tax expense (recovery) 11.3     6.3       5.0       79% 51.5      22.5        29.0     129% 23.6          
+Deferred income tax expense (recovery) 6.3       5.7       0.6       10% 0.2        2.6         (2.4)      -91% (5.6)           
+Income tax expense (recovery) 17.6     12.0     5.6       46% 51.8      25.1        26.7     106% 18.1          
+Net income 39.3     42.5     (3.1)      -7% 103.1    93.1        10.0     11% 92.6          
+Adjusted net income 86.6     69.2     17.4     25% 274.3    206.8      67.5     33% 172.2        
+Adjusted net income margin 20% 20% 16% 17%
+Weighted average number of shares
+  outstanding (000's)
+   Basic and diluted 21,192 21,192 21,192 21,192 21,192
+Net income per share
+   Basic and diluted 1.86 $   2.00 $  (0.15) $  -7% 4.87 $   4.39 $     0.47 $   11% 4.37 $       
+Adjusted EBITA per share
+   Basic and diluted 4.90 $   3.59 $  1.31 $   37% 16.43 $  11.03 $   5.39 $   49% 8.41 $       
+Adjus ted net income per s hare
+   Basic and diluted 4.09 $   3.26 $  0.82 $   25% 12.94 $  9.76 $     3.19 $   33% 8.13 $       
+Cash dividends declared per share
+   Basic and diluted 1.00 $   1.00 $  - $    0% 4.00 $   4.00 $     - $    0% 4.00 $       
+Total assets 1,433.1 1,537.7   (104.6)   -7% 812.7        
+Total long-term liabilities 414.4    162.8      251.6    154% 81.3          
+NM - Not meaningful
+Three months 
+ended         
+December 31,
+Period-Over-
+Period Change
+Fiscal Year ended  
+December 31,
+Period-Over-
+Period Change
+(Unaudited)
+
+[Document 2, page 5]
+ 4  
+Comparison of the three and twelve month periods ended December 31, Year 0 and Year -1 
+Revenue: 
+Total revenue for the quarter ended December 31, Year 0 was $439.8 million, an increase of 29%, or $99.5 million, 
+compared to $340.3 million for the comparable period in Year -1. For the Year 0 fiscal year total revenues were $1,669.3 
+million, an increase of 38%, or $458.6 million, compared to $1, 210.8 million for the comparable period in Year -1.  
+The increase for both the three and twelve month periods compared to the same periods in the prior year is mainly 
+attributable to growth from acquisitions, however, the Company did experience positive organic growth of 0.5% 
+and 4%, respectively.  For acquired companies, organic growth i s calculated as the difference between actual 
+revenues achieved by each company in the financial period follo wing acquisition compared to the revenues they 
+achieved in the corresponding financial period preceding the da te of acquisition by Company X.  For the quarter 
+ended December 31, Year 0 the appreciation of the US dollar again st most major currencies in which the Company 
+transacts business resulted in an approximate 3.6% reduction in the Company’s organic growth rate.  The impact to 
+the full year Year 0 organic growth rate was immaterial. 
+The following table displays the breakdown of our revenue according to revenue type: 
+ 
+We aggregate our business into two distinct segments for financial reporting purposes: (i) the public sector 
+reportable segment, which includ es business units focused prima rily on government and government-related 
+customers, and (ii) the private sector reportable segment, whic h includes business units focused primarily on 
+commercial customers. 
+The following table displays our r evenue by reportable segment and the percentage change for the three 
+and twelve months ended December 31, Year 0 compared to the same periods in Year -1: 
+Year 0 Year -1 $ % Year 0 Year -1 $ %
+Licenses 33.7      30.1          3.6        12% 118.9       101.7    17.2       17%
+Professional services 105.4     71.9          33.5      47% 396.1       256.7    139.4     54%
+Hardware and other 37.5      37.6          (0.1)       0% 139.3       127.9    11.5       9%
+Maintenance and other recurring 263.1    200.6        62.5      31% 1,015.0    724.5    290.5     40%
+439.8    340.3        99.5      29% 1,669.3    1,210.8  458.6     38%
+$M - Millions of dollars
+Three months ended  
+December 31,
+Period-Over-
+Period Change
+Fiscal Year ended   
+December 31,
+Period-Over-
+Period Change
+($M, except percentages) ($M, except percentages)
+
+[Document 2, page 6]
+ 5  
+ 
+Public Sector 
+For the quarter ended December 31, 2014, total revenue in the p ublic sector reportable segment increased 
+32%, or $74.3 million to $305.3 million, compared to $231.0 million for the quarter ended December 31, Year -1. For 
+the fiscal year ended December 31, 2014, total revenue increase d by 45%, or $361.8 million to $1,171.6 million, 
+compared to $809.8 million for the comparable period in Year -1.  Total revenue growth from acquired businesses 
+contributed approximately $75 million to our Q4 Year 0 revenues and $334 million to our fiscal year ended December 
+31, Year 0 revenues compared to the same periods in 2013, as we c ompleted 30 acquisitions since the beginning of 
+Year -1.  Organic revenue growth was -0.3% in Q4 Year 0 and 3% for t he fiscal year ended December 31, Year 0 
+compared to the same periods in Year -1.  For the quarter ended December 31, Year 0 the appreciation of the US dollar 
+against most major currencies in which the Company transacts business resulted in an approximate 4.1% reduction 
+in the public sector revenue organic growth rate.  The impact t o the full year Year 0 organic growth rate was 
+immaterial. 
+ 
+  
+Private Sector 
+For the quarter ended December 31, 2014, total revenue in the private sector reportable segment increased 
+23%, or $25.2 million to $134.5 million, compared to $109.2 million for the quarter ended December 31, Year -1.  For 
+the fiscal year ended December 31, 2014, total revenue increase d by 24%, or $96.7 million to $497.7 million, 
+compared to $401.0 million for the comparable period in Year -1.  Total revenue growth from acquired businesses 
+contributed approximately $23 million to our Q4 Year 0 revenues and $80 million to our fiscal year ended December 
+31, Year 0 revenues compared to the same periods in 2013, as we c ompleted 23 acquisitions since the beginning of 
+Year -1.  Organic revenue growth was 2% in Q4 Year 0 and 4% for the fiscal year ended December 31, Year 0 compared 
+to the same periods in Year -1.  For the quarter ended December 31 , Year 0 the appreciation of the US dollar against 
+most major currencies in which the Company transacts business r esulted in an approximate 2.5% reduction in the 
+private sector revenue organic growth rate.  The impact to the full year Year 0 organic growth rate was immaterial. 
+ 
+ 
+Year 0 Year -1 $ % Year 0 Year -1 $ %
+Public Sector
+Licenses 22.1      20.7          1.5        7% 77.5         65.6      11.9       18%
+Professional services 87.4      55.8          31.6      57% 327.0       198.2    128.8     65%
+Hardware and other 30.5      33.0          (2.5)       -8% 116.3       111.1    5.2        5%
+Maintenance and other recurring 165.3    121.6        43.7      36% 650.7       434.9    215.8     50%
+305.3    231.0        74.3      32% 1,171.6    809.8    361.8     45%
+Private Sector
+Licenses 11.5      9.4            2.1        22% 41.3         36.1      5.3        15%
+Professional services 18.0      16.1          1.9        12% 69.1         58.6      10.5       18%
+Hardware and other 7.1        4.7            2.4        51% 23.0         16.8      6.2        37%
+Maintenance and other recurring 97.8     79.0          18.8      24% 364.3       289.6    74.7       26%
+134.5    109.2        25.2      23% 497.7       401.0    96.7       24%
+Three months ended  
+December 31,
+Period-Over-
+Period Change
+Fiscal Year ended   
+December 31,
+Period-Over-
+Period Change
+($M, except percentages) ($M, except percentages)
+Comparative figures have been reclassified to conform to the current year's presentation.
+
+[Document 2, page 7]
+ 6  
+Expenses: 
+The following table displays the breakdown of our expenses: 
+ 
+ 
+Overall expenses for the quarter ended December 31, Year 0 increa sed 27%, or $71.6 million to $335.8 
+million, compared to $264.2 milli on during the same period in 2 013. As a percentage of total revenue, expenses 
+decreased to 76% for the quarter ended December 31, Year 0 from 7 8% for the same period in Year -1.  During the 
+fiscal year ended December 31, 2014, expenses increased 35%, or $344.3 million to $1,321.3 million, compared to 
+$977.0 million during the same period in Year -1.  As a percentage  of total revenue, expenses decreased to 79% for 
+the fiscal year ended December 31, Year 0 from 81% for the same period in Year -1.  Our average employee headcount 
+grew 38% in Year 0 from 6,721 for the quarter ended December 31, Year -1 to 9,251 for the quarter ended December 
+31, Year 0 primarily due to acquisitions. 
+Staff expense – Staff expenses increased 29% or $48.5 million for the quarte r ended December 31, Year 0 
+and 37% or $237.9 million for the fiscal year ended December 31 , Year 0 over the same periods in Year -1.  Staff 
+expense can be broken down into five key operating departments:  Professional Services, Maintenance, Research 
+and Development, Sales and Marketing, and General and Administrative.  Included within staff expenses for each 
+of the above five departments are personnel and related costs associated with providing the necessary services.   The 
+table below compares the period over period variances. 
+  
+Year 0 Year -1 $ % Year 0 Year -1 $ %
+Expenses
+Staff 218.3     169.8        48.5      29% 881.6       643.7    237.9     37%
+Hardware  22.8      20.4          2.4        12% 79.5         73.5      6.1        8%
+Third party license, maintenance
+   and professional services 39.7      30.5          9.2        30% 152.2       102.4    49.8       49%
+Occupancy 10.6      8.1            2.5        31% 41.0         29.3      11.7       40%
+Travel 13.9      12.9          1.0        8% 50.1         44.7      5.4        12%
+Telecommunications 4.2        4.0            0.3        7% 16.4         14.2      2.1        15%
+Supplies 10.7      6.6            4.1        61% 36.8         22.0      14.8       67%
+Professional fees 6.3        6.4            (0.1)       -2% 22.8         17.6      5.2        30%
+Other, net 5.0        2.7            2.3        87% 24.3         19.6      4.7        24%
+Depreciation 4.2        2.7            1.5        57% 16.5         9.9        6.5        66%
+335.8    264.2        71.6      27%  1,321.3    977.0    344.3     35%
+($M, except percentages) ($M, except percentages)
+Three months ended  
+December 31,
+Period-Over-
+Period Change
+Fiscal Year ended   
+December 31,
+Period-Over-
+Period Change
+Year 0 Year -1 $ % Year 0 Year -1 $ %
+Professional services 54.2      39.6          14.5      37% 221.9       148.4    73.5       50%
+Maintenance  39.6      31.7          8.0        25% 157.2       121.4    35.8       29%
+Research and development 61.0      46.3          14.7      32% 248.8       175.2    73.6       42%
+Sales and marketing 31.3      25.0          6.3        25% 119.3       93.1      26.2       28%
+General and administration 32.2      27.2          4.9        18% 134.4       105.6    28.8       27%
+218.3    169.8        48.5      29% 881.6       643.7    237.9     37%
+Three months ended  
+December 31,
+Period-Over-
+Period Change
+Fiscal Year ended   
+December 31,
+Period-Over-
+Period Change
+($M, except percentages) ($M, except percentages)
+
+[Document 2, page 8]
+ 7  
+ The increase in staff expenses across all of our operating dep artments was primarily due to the growth in 
+the number of employees compared to the same periods in Year -1 primarily due to acquisitions.  In addition, severance 
+of approximately $6.5 million and $13.1 million for the three a nd twelve months ended December 31, Year 0 
+respectively, relating to a transformation program at Subsidiary A (“Subsidiary A”) was also recorded.  
+The majority of this program is now complete and the associated  severance expense for Year +1 is expected to be 
+approximately $5 million. The Subsidiary A acquisition had a proportiona tely higher number of professional services 
+headcount and related revenue than our typical VMS businesses, which is contributing to the disproportionate 
+increase to the expense in that department.   Also, Subsidiary A currently has a greater proportion of headcount dedicated to 
+research and development than our other VMS businesses.   The negative impact of severance expenses was partially 
+offset by a $4.1 million adjustment made in Q4 Year 0 to an accrual for incurred but not received US benefits claims 
+to reflect the improvement in the Company’s actual claims experience during Year 0. 
+ Hardware expenses – Hardware expenses increased 12% or $2.4 million for the quarter ended December 
+31, Year 0 and 8% or $6.1 million for the fiscal year ended Decem ber 31, Year 0 over the same periods in Year -1.  
+Hardware margins for the three and twelve months ended December  31, Year 0 were 39% and 43% respectively as 
+compared to 46% and 43% respectively, for the same periods in Year -1. 
+ Third party license, maintenance and professional services expenses – Third party license, maintenance 
+and professional services expenses increased 30% or $9.2 millio n for the quarter ended December 31, Year 0 and 
+49% or $49.8 million for the fiscal year ended December 31, 201 4 over the same periods in Year -1.  The increase is 
+primarily due to an increase in maintenance and other recurring  revenue for the three and twelve months ended 
+December 31, Year 0 compared to the same period in Year -1.  Expense s for the fiscal year ended December 31, Year 0 
+have increased at a rate in excess of the growth in revenue as a result of the payment processing activities associated 
+with the Subsidiary B (privat e sector) acquisition which clos ed on March 14, Year -1.  This business is highly 
+dependent on the provision of services by third party payment processors. 
+Occupancy expenses – Occupancy expenses increased 31% or $2.5 million for the quarter ended December 
+31, Year 0 and 40% or $11.7 million for the fiscal year ended Dec ember 31, Year 0 over the same periods in Year -1.  
+The increase in occupancy expenses for both periods is primaril y due to the occupancy expenses of acquired 
+businesses. 
+Travel, Telecommunications and Supplies expenses  – Travel, Telecommunications and Supplies 
+expenses increased 23% or $5.3 million for the quarter ended December 31, Year 0 and 28% or $22.4 million for the 
+fiscal year ended December 31, Year 0 over the same periods in 20 13.  The increase in these expenses is primarily 
+due to expenses incurred by acquired businesses. 
+Professional fees – Professional fees decreased 2% or $0.1 million for the quart er ended December 31, 
+Year 0 and increased 30% or $5.2 million for the fiscal year ended December 31, Year 0 over the same periods in Year -1.   
+The increase in professional fees is primarily due to expenses incurred by acquired businesses, plus approximately 
+$0.5 million relating to the Company’s debenture offering.  
+Other, net – Other expenses increased 87% or $2.3 million for the quarter  ended December 31, Year 0 and 
+24% or $4.7 million for the fiscal year ended December 31, Year 0  over the same periods in Year -1. The following 
+table provides a further breakdown of expenses within this category. 
+
+[Document 2, page 9]
+ 8  
+ 
+Advertising and promotion, and r ecruitment and training costs i ncreased primarily due to expenses incurred by 
+acquired businesses.  The period over period percentage increas es exceed the growth in revenue due to increased 
+spending at Subsidiary A.  The fluctuations in bad debt expense relate t o the timing of adjustments made to provisions for 
+uncollectable accounts receivable.  The increase in R&D tax credits for the year ended December 31, Year 0 was due 
+to an increase in claims made in the US and Australia.  Approxi mately $4.9 million of the total claim relates to 
+filings for prior years.  The movement in contingent considerat ion expenses relate to the adjustment to expected 
+earnout payments associated with acquisitions.  The expected earnout payments have decreased primarily as a result 
+of a reduction to revenue forecasts for two acquisitions.  Duri ng Q4 Year -1 the Company reversed an impairment 
+expense recorded during Q3 Year -1 relating to a $2 million custom er receivable as the Company was able to 
+successfully recover the receivable during Q4 Year -1.  The $2 million credit is included in the other expense amount 
+for Q4 Year -1.  A similar credit was not recorded in Q4 Year 0.    The increase for the fiscal year ended December 31, 
+Year 0 is primarily due to expenses incurred by acquired businesses. 
+Depreciation – Depreciation of property and equipment increased 57% or $1.5 mi llion for the quarter 
+ended December 31, 201 4 and 66% or $6.5 million for the fiscal year ended December 31, Year 0 over the same 
+periods in Year -1.  The increase in depreciation expense is primarily attributable to an increase in the carrying amount 
+of our property and equipment asset balance over the twelve month period ended December 31, Year 0 as a result of 
+acquisitions completed during this period. 
+Year 0 Year -1 $ % Year 0 Year -1 $ %
+Advertising and promotion 5.4         3.8           1.6          41% 20.2        13.2        7.0          53%
+Recruitment and training 3.2         1.5           1.7          119% 9.9          5.1          4.8          94%
+Bad debt expense (0.2)        0.7           (0.9)         NM 0.6          2.7          (2.1)         -78%
+R&D tax credits (3.6)        (4.1)          0.5          -12% (14.5)       (8.0)         (6.5)         81%
+Contingent consideration (1.8)        0.3           (2.0)         NM (1.1)         0.3          (1.4)         NM
+Other expense, net 1.9         0.5           1.4          298% 9.1          6.3          2.9          46%
+5.0        2.7           2.3          87% 24.3        19.6        4.7          24%
+Three months ended 
+December 31,
+Period-Over-Period 
+Change
+Fiscal Year ended   
+December 31,
+Period-Over-Period 
+Change
+($M, except percentages) ($M, except percentages)
+
+[Document 2, page 10]
+ 9  
+Other Income and Expenses: 
+The following tables display the breakdown of our other income and expenses: 
+ 
+ 
+Amortization of intangible assets – Amortization of intangible assets increased 48% or $14.1 million for 
+the quarter ended December 31, Year 0 and 45% or $54.0 million fo r the fiscal year ended December 31, Year 0 over 
+the same periods in Year -1. The increase in amortization expense is attributable to an increase in the carrying amount 
+of our intangible asset balance over the twelve month period en ded December 31, Year 0 as a result of acquisitions 
+completed during this period. 
+Foreign exchange – Most of our businesses are organized geographically so many of our expenses are 
+incurred in the same currency as our revenues, which mitigates some of our exposure to currency fluctuations.  For 
+the quarter ended December 31, 2014, we realized a foreign exch ange loss of $1.8 million compared to a gain of 
+$1.3 million for the quarter ended December 31, Year -1.  For the fiscal year ended December 31, Year 0 the foreign 
+exchange loss was $10.5 million compared to a foreign exchange gain of $0.8 million for the same period in Year -1.    
+During the three and twelve months ended December 31, Year 0 a $2.0 million and $9.6 million expense respectively, 
+was recorded relating to an intercompany loan with Subsidiary A denomina ted in Euros which did not exist in Year -1.  The 
+remaining foreign exchange gains and losses are due to realized  gains and losses on the settlement of certain non-
+US denominated liabilities and due to holding, or unrealized, losses on certain non-US denominated liabilities. 
+Share in net (income) loss of equity investees – Share in the net (income) loss of equity investees was 
+income of $0.1 million and income of $0.8 million for the three  and twelve months ended December 31, Year 0 
+respectively, compared to income of $0.1 million and income of $0.8 million for the same periods in Year -1. 
+ 
+Finance and other income – Finance and other income for the quarter ended December 31, Year 0 was $1.4 
+million compared to $0.2 million for the quarter ended December 31, Year -1.  During the fiscal year ended December 
+31, 2014, finance and other income was $4.1 million compared to  $1.0 million for the same period in Year -1.  The 
+increase in finance and other income for Q4 Year 0 primarily rela tes to $0.8 million of adjustments relating to the 
+acquired net tangible assets of an acquisition which closed in May 2013, and interest income earned on cash 
+balances held at Subsidiary A ($0.3 million for the year).  The increase  for the fiscal year ended December 31, Year 0 is 
+primarily due to $1.8 million of adjustments relating to the ac quired net tangible assets of two acquisitions which 
+closed in January and May Year -1 respectively.  Similar adjustments were not made in the comparable period in Year -1.  
+In addition a gain of $0.6 million relating to the sale of equity securities available-for-sale was recorded in the fiscal 
+year ended December 31, Year 0 and no similar gain was recorded in the fiscal year ended December 31, Year -1.   
+ 
+Year 0 Year -1 $ % Year 0 Year -1 $ %
+Amortization of intangible assets 43.2     29.1          14.1      48% 173.2       119.1    54.0       45%
+Foreign exchange (gain) loss 1.8        (1.3)           3.1        NM 10.5         (0.8)       11.3       NM
+Share in net (income) loss of
+  equity inv estees (0.1)       (0.1)           (0.0)       18% (0.8)          (0.8)       (0.1)       6%
+Finance and other income (1.4)       (0.2)           (1.2)       745% (4.1)          (1.0)       (3.1)       295%
+Bargain purchase gain (2.2)       (8.1)           5.9        -72% (2.2)          (8.1)       5.9        -72%
+Finance costs 5.8        2.2            3.6        169% 16.7         7.1        9.6        134%
+Income tax expense (recov ery) 17.6     12.0          5.6        46% 51.8         25.1      26.7       106%
+64.6     33.6          31.0      92% 245.0       140.7    104.3     74%
+NM - Not meaningful
+($M, except percentages) ($M, except percentages)
+Three months ended  
+December 31,
+Period-Over-
+Period Change
+Fiscal Year ended   
+December 31,
+Period-Over-
+Period Change
+
+[Document 2, page 11]
+ 1 0  
+Bargain purchase gain – Bargain purchase gains totalling $2.2 million in Q4 Year 0 and $8.1 million in Q4 
+Year -1 arose on one of the acquisitions made during each quarter because the fair value of the separately identifiable 
+assets and liabilities exceeded the total consideration paid, p rincipally due to the acquisition of certain assets that 
+will benefit the Company that had limited value to the seller. 
+ 
+Finance costs – Finance costs for the quarter ended December 31, Year 0 increas ed $3.6 million to $5.8 
+million, compared to $2.2 million for the quarter ended December 31, Year -1.  During the fiscal year ended December 
+31, 2014, finance costs increased $9.6 million to $16.7 million , from $7.1 million over the same period in Year -1.  
+The increase in finance costs pr imarily relates to increased in terest expense on our credit facilities resulting from 
+increased average borrowings in Year 0 compared to 2013, and $1.5  million of interest paid on the Company’s 
+debentures issued in Q4 Year 0. 
+ 
+Income taxes – We operate globally and we calculate our tax provision in each of the jurisdictions in which 
+we conduct business.  Our effective tax rate on a consolidated basis is, therefore, affected by the realization and 
+anticipated relative profitability of our operations in those v arious jurisdictions, as well as different tax rates that 
+apply and our ability to utilize tax losses and other credits.  For the quarter ended December 31, 2014, income tax 
+expense increased $5.6 million to $17.6 million compared to $12 .0 million for the quarter ended December 31, 
+Year -1.  During the fiscal year ended December 31, 2014, income tax expense increased $26.7 million to $51.8 million 
+compared to $25.1 million for the same period in Year -1.  Current tax expense as a percentage of adjusted net income 
+before tax was 12% and 16% for t he three and twelve months ende d December 31, Year 0 respectively, versus 8% 
+and 10% for the comparable periods in Year -1.  This rate, which has historically approximated our cash tax rate, has 
+ranged between 10% and 12% annually from Year -3 to Year -1.  The qua rterly rate can sometimes fall outside of the 
+annual range due to out of period adjustments.  As a result of the depletion of tax credits available to certain 
+Canadian entities and a proporti onately higher level of profita bility in the US, the rate has gradually increased in 
+Year 0.  In Q4 2014, a current tax expense of $1.3 million was re corded that will not actually result in a cash outlay 
+due to the utilization of R&D tax credits.  R&D tax credits in the amounts of $6.3 million and $10.2 million will be 
+utilized to offset taxes payable on taxable income for the Year -1  and Year 0 fiscal years respectively.  Current tax 
+expense however reflects gross taxes before the application of R&D tax credits.  The deferred income tax expense 
+increase of $0.6 million for the quarter ended December 31, 201 4 and decrease of $2.4 million for the fiscal year 
+ended December 31, 2014, relates to various items including changes in recognition of certain deferred income tax 
+assets.  
+ 
+ 
+Net Income and Earnings per Share: 
+Net income for the quarter ended December 31, Year 0 was $39.3 mi llion compared to net income of $42.5 
+million for the same period in Year -1.  On a per share basis this translated into a net income per diluted share of $1.86 
+in the quarter ended December 31, Year 0 compared to net income p er diluted share of $2.00 in the quarter ended 
+December 31, Year -1.  For the fiscal year ended December 31, Year 0 , net income was $103.1 million or $4.87 per 
+diluted share compared to $93.1 million or $4.39 per diluted sh are for the same period in Year -1.  There were no 
+changes in the number of shares outstanding.   
+Adjusted EBITA: 
+For the quarter ended December 31, 2014, Adjusted EBITA increased to $103.9 million compared to $76.1 
+million in the quarter ended Dece mber 31, Year -1 representing an increase of 37%.  Adjusted EBITA margin was 
+24% for the quarter ended December 31, Year 0 and 22% for the sam e period in Year -1.  For the fiscal year ended 
+December 31, 2014, Adjusted EBITA increased to $348.1 million c ompared to $233.8 million during the same 
+period in 2013, representing an increase of 49%.  Adjusted EBIT A margin was 21% in the fiscal year ended 
+December 31, Year 0 and 19% for the same period in Year -1.   
+ 
+
+[Document 2, page 12]
+ 1 1  
+See “Non-IFRS Measures” for a description of Adjusted EBITA and Adjusted EBITA margin. 
+The following table reconciles Adjusted EBITA to net income:  
+ 
+ 
+Adjusted net income: 
+For the quarter ended December 31, 2014, Adjusted net income in creased to $86.6 million from $69.2 
+million for the quarter ended December 31, 2013, representing a n increase of 25%.  Adjusted net income margin 
+was 20% for both the quarters ended December 31, Year 0 and Decem ber 31, Year -1.  For the fiscal year ended 
+December 31, 2014, Adjusted net income increased to $274.3 mill ion from $206.8 million during the same period 
+in 2013, representing an increase of 33%.  Adjusted net income margin was 16% in the fiscal year ended December 
+31, Year 0 and 17% for the comparable period in Year -1.  See “Non-IFRS Measures” for a description of Adjusted net 
+income and Adjusted net income margin.   
+ 
+The following table reconciles Adjusted net income to net income:  
+ 
+    
+Year 0 Year -1 Year 0 Year -1
+Total revenue 439.8       340.3    1,669.3   1,210.8  
+Net income 39.3         42.5      103.1     93.1       
+Adjusted for:
+Income tax expense (recovery) 17.6          12.0      51.8       25.1       
+Foreign exchange (gain) loss 1.8            (1.3)       10.5       (0.8)       
+Share in net (income) loss of equity investees (0.1)           (0.1)       (0.8)        (0.8)       
+Finance and other income (1.4)           (0.2)       (4.1)        (1.0)       
+Bargain purchase gain (2.2)           (8.1)       (2.2)        (8.1)       
+Finance costs 5.8            2.2        16.7       7.1        
+Amortization of intangible assets 43.2          29.1      173.2     119.1    
+Adjusted EBITA 103.9        76.1      348.1     233.8    
+Adjusted EBITA margin 24% 22% 21% 19%
+Three months ended  
+December 31,
+Fiscal Year ended  
+December 31,
+($M, except percentages) ($M, except percentages)
+Year 0 Year -1 Year 0 Year -1
+Total revenue 439.8       340.3    1,669.3   1,210.8  
+Net income 39.3         42.5      103.1     93.1       
+Adjusted for:
+Amortization of intangible assets 43.2          29.1      173.2     119.1    
+Bargain purchase gain (2.2)           (8.1)       (2.2)        (8.1)       
+Deferred income tax expense (recovery) 6.3            5.7        0.2         2.6        
+Adjusted net income 86.6          69.2      274.3     206.8    
+Adjusted net income margin 20% 20% 16% 17%
+($M, except percentages) ($M, except percentages)
+Three months ended  
+December 31,
+Fiscal Year ended  
+December 31,
+
+[Document 2, page 13]
+ 1 2  
+Quarterly Results (unaudited) 
+ 
+ 
+  We experience seasonality in our operating results in that Adjusted Net Income margins in the first quarter 
+of every year are typically lower than margins achieved in the second, third and fourth quarters.  The key drivers 
+for the lower margins are increas ed payroll tax costs associate d with our annual bonus payments that are made in 
+the month of March, and the fact that historically there has be en a consistent focus at year end to complete sales 
+implementation projects which generally translates into increased professional services revenue in the fourth quarter 
+and decreased professional services revenue in the first quarter.  Our quarterly results may also fluctuate as a result 
+of the various acquisitions which may be completed by the Compa ny in any given quarter.  We may experience 
+variations in our net income on a quarterly basis depending upo n the timing of certain expenses or gains, which 
+may include changes in provisions, acquired contract liabilitie s, bargain purchase gains and gains or losses on the 
+sale of financial and other assets.  
+ 
+ROIC plus Organic Growth 
+We believe the metric of ROIC plus organic Net Revenue growth i s a proxy for the annual increase in 
+shareholders’ value.  The table below summarizes this metric for Year -1 and Year 0.  Further discussion on this metric 
+is included in the Company’s annual letters to shareholders available on [removed] at [removed].  For acquired 
+companies, organic Net Revenue growth is calculated as the diff erence between actual Net Revenues achieved by 
+each company in the financial p eriod following acquisition comp ared to the Net Revenues they achieved in the 
+corresponding financial period preceding the date of acquisition by Company X. 
+ 
+   
+See “Non-IFRS Measures” for a description of Adjusted Net Incom e, Average Invested Capital, ROIC and Net 
+Revenue. 
+Mar. 31 Jun. 30 Sep. 30 Dec. 31 Mar. 31 Jun. 30 Sep. 30 Dec. 31
+Year -1 Year -1 Year -1 Year -1 Year 0 Year 0 Year 0 Year 0
+Revenue 256.4      298.2     315.9      340.3     394.8      415.9      418.8      439.8      
+Net Income 9.2          19.2       22.2       42.5       8.9         23.0       31.9       39.3       
+Adjusted Net Income 33.3        50.1       54.1       69.2       53.3       65.0       69.3       86.6       
+Net Income per share
+   Basic & diluted 0.43 0.91 1.05 2.00 0.42 1.08 1.51 1.86
+Adjusted Net Income per share
+   Basic & diluted 1.57 2.36 2.55 3.26 2.52 3.07 3.27 4.09
+Quarter Ended
+($M, except per share amounts)
+Year 0 Year -1
+Adjusted Net Income 274         207         
+Average Invested Capital 739         585         
+ROIC 37% 35%
+Organic Net Revenue  growth (YoY) 3% 4%
+ROIC + organic Net Revenue  growth 40% 39%
+Fiscal Year ended 
+December 31,
+($M, except percentages)
+
+[Document 2, page 14]
+ 1 3  
+Acquisition of Subsidiary A (“Subsidiary A”) 
+On December 31, 2013, the Company acquired 100% of the shares of Subsidiary A for aggregate cash consideration 
+of approximately $342 million (€248 million).  The tables below  provide certain supplemental income statement 
+and cash flow information of Subsidiary A for the three and twelve months ended December 31, Year 0. Subsidiary A is not considered 
+a reportable operating segment of Company X, however, management has chosen to provide certain supplemental 
+financial information to provide  greater clarity into the opera ting performance and cash flow from operations of 
+Subsidiary A. 
+ 
+ 
+Supplemental financial information
+($M, except percentages)
+(Unaudited) 
+Company X 
+Company X 
+(excluding Subsidiary A) Subsidiary A Consolidated
+Company X 
+Company X 
+(excluding 
+Subsidiary A) Subsidiary A Consolidated
+Revenue
+Licenses 30.5 $               3.2 $         33.7 $          110.0 $           8.9 $          118.9 $        
+Professional services 81.9                  23.5          105.4           309.7              86.4           396.1           
+Hardw are and other 37.3                  0.3            37.5             138.3              1.0             139.3           
+Maintenance and other recurring 232.9                30.3          263.1           882.8              132.2         1,015.0        
+382.6               57.2          439.8           1,440.8           228.5         1,669.3        
+Expenses 284.3                51.5          335.8           1,116.8           204.4         1,321.3        
+Adjusted EBITA 98.2                  5.7            103.9           324.0              24.1           348.1           
+Adjusted EBITA margin 26% 10% 24% 22% 11% 21%
+Net Income 43.9 $               (4.6) $        39.3 $          121.9 $           (18.8) $       103.1 $        
+Cash flow s from operating activities:
+Net income 43.9 $               (4.6) $        39.3 $          121.9 $           (18.8) $       103.1 $        
+Adjustments to reconcile net income to
+net cash flow s from operations, including taxes paid: 55.7                 11.5          67.1             194.8              45.3           240.1           
+Change in non-cash operating w orking
+capital 0.2                    (9.7)           (9.5)             3.9                  (5.6)            (1.7)             
+Cash flow s from operating activities 99.8 $               (2.9) $        96.9 $          320.5 $           21.0 $        341.5 $        
+Three months ended December 31, Year 0 Fiscal Year ended December 31, Year 0
+Adjusted EBITA to net income reconciliation
+($M , except percentages)
+(Unaudited)
+Company X 
+Company X 
+(excluding Subsidiary A) Subsidiary A Consolidated
+Company X 
+Company X 
+(excluding Subsidiary A) Subsidiary A Consolidated
+Total revenue 382.6$               57.2 $       439.8 $        1,440.8 $          228.5 $      1,669.3 $      
+Net income 43.9                   (4.6)          39.3             121.9                (18.8)          103.1            
+Adjusted for:
+I ncom e tax expense 20.0                    (2.4)          17.6             58.6                  (6.8)            51.8              
+Other expenses, net 0.2                      3.6            3.8               9.3                    10.7           20.0              
+Amortization of intangible assets 34.1                    9.1            43.2             134.3                38.9           173.2            
+Adjusted E BI TA 98.2                    5.7            103.9           324.0                24.1           348.1            
+Adjusted EBITA margin 26% 10% 24% 22% 11% 21%
+Three months ended December 31, Year 0 Fiscal Year ended December 31, Year 0

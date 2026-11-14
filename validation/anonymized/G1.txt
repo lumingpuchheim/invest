@@ -1,0 +1,1789 @@
+
+
+[Document 1, page 1]
+Company X
+Year 0
+ANNU AL REPORT
+
+[Document 1, page 2]
+Business Activities
+Company X is a holding company owning subsidiaries that engage in a number of diverse
+business activities including property and casualty insurance and reinsurance, freight rail transportation, utilities
+and energy, finance, manufacturing, services and retailing. Included in the group of subsidiaries that underwrite
+property and casualty insurance and reinsurance is Subsidiary E, the third largest private passenger auto insurer in the
+United States and two of the largest reinsurers in the world, Subsidiary F and the Company X Reinsurance
+Group. Other subsidiaries that underwrite property and casualty insurance include Subsidiary G
+and affiliated insurance entities, Subsidiary H, Subsidiary I, U.S. Liability Insurance
+Company, Subsidiary K, Subsidiary L, Subsidiary M, Subsidiary N
+and several other subsidiaries referred to as the “Subsidiary B.”
+Subsidiary O (“Subsidiary O”), acquired by Company X on February 12, 2010, operates
+one of the largest railroad systems in North America. In serving the Region P, Region Q and the Western,
+Southwestern and Southeastern regions and ports of the U.S., Subsidiary O transports a range of products and
+commodities derived from manufacturing, agricultural and natural resource industries. Subsidiary P
+Holdings Company (“Subsidiary P”) is an international energy holding company owning a wide variety of
+operating companies engaged in the generation, transmission and distribution of energy. Among Subsidiary P
+operating energy companies are Subsidiary Q and Subsidiary Q; Subsidiary P;
+Subsidiary R and Subsidiary S; and Subsidiary T and Subsidiary U
+Gas. In addition, Subsidiary P owns Subsidiary V, a real estate brokerage firm.
+Company X finance and financial products businesses primarily engage in proprietary investing strategies
+(Subsidiary D), commercial and consumer lending (Subsidiary C and Subsidiary Y)
+and transportation equipment and furniture leasing (Subsidiary Z and Subsidiary AA). Subsidiary AB is a wholesale
+distributor of groceries and nonfood items to discount retailers, convenience stores, quick service restaurants and
+others. Subsidiary AE is an international association of approximately 130 manufacturing and service
+businesses that operate independently within diverse business sectors.
+Numerous business activities are conducted through Company X other manufacturing, services and retailing
+subsidiaries. Subsidiary AF is the world’s largest manufacturer of tufted broadloom carpet. Subsidiary AG is
+a formulator, manufacturer and retailer of architectural and industrial coatings. Subsidiary AH is a leading
+manufacturer of insulation and building products. Subsidiary AI is a manufacturer of face brick and
+concrete masonry products. Subsidiary AJ produces steel connector products and engineering software for the
+building components market. Subsidiary AK, Subsidiary AL, Subsidiary AM, Subsidiary AN, Subsidiary AO, H.H. Brown Shoe
+Group and Subsidiary AQ manufacture, license and distribute apparel and footwear under a variety of brand
+names. Subsidiary AR provides training to aircraft operators. Subsidiary AS provides fractional ownership
+programs for general aviation aircraft. Subsidiary AT, Subsidiary AU, Subsidiary AV
+and Subsidiary AW are retailers of home furnishings. Subsidiary AX, Subsidiary AY and Ben Bridge
+Jeweler are retailers of fine jewelry.
+In addition, other manufacturing, service and retail businesses include: Subsidiary BA, a publisher of a
+daily and Sunday newspaper; Subsidiary BB, a manufacturer and seller of boxed chocolates and other
+confectionery products; Subsidiary BC, a diversified manufacturer and distributor of commercial and industrial
+products; Subsidiary BD, a designer, manufacturer and distributor of high-quality picture framing products; Subsidiary BE
+International, a manufacturer of equipment for the livestock and agricultural industries; International Dairy
+Queen, a licensor and service provider to about 6,000 stores that offer prepared dairy treats and food; The
+Pampered Chef, the premier direct seller of kitchen tools in the U.S.; Subsidiary BH, a leading manufacturer of
+leisure vehicles in the U.S.; Subsidiary BI, the leading global distributor of corporate news, multimedia and
+regulatory filings; Subsidiary BJ, an industry leader in the metal cutting tools business; Subsidiary BK,
+Inc., a leading distributor of electronic components and Subsidiary BL, a leading jewelry manufacturer.
+Operating decisions for the various Company X businesses are made by managers of the business units.
+Investment decisions and all other capital allocation decisions are made for Company X and its subsidiaries by
+the Chairman, in consultation with the Vice Chairman. the Chairman is Chairman and the Vice Chairman is Vice
+Chairman of Company X Board of Directors.
+************
+
+[Document 1, page 3]
+Company X
+Year 0 ANNUAL REPORT
+TABLE OF CONTENTS
+Business Activities ....................................... Inside Front Cover
+Corporate Performance vs. the S&P 500 .................................. 2
+Chairman’s Letter* ................................................... 3
+Selected Financial Data For The Past Five Years ............................ 2 7
+Acquisition Criteria ................................................... 2 8
+Management’s Report on Internal Control Over Financial Reporting ............ 2 8
+Report of Independent Registered Public Accounting Firm .................... 2 9
+Consolidated Financial Statements ....................................... 3 0
+Management’s Discussion .............................................. 6 7
+Owner’s Manual ..................................................... 9 7
+Common Stock Data .................................................. 1 0 3
+Biennial Letter to Company X Managers (“All-Stars”) ......................... 1 0 4
+Operating Companies ................................................. 1 0 6
+Directors and Officers of the Company ....................... Inside Back Cover
+*Copyright© Year +1 By the Chairman
+All Rights Reserved
+
+[Document 1, page 4]
+Company X Corporate Performance vs. the S&P 500
+Annual Percentage Change
+Year
+in Per-Share
+Book Value of
+Company X
+(1)
+in S&P 500
+with Dividends
+Included
+(2)
+Relative
+Results
+(1)-(2)
+Year -45 ................................................... 23.8 10.0 13.8
+Year -44 ................................................... 20.3 (11.7) 32.0
+Year -43 ................................................... 11.0 30.9 (19.9)
+Year -42 ................................................... 19.0 11.0 8.0
+Year -41 ................................................... 16.2 (8.4) 24.6
+Year -40 ................................................... 12.0 3.9 8.1
+Year -39 ................................................... 16.4 14.6 1.8
+Year -38 ................................................... 21.7 18.9 2.8
+Year -37 ................................................... 4 . 7 (14.8) 19.5
+Year -36 ................................................... 5 . 5 (26.4) 31.9
+Year -35 ................................................... 21.9 37.2 (15.3)
+Year -34 ................................................... 59.3 23.6 35.7
+Year -33 ................................................... 31.9 (7.4) 39.3
+Year -32 ................................................... 24.0 6.4 17.6
+Year -31 ................................................... 35.7 18.2 17.5
+Year -30 ................................................... 19.3 32.3 (13.0)
+Year -29 ................................................... 31.4 (5.0) 36.4
+Year -28 ................................................... 40.0 21.4 18.6
+Year -27 ................................................... 32.3 22.4 9.9
+Year -26 ................................................... 13.6 6.1 7.5
+Year -25 ................................................... 48.2 31.6 16.6
+Year -24 ................................................... 26.1 18.6 7.5
+Year -23 ................................................... 19.5 5.1 14.4
+Year -22 ................................................... 20.1 16.6 3.5
+Year -21 ................................................... 44.4 31.7 12.7
+Year -20 ................................................... 7 . 4 (3.1) 10.5
+Year -19 ................................................... 39.6 30.5 9.1
+Year -18 ................................................... 20.3 7.6 12.7
+Year -17 ................................................... 14.3 10.1 4.2
+Year -16 ................................................... 13.9 1.3 12.6
+Year -15 ................................................... 43.1 37.6 5.5
+Year -14 ................................................... 31.8 23.0 8.8
+Year -13 ................................................... 34.1 33.4 .7
+Year -12 ................................................... 48.3 28.6 19.7
+Year -11 ................................................... . 5 21.0 (20.5)
+Year -10 ...................................................
+6 . 5 (9.1) 15.6
+Year -9 ................................................... (6.2) (11.9) 5.7
+Year -8 ................................................... 10.0 (22.1) 32.1
+Year -7 ................................................... 21.0 28.7 (7.7)
+Year -6 ................................................... 10.5 10.9 (.4)
+Year -5 ................................................... 6 . 4 4 . 9 1 . 5
+Year -4 ................................................... 18.4 15.8 2.6
+Year -3 ................................................... 11.0 5.5 5.5
+Year -2 ................................................... (9.6) (37.0) 27.4
+Year -1 ................................................... 19.8 26.5 (6.7)
+Year 0 ................................................... 13.0 15.1 (2.1)
+Compounded Annual Gain – Year -45-Year 0 ....................... 20.2% 9.4% 10.8
+Overall Gain – Year -46-Year 0 .................................. 490,409% 6,262%
+Notes: Data are for calendar years with these exceptions: Year -45 and 1966, year ended 9/30; 1967, 15 months ended
+12/31.
+Starting in 1979, accounting rules required insurance companies to value the equity securities they hold at market
+rather than at the lower of cost or market, which was previously the requirement. In this table, Company X results
+through Year -32 have been restated to conform to the changed rules. In all other respects, the results are calculated using
+the numbers originally reported.
+The S&P 500 numbers are pre-tax whereas the Company X numbers are after-tax. If a corporation such as Company X
+were simply to have owned the S&P 500 and accrued the appropriate taxes, its results would have lagged the S&P 500
+in years when that index showed a positive return, but would have exceeded the S&P 500 in years when the index
+showed a negative return. Over the years, the tax costs would have caused the aggregate lag to be substantial.
+2
+
+[Document 1, page 5]
+Company X
+To the Shareholders of Company X:
+The per-share book value of both our Class A and Class B stock increased by 13% in Year 0. Over the
+last 46 years (that is, since present management took over), book value has grown from $19 to $95,453, a rate of
+20.2% compounded annually.*
+The highlight of Year 0 was our acquisition of Subsidiary O, a purchase that’s working
+out even better than I expected. It now appears that owning this railroad will increase Company X “normal”
+earning power by nearly 40% pre-tax and by well over 30% after-tax. Making this purchase increased our share
+count by 6% and used $22 billion of cash. Since we’ve quickly replenished the cash, the economics of this
+transaction have turned out very well.
+A “normal year,” of course, is not something that either the Vice Chairman, Vice Chairman of Company X
+and my partner, or I can define with anything like precision. But for the purpose of estimating our current earning
+power, we are envisioning a year free of a mega-catastrophe in insurance and possessing a general business
+climate somewhat better than that of Year 0 but weaker than that of Year -5 or Year -4. Using these assumptions, and
+several others that I will explain in the “Investment” section, I can estimate that the normal earning power of the
+assets we currently own is about $17 billion pre-tax and $12 billion after-tax, excluding any capital gains or
+losses. Every day the Vice Chairman and I think about how we can build on this base.
+Both of us are enthusiastic about Subsidiary O future because railroads have major cost and environmental
+advantages over trucking, their main competitor. Last year Subsidiary O moved each ton of freight it carried a record
+500 miles on a single gallon of diesel fuel. That’s three times more fuel-efficient than trucking is, which means
+our railroad owns an important advantage in operating costs. Concurrently, our country gains because of reduced
+greenhouse emissions and a much smaller need for imported oil. When traffic travels by rail, society benefits.
+Over time, the movement of goods in the United States will increase, and Subsidiary O should get its full
+share of the gain. The railroad will need to invest massively to bring about this growth, but no one is better
+situated than Company X to supply the funds required. However slow the economy, or chaotic the markets, our
+checks will clear.
+Last year – in the face of widespread pessimism about our economy – we demonstrated our enthusiasm
+for capital investment at Company X by spending $6 billion on property and equipment. Of this amount,
+$5.4 billion – or 90% of the total – was spent in the United States. Certainly our businesses will expand abroad in
+the future, but an overwhelming part of their future investments will be at home. In 2011, we will set a new
+record for capital spending – $8 billion – and spend all of the $2 billion increase in the United States.
+Money will always flow toward opportunity, and there is an abundance of that in America.
+Commentators today often talk of “great uncertainty.” But think back, for example, to December 6,
+1941, October 18, Year -23 and September 10, Year -9. No matter how serene today may be, tomorrow is always
+uncertain.
+* All per-share figures used in this report apply to Company X A shares. Figures for the B shares are
+1/1500th of those shown for A.
+3
+
+[Document 1, page 6]
+Don’t let that reality spook you. Throughout my lifetime, politicians and pundits have constantly
+moaned about terrifying problems facing America. Yet our citizens now live an astonishing six times better than
+when I was born. The prophets of doom have overlooked the all-important factor that is certain: Human potential
+is far from exhausted, and the American system for unleashing that potential – a system that has worked wonders
+for over two centuries despite frequent interruptions for recessions and even a Civil War – remains alive and
+effective.
+We are not natively smarter than we were when our country was founded nor do we work harder. But
+look around you and see a world beyond the dreams of any colonial citizen. Now, as in 1776, 1861, 1932 and
+1941, America’s best days lie ahead.
+Performance
+the Vice Chairman and I believe that those entrusted with handling the funds of others should establish
+performance goals at the onset of their stewardship. Lacking such standards, managements are tempted to shoot
+the arrow of performance and then paint the bull’s-eye around wherever it lands.
+In Company X case, we long ago told you that our job is to increase per-share intrinsic value at a rate
+greater than the increase (including dividends) of the S&P 500. In some years we succeed; in others we fail. But,
+if we are unable over time to reach that goal, we have done nothing for our investors, who by themselves could
+have realized an equal or better result by owning an index fund.
+The challenge, of course, is the calculation of intrinsic value. Present that task to the Vice Chairman and me
+separately, and you will get two different answers. Precision just isn’t possible.
+To eliminate subjectivity, we therefore use an understated proxy for intrinsic-value – book value –
+when measuring our performance. To be sure, some of our businesses are worth far more than their carrying
+value on our books. (Later in this report, we’ll present a case study.) But since that premium seldom swings
+wildly from year to year, book value can serve as a reasonable device for tracking how we are doing.
+The table on page 2 shows our 46-year record against the S&P, a performance quite good in the earlier
+years and now only satisfactory. The bountiful years, we want to emphasize, will never return. The huge sums of
+capital we currently manage eliminate any chance of exceptional performance. We will strive, however, for
+better-than-average results and feel it fair for you to hold us to that standard.
+Yearly figures, it should be noted, are neither to be ignored nor viewed as all-important. The pace of
+the earth’s movement around the sun is not synchronized with the time required for either investment ideas or
+operating decisions to bear fruit. At Subsidiary E, for example, we enthusiastically spent $900 million last year on
+advertising to obtain policyholders who deliver us no immediate profits. If we could spend twice that amount
+productively, we would happily do so though short-term results would be further penalized. Many large
+investments at our railroad and utility operations are also made with an eye to payoffs well down the road.
+To provide you a longer-term perspective on performance, we present on the facing page the yearly
+figures from page 2 recast into a series of five-year periods. Overall, there are 42 of these periods, and they tell
+an interesting story. On a comparative basis, our best years ended in the early Year -30s. The market’s golden period,
+however, came in the 17 following years, with Company X achieving stellar absolute returns even as our relative
+advantage narrowed.
+After 1999, the market stalled (or have you already noticed that?). Consequently, the satisfactory
+performance relative to the S&P that Company X has achieved since then has delivered only moderate absolute
+results.
+Looking forward, we hope to average several points better than the S&P – though that result is, of
+course, far from a sure thing. If we succeed in that aim, we will almost certainly produce better relative results in
+bad years for the stock market and suffer poorer results in strong markets.
+4
+
+[Document 1, page 7]
+Company X Corporate Performance vs. the S&P 500 by Five-Year Periods
+Annual Percentage Change
+Five-Year Period
+in Per-Share
+Book Value of
+Company X
+(1)
+in S&P 500
+with Dividends
+Included
+(2)
+Relative
+Results
+(1)-(2)
+Year -45-Year -41 ............................................... 17.2 5.0 12.2
+Year -44-Year -40 ............................................... 14.7 3.9 10.8
+Year -43-Year -39 ............................................... 13.9 9.2 4.7
+Year -42-Year -38 ............................................... 16.8 7.5 9.3
+Year -41-Year -37 ............................................... 17.7 2.0 15.7
+Year -40-Year -36 ............................................... 15.0 (2.4) 17.4
+Year -39-Year -35 ............................................... 13.9 3.2 10.7
+Year -38-Year -34 ............................................... 20.8 4.9 15.9
+Year -37-Year -33 ............................................... 23.4 (0.2) 23.6
+Year -36-Year -32 ............................................... 24.4 4.3 20.1
+Year -35-Year -31 ............................................... 30.1 14.7 15.4
+Year -34-Year -30 ............................................... 33.4 13.9 19.5
+Year -33-Year -29 ............................................... 29.0 8.1 20.9
+Year -32-Year -28 ............................................... 29.9 14.1 15.8
+Year -31-Year -27 ............................................... 31.6 17.3 14.3
+Year -30-Year -26 ............................................... 27.0 14.8 12.2
+Year -29-Year -25 ............................................... 32.6 14.6 18.0
+Year -28-Year -24 ............................................... 31.5 19.8 11.7
+Year -27-Year -23 ............................................... 27.4 16.4 11.0
+Year -26-Year -22 ............................................... 25.0 15.2 9.8
+Year -25-Year -21 ............................................... 31.1 20.3 10.8
+Year -24-Year -20 ............................................... 22.9 13.1 9.8
+Year -23-Year -19 ............................................... 25.4 15.3 10.1
+Year -22-Year -18 ............................................... 25.6 15.8 9.8
+Year -21-Year -17 ............................................... 24.4 14.5 9.9
+Year -20-Year -16 ............................................... 18.6 8.7 9.9
+Year -19-Year -15 ............................................... 25.6 16.5 9.1
+Year -18-Year -14 ............................................... 24.2 15.2 9.0
+Year -17-Year -13 ............................................... 26.9 20.2 6.7
+Year -16-Year -12 ............................................... 33.7 24.0 9.7
+Year -15-Year -11 ............................................... 30.4 28.5 1.9
+Year -14-Year -10 ............................................... 22.9 18.3 4.6
+Year -13-Year -9 ............................................... 14.8 10.7 4.1
+Year -12-Year -8 ............................................... 10.4 (0.6) 11.0
+Year -11-Year -7 ............................................... 6
+. 0 (0.6) 6.6
+Year -10-Year -6 ............................................... 8 . 0 (2.3) 10.3
+Year -9-Year -5 ............................................... 8 . 0 0 . 6 7 . 4
+Year -8-Year -4 ............................................... 13.1 6.2 6.9
+Year -7-Year -3 ............................................... 13.3 12.8 0.5
+Year -6-Year -2 ............................................... 6 . 9 (2.2) 9.1
+Year -5-Year -1 ............................................... 8 . 6 0 . 4 8 . 2
+Year -4-Year 0 ............................................... 10.0 2.3 7.7
+Notes: The first two periods cover the five years beginning September 30 of the previous year. The third period covers
+63 months beginning September 30, Year -44 to December 31, Year -39. All other periods involve calendar years.
+The other notes on page 2 also apply to this table.
+5
+
+[Document 1, page 8]
+Intrinsic Value – Today and Tomorrow
+Though Company X intrinsic value cannot be precisely calculated, two of its three key pillars can be
+measured. the Vice Chairman and I rely heavily on these measurements when we make our own estimates of Company X
+value.
+The first component of value is our investments: stocks, bonds and cash equivalents. At yearend these
+totaled $158 billion at market value.
+Insurance float – money we temporarily hold in our insurance operations that does not belong to us –
+funds $66 billion of our investments. This float is “free” as long as insurance underwriting breaks even, meaning
+that the premiums we receive equal the losses and expenses we incur. Of course, underwriting results are volatile,
+swinging erratically between profits and losses. Over our entire history, though, we’ve been significantly
+profitable, and I also expect us to average breakeven results or better in the future. If we do that, all of our
+investments – those funded both by float and by retained earnings – can be viewed as an element of value for
+Company X shareholders.
+Company X second component of value is earnings that come from sources other than investments and
+insurance underwriting. These earnings are delivered by our 68 non-insurance companies, itemized on page 106.
+In Company X early years, we focused on the investment side. During the past two decades, however, we’ve
+increasingly emphasized the development of earnings from non-insurance businesses, a practice that will
+continue.
+The following tables illustrate this shift. In the first table, we present per-share investments at decade
+intervals beginning in 1970, three years after we entered the insurance business. We exclude those investments
+applicable to minority interests.
+Yearend
+Per-Share
+Investments Period
+Compounded Annual Increase
+in Per-Share Investments
+Year -40 ................... $ 6 6
+Year -30 ................... 7 5 4 Year -40-Year -30 27.5%
+Year -20 ................... 7,798 Year -30-Year -20 26.3%
+Year -10 ................... 50,229 Year -20-Year -10 20.5%
+Year 0 ................... 94,730 Year -10-Year 0 6.6%
+Though our compounded annual increase in per-share investments was a healthy 19.9% over the
+40-year period, our rate of increase has slowed sharply as we have focused on using funds to buy operating
+businesses.
+The payoff from this shift is shown in the following table, which illustrates how earnings of our
+non-insurance businesses have increased, again on a per-share basis and after applicable minority interests.
+Year
+Per-Share
+Pre-Tax Earnings Period
+Compounded Annual Increase in
+Per-Share Pre-Tax Earnings
+Year -40 ............ $ 2.87
+Year -30 ............ 19.01 Year -40-Year -30 20.8%
+Year -20 ............ 102.58 Year -30-Year -20 18.4%
+Year -10 ............ 918.66 Year -20-Year -10 24.5%
+Year 0 ............ 5,926.04 Year -10-Year 0 20.5%
+6
+
+[Document 1, page 9]
+For the forty years, our compounded annual gain in pre-tax, non-insurance earnings per share is 21.0%.
+During the same period, Company X stock price increased at a rate of 22.1% annually. Over time, you can expect
+our stock price to move in rough tandem with Company X investments and earnings. Market price and intrinsic
+value often follow very different paths – sometimes for extended periods – but eventually they meet.
+There is a third, more subjective, element to an intrinsic value calculation that can be either positive or
+negative: the efficacy with which retained earnings will be deployed in the future. We, as well as many other
+businesses, are likely to retain earnings over the next decade that will equal, or even exceed, the capital we presently
+employ. Some companies will turn these retained dollars into fifty-cent pieces, others into two-dollar bills.
+This “what-will-they-do-with-the-money” factor must always be evaluated along with the
+“what-do-we-have-now” calculation in order for us, or anybody, to arrive at a sensible estimate of a company’s
+intrinsic value. That’s because an outside investor stands by helplessly as management reinvests his share of the
+company’s earnings. If a CEO can be expected to do this job well, the reinvestment prospects add to the
+company’s current value; if the CEO’s talents or motives are suspect, today’s value must be discounted. The
+difference in outcome can be huge. A dollar of then-value in the hands of Company 21 or Company 22 CEOs in the late Year -50s had a far different destiny than did a dollar entrusted to Person 35.
+************
+the Vice Chairman and I hope that the per-share earnings of our non-insurance businesses continue to increase at a
+decent rate. But the job gets tougher as the numbers get larger. We will need both good performance from our
+current businesses and more major acquisitions. We’re prepared. Our [removed] has been reloaded, and my
+trigger finger is itchy.
+Partially offsetting our anchor of size are several important advantages we have. First, we possess a
+cadre of truly skilled managers who have an unusual commitment to their own operations and to Company X.
+Many of our CEOs are independently wealthy and work only because they love what they do. They are
+volunteers, not mercenaries. Because no one can offer them a job they would enjoy more, they can’t be lured
+away.
+At Company X, managers can focus on running their businesses: They are not subjected to meetings at
+headquarters nor financing worries nor Wall Street harassment. They simply get a letter from me every two years
+(it’s reproduced on pages 104-105) and call me when they wish. And their wishes do differ: There are managers
+to whom I have not talked in the last year, while there is one with whom I talk almost daily. Our trust is in people
+rather than process. A “hire well, manage little” code suits both them and me.
+Company X CEOs come in many forms. Some have MBAs; others never finished college. Some use
+budgets and are by-the-book types; others operate by the seat of their pants. Our team resembles a baseball squad
+composed of all-stars having vastly different batting styles. Changes in our line-up are seldom required.
+Our second advantage relates to the allocation of the money our businesses earn. After meeting the
+needs of those businesses, we have very substantial sums left over. Most companies limit themselves to
+reinvesting funds within the industry in which they have been operating. That often restricts them, however, to a
+“universe” for capital allocation that is both tiny and quite inferior to what is available in the wider world.
+Competition for the few opportunities that are available tends to become fierce. The seller has the upper hand, as
+a girl might if she were the only female at a party attended by many boys. That lopsided situation would be great
+for the girl, but terrible for the boys.
+At Company X we face no institutional restraints when we deploy capital. the Vice Chairman and I are limited only
+by our ability to understand the likely future of a possible acquisition. If we clear that hurdle – and frequently we
+can’t – we are then able to compare any one opportunity against a host of others.
+7
+
+[Document 1, page 10]
+When I took control of Company X in 1965, I didn’t exploit this advantage. Company X was then only in
+textiles, where it had in the previous decade lost significant money. The dumbest thing I could have done was to
+pursue “opportunities” to improve and expand the existing textile operation – so for years that’s exactly what I
+did. And then, in a final burst of brilliance, I went out and bought another textile company. Aaaaaaargh!
+Eventually I came to my senses, heading first into insurance and then into other industries.
+There is even a supplement to this world-is-our-oyster advantage: In addition to evaluating the
+attractions of one business against a host of others, we also measure businesses against opportunities available in
+marketable securities, a comparison most managements don’t make. Often, businesses are priced ridiculously
+high against what can likely be earned from investments in stocks or bonds. At such moments, we buy securities
+and bide our time.
+Our flexibility in respect to capital allocation has accounted for much of our progress to date. We have
+been able to take money we earn from, say, Subsidiary BB or Subsidiary BI (two of our best-run businesses, but
+also two offering limited reinvestment opportunities) and use it as part of the stake we needed to buy Subsidiary O.
+Our final advantage is the hard-to-duplicate culture that permeates Company X. And in businesses,
+culture counts.
+To start with, the directors who represent you think and act like owners. They receive token
+compensation: no options, no restricted stock and, for that matter, virtually no cash. We do not provide them
+directors and officers liability insurance, a given at almost every other large public company. If they mess up
+with your money, they will lose their money as well. Leaving my holdings aside, directors and their families own
+Company X shares worth more than $3 billion. Our directors, therefore, monitor Company X actions and results
+with keen interest and an owner’s eye. You and I are lucky to have them as stewards.
+This same owner-orientation prevails among our managers. In many cases, these are people who have
+sought out Company X as an acquirer for a business that they and their families have long owned. They came to us
+with an owner’s mindset, and we provide an environment that encourages them to retain it. Having managers
+who love their businesses is no small advantage.
+Cultures self-propagate. Person 36 once said, “You shape your houses and then they shape
+you.” That wisdom applies to businesses as well. Bureaucratic procedures beget more bureaucracy, and imperial
+corporate palaces induce imperious behavior. (As one wag put it, “You know you’re no longer CEO when you
+get in the back seat of your car and it doesn’t move.”) At Company X “World Headquarters” our annual rent is
+$270,212. Moreover, the home-office investment in furniture, art, Company 6 dispenser, lunch room, high-tech
+equipment – you name it – totals $301,363. As long as the Vice Chairman and I treat your money as if it were our own,
+Company X managers are likely to be careful with it as well.
+Our compensation programs, our annual meeting and even our annual reports are all designed with an
+eye to reinforcing the Company X culture, and making it one that will repel and expel managers of a different bent.
+This culture grows stronger every year, and it will remain intact long after the Vice Chairman and I have left the scene.
+We will need all of the strengths I’ve just described to do reasonably well. Our managers will deliver;
+you can count on that. But whether the Vice Chairman and I can hold up our end in capital allocation depends in part on the
+competitive environment for acquisitions. You will get our best efforts.
+Subsidiary E
+Now let me tell you a story that will help you understand how the intrinsic value of a business can far
+exceed its book value. Relating this tale also gives me a chance to relive some great memories.
+Sixty years ago last month, Subsidiary E entered my life, destined to shape it in a huge way. I was then a
+20-year-old graduate student at Company 47, having elected to go there because my hero, Person 2, taught a
+once-a-week class at the school.
+8
+
+[Document 1, page 11]
+One day at the library, I checked out Person 2 entry in Company 45 and found he was
+chairman of Subsidiary E (now called Subsidiary E). I knew nothing of insurance and had
+never heard of the company. The librarian, however, steered me to a large compendium of insurers and, after
+reading the page on Subsidiary E, I decided to visit the company. The following Saturday, I boarded an early train for
+City C.
+Alas, when I arrived at the company’s headquarters, the building was closed. I then rather frantically
+started pounding on a door, until finally a janitor appeared. I asked him if there was anyone in the office I could
+talk to, and he steered me to the only person around, Person 1.
+That was my lucky moment. During the next four hours, Person 1 gave me an education about both
+insurance and Subsidiary E. It was the beginning of a wonderful friendship. Soon thereafter, I graduated from
+Company 47 and became a stock salesman in City B. Subsidiary E, of course, was my prime recommendation, which got
+me off to a great start with dozens of customers. Subsidiary E also jump-started my net worth because, soon after
+meeting Person 1, I made the stock 75% of my $9,800 investment portfolio. (Even so, I felt over-diversified.)
+Subsequently, Person 1 became CEO of Subsidiary E, taking the company to undreamed-of heights before it got
+into trouble in the mid-Year -40s, a few years after his retirement. When that happened – with the stock falling by
+more than 95% – Company X bought about one-third of the company in the market, a position that over the years
+increased to 50% because of Subsidiary E repurchases of its own shares. Company X cost for this half of the business
+was $46 million. (Despite the size of our position, we exercised no control over operations.)
+We then purchased the remaining 50% of Subsidiary E at the beginning of 1996, which spurred Person 1, at 95,
+to make a video tape saying how happy he was that his beloved Subsidiary E would permanently reside with
+Company X. (He also playfully concluded with, “Next time, the Chairman, please make an appointment.”)
+A lot has happened at Subsidiary E during the last 60 years, but its core goal – saving Americans substantial
+money on their purchase of auto insurance – remains unchanged. (Try us at [removed] or
+[removed].) In other words, get the policyholder’s business by deserving his business. Focusing on this
+objective, the company has grown to be America’s third-largest auto insurer, with a market share of 8.8%.
+When Person 3, Subsidiary E CEO, took over in 1993, that share was 2.0%, a level at which it had
+been stuck for more than a decade. Subsidiary E became a different company under Person 3, finding a path to consistent
+growth while simultaneously maintaining underwriting discipline and keeping its costs low.
+Let me quantify Person 3 achievement. When, in 1996, we bought the 50% of Subsidiary E we didn’t already
+own, it cost us about $2.3 billion. That price implied a value of $4.6 billion for 100%. Subsidiary E then had tangible
+net worth of $1.9 billion.
+The excess over tangible net worth of the implied value – $2.7 billion – was what we estimated
+Subsidiary E “goodwill” to be worth at that time. That goodwill represented the economic value of the policyholders
+who were then doing business with Subsidiary E. In 1995, those customers had paid the company $2.8 billion in
+premiums. Consequently, we were valuing Subsidiary E customers at about 97% (2.7/2.8) of what they were
+annually paying the company. By industry standards, that was a very high price. But Subsidiary E was no ordinary
+insurer: Because of the company’s low costs, its policyholders were consistently profitable and unusually loyal.
+Today, premium volume is $14.3 billion and growing. Yet we carry the goodwill of Subsidiary E on our
+books at only $1.4 billion, an amount that will remain unchanged no matter how much the value of Subsidiary E
+increases. (Under accounting rules, you write down the carrying value of goodwill if its economic value
+decreases, but leave it unchanged if economic value increases.) Using the 97%-of-premium-volume yardstick we
+applied to our Year -14 purchase, the real value today of Subsidiary E economic goodwill is about $14 billion. And this
+value is likely to be much higher ten and twenty years from now. Subsidiary E – off to a strong start in Year +1 – is the
+gift that keeps giving.
+9
+
+[Document 1, page 12]
+One not-so-small footnote: Under Person 3, Subsidiary E has developed one of the country’s largest personal-
+lines insurance agencies, which primarily sells homeowners policies to our Subsidiary E auto insurance customers. In
+this business, we represent a number of insurers that are not affiliated with us. They take the risk; we simply sign
+up the customers. Last year we sold 769,898 new policies at this agency operation, up 34% from the year before.
+The obvious way this activity aids us is that it produces commission revenue; equally important is the fact that it
+further strengthens our relationship with our policyholders, helping us retain them.
+I owe an enormous debt to Person 3 and Person 1 (and, come to think of it, to that janitor as well).
+************
+Now, let’s examine the four major sectors of Company X. Each has vastly different balance sheet and
+income characteristics from the others. Lumping them together therefore impedes analysis. So we’ll present them
+as four separate businesses, which is how the Vice Chairman and I view them.
+We will look first at insurance, Company X core operation and the engine that has propelled our
+expansion over the years.
+Insurance
+Property-casualty (“P/C”) insurers receive premiums upfront and pay claims later. In extreme cases,
+such as those arising from certain workers’ compensation accidents, payments can stretch over decades. This
+collect-now, pay-later model leaves us holding large sums – money we call “float” – that will eventually go to
+others. Meanwhile, we get to invest this float for Company X benefit. Though individual policies and claims
+come and go, the amount of float we hold remains remarkably stable in relation to premium volume.
+Consequently, as our business grows, so does our float. And how we have grown: Just take a look at the
+following table:
+Yearend
+Float
+(in $ millions)
+Year -40 ........................................ $ 3 9
+Year -30 ........................................ 2 3 7
+Year -20 ........................................ 1,632
+Year -10 ........................................ 27,871
+Year 0 ........................................ 65,832
+If our premiums exceed the total of our expenses and eventual losses, we register an underwriting profit
+that adds to the investment income that our float produces. When such a profit occurs, we enjoy the use of free
+money – and, better yet, get paid for holding it. Alas, the wish of all insurers to achieve this happy result creates
+intense competition, so vigorous in most years that it causes the P/C industry as a whole to operate at a
+significant underwriting loss. This loss, in effect, is what the industry pays to hold its float. For example, Competitor 1, by far the country’s largest insurer and a well-managed company, has incurred an underwriting loss in
+seven of the last ten years. During that period, its aggregate underwriting loss was more than $20 billion.
+At Company X, we have now operated at an underwriting profit for eight consecutive years, our total
+underwriting gain for the period having been $17 billion. I believe it likely that we will continue to underwrite
+profitably in most – though certainly not all – future years. If we accomplish that, our float will be better than
+cost-free. We will benefit just as we would if some party deposited $66 billion with us, paid us a fee for holding
+its money and then let us invest its funds for our own benefit.
+10
+
+[Document 1, page 13]
+Let me emphasize again that cost-free float is not an outcome to be expected for the P/C industry as a
+whole: In most years, industry premiums have been inadequate to cover claims plus expenses. Consequently, the
+industry’s overall return on tangible equity has for many decades fallen far short of the average return realized by
+American industry, a sorry performance almost certain to continue. Company X outstanding economics exist only
+because we have some terrific managers running some unusual businesses. We’ve already told you about Subsidiary E,
+but we have two other very large operations, and a bevy of smaller ones as well, each a star in its own way.
+************
+First off is the Subsidiary A, run by Person 4. Person 4 insures risks that no one
+else has the desire or the capital to take on. His operation combines capacity, speed, decisiveness and, most
+importantly, brains in a manner that is unique in the insurance business. Yet he never exposes Company X to risks
+that are inappropriate in relation to our resources. Indeed, we are far more conservative than most large insurers
+in that respect. In the past year, Person 4 has significantly increased his life reinsurance operation, developing annual
+premium volume of about $2 billion that will repeat for decades.
+From a standing start in 1985, Person 4 has created an insurance business with float of $30 billion and
+significant underwriting profits, a feat that no CEO of any other insurer has come close to matching. By his
+accomplishments, he has added a great many billions of dollars to the value of Company X. Even kryptonite
+bounces off Person 4.
+************
+We have another insurance powerhouse in Subsidiary F, managed by Person 5.
+At bottom, a sound insurance operation requires four disciplines: (1) An understanding of all exposures
+that might cause a policy to incur losses; (2) A conservative evaluation of the likelihood of any exposure actually
+causing a loss and the probable cost if it does; (3) The setting of a premium that will deliver a profit, on average,
+after both prospective loss costs and operating expenses are covered; and (4) The willingness to walk away if the
+appropriate premium can’t be obtained.
+Many insurers pass the first three tests and flunk the fourth. The urgings of Wall Street, pressures from
+the agency force and brokers, or simply a refusal by a testosterone-driven CEO to accept shrinking volumes has
+led too many insurers to write business at inadequate prices. “The other guy is doing it so we must as well” spells
+trouble in any business, but none more so than insurance.
+Person 5 has observed all four of the insurance commandments, and it shows in his results. Subsidiary F huge
+float has been better than cost-free under his leadership, and we expect that, on average, it will continue to be.
+************
+Finally, we own a group of smaller companies, most of them specializing in odd corners of the
+insurance world. In aggregate, their results have consistently been profitable and, as the table below shows, the
+float they provide us is substantial. the Vice Chairman and I treasure these companies and their managers.
+Here is the record of all four segments of our property-casualty and life insurance businesses:
+Underwriting Profit Yearend Float
+(in millions)
+Insurance Operations Year 0 Year -1 Year 0 Year -1
+Subsidiary F ...................... $ 4 5 2 $ 4 7 7 $20,049 $21,014
+Subsidiary A .................. 1 7 6 2 5 0 30,370 27,753
+Subsidiary E ......................... 1,117 649 10,272 9,613
+Other Primary ................... 2 6 8 8 4 5,141 5,061
+$2,013 $1,460 $65,832 $63,441
+Among large insurance operations, Company X impresses me as the best in the world.
+11
+
+[Document 1, page 14]
+Manufacturing, Service and Retailing Operations
+Our activities in this part of Company X cover the waterfront. Let’s look, though, at a summary balance
+sheet and earnings statement for the entire group.
+Balance Sheet 12/31/10 (in millions)
+Assets
+Cash and equivalents ................. $ 2,673
+Accounts and notes receivable .......... 5,396
+Inventory .......................... 7,101
+Other current assets .................. 5 5 0
+Total current assets ................... 15,720
+Goodwill and other intangibles ......... 16,976
+Fixed assets ........................ 15,421
+Other assets ........................ 3,029
+$51,146
+Liabilities and Equity
+Notes payable ....................... $ 1,805
+Other current liabilities ............... 8,169
+Total current liabilities ................ 9,974
+Deferred taxes ...................... 3,001
+Term debt and other liabilities .......... 6,621
+Equity ............................. 31,550
+$51,146
+Earnings Statement (in millions)
+Year 0 Year -1 Year -2
+Revenues ......................................................... $66,610 $61,665 $66,099
+Operating expenses (including depreciation of $1,362 in 2010, $1,422 in Year -1
+and $1,280 in Year -2) ............................................... 62,225 59,509 61,937
+Interest expense .................................................... 1 1 1 9 8 1 3 9
+Pre-tax earnings .................................................... 4,274* 2,058* 4,023*
+Income taxes and non-controlling interests ............................... 1,812 945 1,740
+Net earnings ....................................................... $ 2,462 $ 1,113 $ 2,283
+*Does not include purchase-accounting adjustments.
+This group of companies sells products ranging from lollipops to jet airplanes. Some of the businesses
+enjoy terrific economics, measured by earnings on unleveraged net tangible assets that run from 25% after-tax to
+more than 100%. Others produce good returns in the area of 12-20%. Unfortunately, a few have very poor
+returns, a result of some serious mistakes I have made in my job of capital allocation. These errors came about
+because I misjudged either the competitive strength of the business I was purchasing or the future economics of
+the industry in which it operated. I try to look out ten or twenty years when making an acquisition, but sometimes
+my eyesight has been poor.
+Most of the companies in this section improved their earnings last year and four set records. Let’s look
+first at the record-breakers.
+• Subsidiary BK, our electronic components distributor, had sales 21% above its previous high (recorded in Year -2)
+and pre-tax earnings that topped its earlier record by 58%. Its sales gains spanned three continents, with
+North America at 16%, Europe at 26%, and Asia at 50%. The thousands of items Subsidiary BK distributes are
+pedestrian, many selling for less than a dollar. The magic of Subsidiary BK exceptional performance is created
+by Person 6, its CEO, and his associates.
+12
+
+[Document 1, page 15]
+• Subsidiary BH, our RV and boat manufacturer, had record sales of nearly $2 billion and record earnings
+as well. Subsidiary BH has 82 plants, and I have yet to visit one (or the home office, for that matter).
+There’s no need; Person 7, the company’s CEO, runs a terrific operation. Come view his products at
+the annual meeting. Better yet, buy one.
+• Subsidiary BE, our farm-equipment company, again set an earnings record. I told you in the Year -2 Annual Report
+about Person 8, the company’s CEO. He just keeps getting better. Company X paid $140 million
+for Subsidiary BE in Year -8. It has since paid us dividends of $160 million and eliminated $40 million of debt.
+Last year it earned $106 million pre-tax. Productivity gains have produced much of this increase. When
+we bought Subsidiary BE, sales per employee were $189,365; now they are $405,878.
+• Would you believe shoes? Subsidiary AP, run by Person 9 and best known for its Brand 1, set a new
+record for sales and earnings (helped by its selling 1,110 pairs of shoes at our annual meeting). Person 9 has
+brilliantly adapted to major industry changes. His work, I should mention, is overseen by Person 10, 89, a superb businessman and still a dangerous fellow with whom to have a bet on the golf
+course.
+A huge story in this sector’s year-to-year improvement occurred at Subsidiary AS. I can’t overstate the
+breadth and importance of Person 11 achievements at this company, the leading provider of fractional
+ownership of jet airplanes. Subsidiary AS has long been an operational success, owning a Year 0 market share five times
+that of its nearest competitor. Our overwhelming leadership stems from a wonderful team of pilots, mechanics
+and service personnel. This crew again did its job in 2010, with customer satisfaction, as delineated in our regular
+surveys, hitting new highs.
+Even though Subsidiary AS was consistently a runaway winner with customers, our financial results, since its
+acquisition in 1998, were a failure. In the 11 years through 2009, the company reported an aggregate pre-tax loss
+of $157 million, a figure that was far understated since borrowing costs at Subsidiary AS were heavily subsidized by its
+free use of Company X credit. Had Subsidiary AS been operating on a stand-alone basis, its loss over the years would
+have been several hundreds of millions greater.
+We are now charging Subsidiary AS an appropriate fee for Company X guarantee. Despite this fee (which
+came to $38 million in Year 0), Subsidiary AS earned $207 million pre-tax in 2010, a swing of $918 million from Year -1.
+Person 11 quick restructuring of management and the company’s rationalization of its purchasing and spending
+policies has ended the hemorrhaging of cash and turned what was Company X only major business problem into a
+solidly profitable operation.
+Person 11 has meanwhile maintained Subsidiary AS industry-leading reputation for safety and service. In many
+important ways, our training and operational standards are considerably stronger than those required by the FAA.
+Maintaining top-of-the-line standards is the right thing to do, but I also have a selfish reason for championing this
+policy. My family and I have flown more than 5,000 hours on Subsidiary AS (that’s equal to being airborne 24 hours a
+day for seven months) and will fly thousands of hours more in the future. We receive no special treatment and
+have used a random mix of at least 100 planes and 300 crews. Whichever the plane or crew, we always know we
+are flying with the best-trained pilots in private aviation.
+The largest earner in our manufacturing, service and retailing sector is Subsidiary AE, a collection of 130
+businesses. We will soon increase our ownership in this company to 80% by carrying out our scheduled purchase
+of 17% of its stock from the Person 41 family. The cost will be about $1.5 billion. We will then purchase the
+remaining Person 41 holdings in Year +3 or 2014, whichever date is selected by the family. Person 12 runs Subsidiary AE
+wonderfully, and we look forward to 100% ownership.
+13
+
+[Document 1, page 16]
+Next to Subsidiary AE, the two largest earners in this sector are Subsidiary BJ and Subsidiary AB. Both had excellent years.
+In 2010, Person 13 Subsidiary AB entered the wine and spirits distribution business to supplement its $32 billion
+operation as a distributor of food products, cigarettes, candy and sundries. In purchasing Subsidiary AC, an
+operator in Region K and Region L, we teamed up with Person 14, the company’s dynamic CEO. Person 14 is
+leading our efforts to expand geographically. By yearend he had already made his first acquisition, Horizon Wine
+and Spirits in Region M.
+At Subsidiary BJ, profits were up 159% in 2010, and we may well surpass pre-recession levels in Year +1. Sales
+are improving throughout the world, particularly in Asia. Credit Person 15, Person 16 and Person 17 for an exceptional performance, one far superior to that of Subsidiary BJ main competitors.
+All that is good news. Our businesses related to home construction, however, continue to struggle.
+Subsidiary AH, Subsidiary AJ, Subsidiary AF and Subsidiary AI have maintained their competitive positions, but their profits are
+far below the levels of a few years ago. Combined, these operations earned $362 million pre-tax in Year 0
+compared to $1.3 billion in 2006, and their employment has fallen by about 9,400.
+A housing recovery will probably begin within a year or so. In any event, it is certain to occur at some
+point. Consequently: (1) At Subsidiary AJ, we have made, or committed to, five bolt-on acquisitions during the past
+eleven months; (2) At Subsidiary AI, we just recently acquired the leading manufacturer of brick in Region N for
+$50 million; (3) Subsidiary AH is building a $55 million roofing membrane plant in Region O, to be completed next
+year; and (4) Subsidiary AF will spend $200 million in Year +1 on plant and equipment, all of it situated in America. These
+businesses entered the recession strong and will exit it stronger. At Company X, our time horizon is forever.
+Regulated, Capital-Intensive Businesses
+We have two very large businesses, Subsidiary O and Subsidiary P, with important common
+characteristics that distinguish them from our many others. Consequently, we give them their own sector in this
+letter and split out their financial statistics in our GAAP balance sheet and income statement.
+A key characteristic of both companies is the huge investment they have in very long-lived, regulated
+assets, with these funded by large amounts of long-term debt that is not guaranteed by Company X. Our credit is
+not needed: Both businesses have earning power that, even under very adverse business conditions, amply covers
+their interest requirements. For example, in recessionary Year 0 with Subsidiary O car loadings far off peak levels, the
+company’s interest coverage was 6:1.
+Both companies are heavily regulated, and both will have a never-ending need to make major
+investments in plant and equipment. Both also need to provide efficient, customer-satisfying service to earn the
+respect of their communities and regulators. In return, both need to be assured that they will be allowed to earn
+reasonable earnings on future capital investments.
+Earlier I explained just how important railroads are to our country’s future. Rail moves 42% of
+America’s inter-city freight, measured by ton-miles, and Subsidiary O moves more than any other railroad – about 28%
+of the industry total. A little math will tell you that more than 11% of all inter-city ton-miles of freight in the U.S.
+is transported by Subsidiary O. Given the shift of population to the West, our share may well inch higher.
+All of this adds up to a huge responsibility. We are a major and essential part of the American
+economy’s circulatory system, obliged to constantly maintain and improve our 23,000 miles of track along with
+its ancillary bridges, tunnels, engines and cars. In carrying out this job, we must anticipate society’s needs, not
+merely react to them. Fulfilling our societal obligation, we will regularly spend far more than our depreciation,
+with this excess amounting to $2 billion in Year +1. I’m confident we will earn appropriate returns on our huge
+incremental investments. Wise regulation and wise investment are two sides of the same coin.
+At Subsidiary P, we participate in a similar “social compact.” We are expected to put up ever-
+increasing sums to satisfy the future needs of our customers. If we meanwhile operate reliably and efficiently, we
+know that we will obtain a fair return on these investments.
+14
+
+[Document 1, page 17]
+Subsidiary P supplies 2.4 million customers in the U.S. with electricity, operating as the largest
+supplier in Region H, Region I and Region J and as an important provider in other states as well. Our pipelines transport
+8% of the country’s natural gas. Obviously, many millions of Americans depend on us every day.
+Subsidiary P has delivered outstanding results for both its owners (Company X interest is 89.8%) and its
+customers. Shortly after Subsidiary P purchased Subsidiary U pipeline in 2002, that company’s
+performance as a pipeline was rated dead last, 43 out of 43, by the leading authority in the field. In the most recent
+report published, Subsidiary U was ranked second. The top spot was held by our other pipeline, Subsidiary T.
+In its electric business, Subsidiary P has a comparable record. Region H rates have not increased since we
+purchased our operation there in Year -11. During the same period, the other major electric utility in the state has
+raised prices more than 70% and now has rates far above ours. In certain metropolitan areas in which the two
+utilities operate side by side, electric bills of our customers run far below those of their neighbors. I am told that
+comparable houses sell at higher prices in these cities if they are located in our service area.
+Subsidiary P will have 2,909 megawatts of wind generation in operation by the end of 2011, more
+than any other regulated electric utility in the country. The total amount that Subsidiary P has invested or
+committed to wind is a staggering $5.4 billion. We can make this sort of investment because Subsidiary P
+retains all of its earnings, unlike other utilities that generally pay out most of what they earn.
+As you can tell by now, I am proud of what has been accomplished for our society by Person 18 at
+Subsidiary O and by Person 11 and Person 19 at Subsidiary P. I am also both proud and grateful for what they have
+accomplished for Company X shareholders. Below are the relevant figures:
+Subsidiary P Earnings (in millions)
+Year 0 Year -1
+U.K. utilities ............................................................ $ 3 3 3 $ 2 4 8
+Region H utility ............................................................. 2 7 9 2 8 5
+Western utilities ......................................................... 7 8 3 7 8 8
+Pipelines ............................................................... 3 7 8 4 5 7
+Subsidiary V ........................................................... 4 2 4 3
+Other (net) .............................................................. 4 7 2 5
+Operating earnings before corporate interest and taxes ........................... 1,862 1,846
+Interest, other than to Company X ............................................. (323) (318)
+Interest on Company X junior debt ............................................. (30) (58)
+Income tax .............................................................. (271) (313)
+Net earnings ............................................................. $1,238 $1,157
+Earnings applicable to Company X* ........................................... $1,131 $1,071
+*Includes interest earned by Company X (net of related income taxes) of $19 in Year 0 and $38 in Year -1.
+Subsidiary O
+(Historical accounting through 2/12/10; purchase accounting subsequently) (in millions)
+Year 0 Year -1
+Revenues ............................................................... $16,850 $14,016
+Operating earnings ....................................................... 4,495 3,254
+Interest (Net) ............................................................ 5 0 7 6 1 3
+Pre-Tax earnings ......................................................... 3,988 2,641
+Net earnings ............................................................. 2,459 1,721
+15
+
+[Document 1, page 18]
+Finance and Financial Products
+This, our smallest sector, includes two rental companies, Subsidiary Z (trailers) and Subsidiary AA (furniture), and
+Subsidiary Y, the country’s leading producer and financer of manufactured homes.
+Both of our leasing businesses improved their performances last year, albeit from a very low base.
+Subsidiary Z increased the utilization of its equipment from 63% in Year -1 to 75% in 2010, thereby raising pre-tax
+earnings to $35 million from $17 million in Year -1. Subsidiary AA experienced a pickup in business as the year progressed
+and also significantly tightened its operations. The combination increased its pre-tax results from a loss of
+$3 million in Year -1 to $18 million of profit in Year 0.
+At Subsidiary Y, we produced 23,343 homes, 47% of the industry’s total of 50,046. Contrast this to the peak
+year of 1998, when 372,843 homes were manufactured. (We then had an industry share of 8%.) Sales would have
+been terrible last year under any circumstances, but the financing problems I commented upon in the Year -1 report
+continue to exacerbate the distress. To explain: Home-financing policies of our government, expressed through
+the loans found acceptable by FHA, Company 23 and Company 24, favor site-built homes and work to negate the
+price advantage that manufactured homes offer.
+We finance more manufactured-home buyers than any other company. Our experience, therefore,
+should be instructive to those parties preparing to overhaul our country’s home-loan practices. Let’s take a look.
+Subsidiary Y owns 200,804 mortgages that it originated. (It also has some mortgage portfolios that it
+purchased.) At the origination of these contracts, the average FICO score of our borrowers was 648, and 47%
+were 640 or below. Your banker will tell you that people with such scores are generally regarded as questionable
+credits.
+Nevertheless, our portfolio has performed well during conditions of stress. Here’s our loss experience
+during the last five years for originated loans:
+Year
+Net Losses as a Percentage
+of Average Loans
+Year -4 .............................. 1.53%
+Year -3 .............................. 1.27%
+Year -2 .............................. 1.17%
+Year -1 .............................. 1.86%
+Year 0 .............................. 1.72%
+Our borrowers get in trouble when they lose their jobs, have health problems, get divorced, etc. The
+recession has hit them hard. But they want to stay in their homes, and generally they borrowed sensible amounts
+in relation to their income. In addition, we were keeping the originated mortgages for our own account, which
+means we were not securitizing or otherwise reselling them. If we were stupid in our lending, we were going to
+pay the price. That concentrates the mind.
+If home buyers throughout the country had behaved like our buyers, America would not have had the
+crisis that it did. Our approach was simply to get a meaningful down-payment and gear fixed monthly payments
+to a sensible percentage of income. This policy kept Subsidiary Y solvent and also kept buyers in their homes.
+Home ownership makes sense for most Americans, particularly at today’s lower prices and bargain
+interest rates. All things considered, the third best investment I ever made was the purchase of my home, though I
+would have made far more money had I instead rented and used the purchase money to buy stocks. (The two best
+investments were wedding rings.) For the $31,500 I paid for our house, my family and I gained 52 years of
+terrific memories with more to come.
+16
+
+[Document 1, page 19]
+But a house can be a nightmare if the buyer’s eyes are bigger than his wallet and if a lender – often
+protected by a government guarantee – facilitates his fantasy. Our country’s social goal should not be to put
+families into the house of their dreams, but rather to put them into a house they can afford.
+Investments
+Below we show our common stock investments that at yearend had a market value of more than
+$1 billion.
+12/31/10
+Shares Company
+Percentage of
+Company
+Owned Cost * Market
+(in millions)
+151,610,700 Company 4 ........................ 12.6 $ 1,287 $ 6,507
+225,000,000 Company 5 .............................. 9 . 9 2 3 2 1,182
+200,000,000 Company 6 .......................... 8 . 6 1,299 13,154
+29,109,637 Company 7 .................................. 2 . 0 2,028 1,982
+45,022,563 Company 8 ............................... 1 . 6 2,749 2,785
+97,214,584 Company 9 ................................. 5 . 6 3,207 3,063
+19,259,600 Company 10 ...................................... 10.5 2,896 2,924
+3,947,555 Company 11 ........................................ 4 . 6 7 6 8 1,706
+72,391,036 Company 12 .................... 2 . 6 4 6 4 4,657
+25,848,838 Company 13 .................................. 2 . 0 2,060 1,656
+242,163,773 Company 14 ....................................... 3 . 0 1,414 1,608
+78,060,769 Company 15 .................................... 4 . 1 2,401 2,105
+39,037,142 Company 16 ............................. 1 . 1 1,893 2,105
+358,936,125 Company 17 .......................... 6 . 8 8,015 11,123
+Others ......................................... 3,020 4,956
+Total Common Stocks Carried at Market .............. $33,733 $61,513
+*This is our actual purchase price and also our tax basis; GAAP “cost” differs in a few cases because of
+write-ups or write-downs that have been required.
+In our reported earnings we reflect only the dividends our portfolio companies pay us. Our share of the
+undistributed earnings of these investees, however, was more than $2 billion last year. These retained earnings
+are important. In our experience – and, for that matter, in the experience of investors over the past century –
+undistributed earnings have been either matched or exceeded by market gains, albeit in a highly irregular manner.
+(Indeed, sometimes the correlation goes in reverse. As one investor said in Year -1: “This is worse than divorce.
+I’ve lost half my net worth – and I still have my wife.”) In the future, we expect our market gains to eventually at
+least equal the earnings our investees retain.
+************
+In our earlier estimate of Company X normal earning power, we made three adjustments that relate to
+future investment income (but did not include anything for the undistributed earnings factor I have just
+described).
+The first adjustment was decidedly negative. Last year, we discussed five large fixed-income
+investments that have been contributing substantial sums to our reported earnings. One of these – our Company 18
+note – was redeemed in the early days of 2011, and two others – our Company 19 and Company 20
+preferred stocks – are likely to be gone by yearend. Company 20 is entitled to call our preferred in October
+and has stated its intention to do so. Company 19 has the right to call our preferred on 30 days notice, but has
+been held back by the Federal Reserve (bless it!), which unfortunately will likely give Company 19 the green light
+before long.
+17
+
+[Document 1, page 20]
+All three of the companies redeeming must pay us a premium to do so – in aggregate about $1.4 billion –
+but all of the redemptions are nevertheless unwelcome. After they occur, our earning power will be significantly
+reduced. That’s the bad news.
+There are two probable offsets. At yearend we held $38 billion of cash equivalents that have been
+earning a pittance throughout Year 0. At some point, however, better rates will return. They will add at least
+$500 million – and perhaps much more – to our investment income. That sort of increase in money-market yields
+is unlikely to come soon. It is appropriate, nevertheless, for us to include improved rates in an estimate of
+“normal” earning power. Even before higher rates come about, furthermore, we could get lucky and find an
+opportunity to use some of our cash hoard at decent returns. That day can’t come too soon for me: To update
+Person 42, a girl in a convertible is worth five in the phone book.
+In addition, dividends on our current common stock holdings will almost certainly increase. The largest
+gain is likely to come at Company 17. The Federal Reserve, our friend in respect to Company 19, has frozen
+dividend levels at major banks, whether strong or weak, during the last two years. Company 17, though
+consistently prospering throughout the worst of the recession and currently enjoying enormous financial strength
+and earning power, has therefore been forced to maintain an artificially low payout. (We don’t fault the Fed: For
+various reasons, an across-the-board freeze made sense during the crisis and its immediate aftermath.)
+At some point, probably soon, the Fed’s restrictions will cease. Company 17 can then reinstate the
+rational dividend policy that its owners deserve. At that time, we would expect our annual dividends from just
+this one security to increase by several hundreds of millions of dollars annually.
+Other companies we hold are likely to increase their dividends as well. Company 6 paid us $88 million
+in 1995, the year after we finished purchasing the stock. Every year since, Company 6 has increased its dividend. In
+2011, we will almost certainly receive $376 million from Company 6, up $24 million from last year. Within ten years, I
+would expect that $376 million to double. By the end of that period, I wouldn’t be surprised to see our share of
+Company 6 annual earnings exceed 100% of what we paid for the investment. Time is the friend of the wonderful
+business.
+Overall, I believe our “normal” investment income will at least equal what we realized in 2010, though
+the redemptions I described will cut our take in Year +1 and perhaps Year +2 as well.
+************
+Last summer, Person 20 told me he wished to retire. Since Person 20 was a mere 74 – an age the Vice Chairman and
+I regard as appropriate only for trainees at Company X – his call was a surprise.
+Person 20 joined Subsidiary E as its investment manager in 1979, and his service to that company has been
+invaluable. In the Year -6 Annual Report, I detailed his record with equities, and I have omitted updates only
+because his performance made mine look bad. Who needs that?
+Person 20 has never been one to advertise his talents. But I will: Simply put, Person 20 is one of the investment
+greats. We will miss him.
+************
+Four years ago, I told you that we needed to add one or more younger investment managers to carry on
+when the Vice Chairman, Person 20 and I weren’t around. At that time we had multiple outstanding candidates immediately
+available for my CEO job (as we do now), but we did not have backup in the investment area.
+It’s easy to identify many investment managers with great recent records. But past results, though
+important, do not suffice when prospective performance is being judged. How the record has been achieved is
+crucial, as is the manager’s understanding of – and sensitivity to – risk (which in no way should be measured by
+beta, the choice of too many academics). In respect to the risk criterion, we were looking for someone with a
+hard-to-evaluate skill: the ability to anticipate the effects of economic scenarios not previously observed. Finally,
+we wanted someone who would regard working for Company X as far more than a job.
+18
+
+[Document 1, page 21]
+When the Vice Chairman and I met Person 21, we knew he fit our requirements. Person 21, as was the case with
+Person 20, will be paid a salary plus a contingent payment based on his performance relative to the S&P. We have
+arrangements in place for deferrals and carryforwards that will prevent see-saw performance being met by
+undeserved payments. The hedge-fund world has witnessed some terrible behavior by general partners who have
+received huge payouts on the upside and who then, when bad results occurred, have walked away rich, with their
+limited partners losing back their earlier gains. Sometimes these same general partners thereafter quickly started
+another fund so that they could immediately participate in future profits without having to overcome their past
+losses. Investors who put money with such managers should be labeled patsies, not partners.
+As long as I am CEO, I will continue to manage the great majority of Company X holdings, both bonds
+and equities. Person 21 initially will manage funds in the range of one to three billion dollars, an amount he can reset
+annually. His focus will be equities but he is not restricted to that form of investment. (Fund consultants like to
+require style boxes such as “long-short,” “macro,” “international equities.” At Company X our only style box is
+“smart.”)
+Over time, we may add one or two investment managers if we find the right individuals. Should we do
+that, we will probably have 80% of each manager’s performance compensation be dependent on his or her own
+portfolio and 20% on that of the other manager(s). We want a compensation system that pays off big for
+individual success but that also fosters cooperation, not competition.
+When the Vice Chairman and I are no longer around, our investment manager(s) will have responsibility for the
+entire portfolio in a manner then set by the CEO and Board of Directors. Because good investors bring a useful
+perspective to the purchase of businesses, we would expect them to be consulted – but not to have a vote – on the
+wisdom of possible acquisitions. In the end, of course, the Board will make the call on any major acquisition.
+One footnote: When we issued a press release about Person 21 joining us, a number of commentators
+pointed out that he was “little-known” and expressed puzzlement that we didn’t seek a “big-name.” I wonder
+how many of them would have known of Person 20 in 1979, Person 4 in 1985, or, for that matter, the Vice Chairman in Year -51. Our goal
+was to find a 2-year-old Secretariat, not a 10-year-old Seabiscuit. (Whoops – that may not be the smartest
+metaphor for an 80-year-old CEO to use.)
+Derivatives
+Two years ago, in the Year -2 Annual Report, I told you that Company X was a party to 251 derivatives
+contracts (other than those used for operations at our subsidiaries, such as Subsidiary P, and the few left over at
+Subsidiary F). Today, the comparable number is 203, a figure reflecting both a few additions to our portfolio and the
+unwinding or expiration of some contracts.
+Our continuing positions, all of which I am personally responsible for, fall largely into two categories.
+We view both categories as engaging us in insurance-like activities in which we receive premiums for assuming
+risks that others wish to shed. Indeed, the thought processes we employ in these derivatives transactions are
+identical to those we use in our insurance business. You should also understand that we get paid up-front when
+we enter into the contracts and therefore run no counterparty risk. That’s important.
+Our first category of derivatives consists of a number of contracts, written in Year -6-2008, that required
+payments by us if there were bond defaults by companies included in certain high-yield indices. With minor
+exceptions, we were exposed to these risks for five years, with each contract covering 100 companies.
+In aggregate, we received premiums of $3.4 billion for these contracts. When I originally told you in
+our Year -3 Annual Report about them, I said that I expected the contracts would deliver us an “underwriting
+profit,” meaning that our losses would be less than the premiums we received. In addition, I said we would
+benefit from the use of float.
+19
+
+[Document 1, page 22]
+Subsequently, as you know too well, we encountered both a financial panic and a severe recession. A
+number of the companies in the high-yield indices failed, which required us to pay losses of $2.5 billion. Today,
+however, our exposure is largely behind us because most of our higher-risk contracts have expired. Consequently, it
+appears almost certain that we will earn an underwriting profit as we originally anticipated. In addition, we have had
+the use of interest-free float that averaged about $2 billion over the life of the contracts. In short, we charged the
+right premium, and that protected us when business conditions turned terrible three years ago.
+Our other large derivatives position – whose contracts go by the name of “equity puts” – involves
+insurance we wrote for parties wishing to protect themselves against a possible decline in equity prices in the
+U.S., U.K., Europe and Japan. These contracts are tied to various equity indices, such as the S&P 500 in the U.S.
+and the FTSE 100 in the U.K. In the Year -6-Year -2 period, we received $4.8 billion of premiums for 47 of these
+contracts, most of which ran for 15 years. On these contracts, only the price of the indices on the termination date
+counts: No payments can be required before then.
+As a first step in updating you about these contracts, I can report that late in 2010, at the instigation of
+our counterparty, we unwound eight contracts, all of them due between Year +11 and Year +18. We had originally
+received $647 million in premiums for these contracts, and the unwinding required us to pay $425 million.
+Consequently, we realized a gain of $222 million and also had the interest-free and unrestricted use of that
+$647 million for about three years.
+Those Year 0 transactions left us with 39 equity put contracts remaining on our books at yearend. On
+these, at their initiation, we received premiums of $4.2 billion.
+The future of these contracts is, of course, uncertain. But here is one perspective on them. If the prices
+of the relevant indices are the same at the contract expiration dates as these prices were on December 31, Year 0 –
+and foreign exchange rates are unchanged – we would owe $3.8 billion on expirations occurring from Year +8 to
+Year +16. You can call this amount “settlement value.”
+On our yearend balance sheet, however, we carry the liability for those remaining equity puts at
+$6.7 billion. In other words, if the prices of the relevant indices remain unchanged from that date, we will record
+a $2.9 billion gain in the years to come, that being the difference between the liability figure of $6.7 billion and
+the settlement value of $3.8 billion. I believe that equity prices will very likely increase and that our liability will
+fall significantly between now and settlement date. If so, our gain from this point will be even greater. But that,
+of course, is far from a sure thing.
+What is sure is that we will have the use of our remaining “float” of $4.2 billion for an average of about
+10 more years. (Neither this float nor that arising from the high-yield contracts is included in the insurance float
+figure of $66 billion.) Since money is fungible, think of a portion of these funds as contributing to the purchase
+of Subsidiary O.
+As I have told you before, almost all of our derivatives contracts are free of any obligation to post
+collateral – a fact that cut the premiums we could otherwise have charged. But that fact also left us feeling
+comfortable during the financial crisis, allowing us in those days to commit to some advantageous purchases.
+Foregoing some additional derivatives premiums proved to be well worth it.
+On Reporting and Misreporting: The Numbers That Count and Those That Don’t
+Earlier in this letter, I pointed out some numbers that the Vice Chairman and I find useful in valuing Company X and
+measuring its progress.
+Let’s focus here on a number we omitted, but which many in the media feature above all others: net
+income. Important though that number may be at most companies, it is almost always meaningless at Company X.
+Regardless of how our businesses might be doing, the Vice Chairman and I could – quite legally – cause net income in any
+given period to be almost any number we would like.
+20
+
+[Document 1, page 23]
+We have that flexibility because realized gains or losses on investments go into the net income figure,
+whereas unrealized gains (and, in most cases, losses) are excluded. For example, imagine that Company X had a
+$10 billion increase in unrealized gains in a given year and concurrently had $1 billion of realized losses. Our net
+income – which would count only the loss – would be reported as less than our operating income. If we had
+meanwhile realized gains in the previous year, headlines might proclaim that our earnings were down X% when
+in reality our business might be much improved.
+If we really thought net income important, we could regularly feed realized gains into it simply because
+we have a huge amount of unrealized gains upon which to draw. Rest assured, though, that the Vice Chairman and I have
+never sold a security because of the effect a sale would have on the net income we were soon to report. We both
+have a deep disgust for “game playing” with numbers, a practice that was rampant throughout corporate America
+in the Year -20s and still persists, though it occurs less frequently and less blatantly than it used to.
+Operating earnings, despite having some shortcomings, are in general a reasonable guide as to how our
+businesses are doing. Ignore our net income figure, however. Regulations require that we report it to you. But if
+you find reporters focusing on it, that will speak more to their performance than ours.
+Both realized and unrealized gains and losses are fully reflected in the calculation of our book value.
+Pay attention to the changes in that metric and to the course of our operating earnings, and you will be on the
+right track.
+************
+As a p.s., I can’t resist pointing out just how capricious reported net income can be. Had our equity puts
+had a termination date of June 30, 2010, we would have been required to pay $6.4 billion to our counterparties at
+that date. Security prices then generally rose in the next quarter, a move that brought the corresponding figure
+down to $5.8 billion on September 30th. Yet the Black-Scholes formula that we use in valuing these contracts
+required us to increase our balance-sheet liability during this period from $8.9 billion to $9.6 billion, a change
+that, after the effect of tax accruals, reduced our net income for the quarter by $455 million.
+Both the Vice Chairman and I believe that Black-Scholes produces wildly inappropriate values when applied to
+long-dated options. We set out one absurd example in these pages two years ago. More tangibly, we put our
+money where our mouth was by entering into our equity put contracts. By doing so, we implicitly asserted that
+the Black-Scholes calculations used by our counterparties or their customers were faulty.
+We continue, nevertheless, to use that formula in presenting our financial statements. Black-Scholes is
+the accepted standard for option valuation – almost all leading business schools teach it – and we would be
+accused of shoddy accounting if we deviated from it. Moreover, we would present our auditors with an
+insurmountable problem were we to do that: They have clients who are our counterparties and who use Black-
+Scholes values for the same contracts we hold. It would be impossible for our auditors to attest to the accuracy of
+both their values and ours were the two far apart.
+Part of the appeal of Black-Scholes to auditors and regulators is that it produces a precise number.
+the Vice Chairman and I can’t supply one of those. We believe the true liability of our contracts to be far lower than that
+calculated by Black-Scholes, but we can’t come up with an exact figure – anymore than we can come up with a
+precise value for Subsidiary E, Subsidiary O, or for Company X itself. Our inability to pinpoint a number doesn’t
+bother us: We would rather be approximately right than precisely wrong.
+Person 37 once slyly observed that economists were most economical with ideas: They
+made the ones learned in graduate school last a lifetime. University finance departments often behave similarly.
+Witness the tenacity with which almost all clung to the theory of efficient markets throughout the Year -40s and
+Year -30s, dismissively calling powerful facts that refuted it “anomalies.” (I always love explanations of that kind:
+The Flat Earth Society probably views a ship’s circling of the globe as an annoying, but inconsequential,
+anomaly.)
+21
+
+[Document 1, page 24]
+Academics’ current practice of teaching Black-Scholes as revealed truth needs re-examination. For that
+matter, so does the academic’s inclination to dwell on the valuation of options. You can be highly successful as
+an investor without having the slightest ability to value an option. What students should be learning is how to
+value a business. That’s what investing is all about.
+Life and Debt
+The fundamental principle of auto racing is that to finish first, you must first finish. That dictum is
+equally applicable to business and guides our every action at Company X.
+Unquestionably, some people have become very rich through the use of borrowed money. However,
+that’s also been a way to get very poor. When leverage works, it magnifies your gains. Your spouse thinks you’re
+clever, and your neighbors get envious. But leverage is addictive. Once having profited from its wonders, very
+few people retreat to more conservative practices. And as we all learned in third grade – and some relearned in
+Year -2 – any series of positive numbers, however impressive the numbers may be, evaporates when multiplied by a
+single zero. History tells us that leverage all too often produces zeroes, even when it is employed by very smart
+people.
+Leverage, of course, can be lethal to businesses as well. Companies with large debts often assume that
+these obligations can be refinanced as they mature. That assumption is usually valid. Occasionally, though, either
+because of company-specific problems or a worldwide shortage of credit, maturities must actually be met by
+payment. For that, only cash will do the job.
+Borrowers then learn that credit is like oxygen. When either is abundant, its presence goes unnoticed.
+When either is missing, that’s all that is noticed. Even a short absence of credit can bring a company to its knees.
+In September 2008, in fact, its overnight disappearance in many sectors of the economy came dangerously close
+to bringing our entire country to its knees.
+the Vice Chairman and I have no interest in any activity that could pose the slightest threat to Company X well-
+being. (With our having a combined age of 167, starting over is not on our bucket list.) We are forever conscious
+of the fact that you, our partners, have entrusted us with what in many cases is a major portion of your savings. In
+addition, important philanthropy is dependent on our prudence. Finally, many disabled victims of accidents
+caused by our insureds are counting on us to deliver sums payable decades from now. It would be irresponsible
+for us to risk what all these constituencies need just to pursue a few points of extra return.
+A little personal history may partially explain our extreme aversion to financial adventurism. I didn’t
+meet the Vice Chairman until he was 35, though he grew up within 100 yards of where I have lived for 52 years and also
+attended the same inner-city public high school in City B from which my father, wife, children and two
+grandchildren graduated. the Vice Chairman and I did, however, both work as young boys at my grandfather’s grocery store,
+though our periods of employment were separated by about five years. My grandfather’s name was Person 34, and
+perhaps no man was more aptly named. No one worked for Person 34, even as a stock boy, without being shaped by
+the experience.
+On the facing page you can read a letter sent in 1939 by Person 34 to his youngest son, my Person 32.
+Similar letters went to his other four children. I still have the letter sent to my Person 33, which I found – along
+with $1,000 of cash – when, as executor of her estate, I opened her safe deposit box in Year -40.
+Person 34 never went to business school – he never in fact finished high school – but he understood the
+importance of liquidity as a condition for assured survival. At Company X, we have taken his $1,000 solution a bit
+further and have pledged that we will hold at least $10 billion of cash, excluding that held at our regulated utility
+and railroad businesses. Because of that commitment, we customarily keep at least $20 billion on hand so that we
+can both withstand unprecedented insurance losses (our largest to date having been about $3 billion from Katrina,
+the insurance industry’s most expensive catastrophe) and quickly seize acquisition or investment opportunities,
+even during times of financial turmoil.
+22
+
+[Document 1, page 25]
+23
+
+[Document 1, page 26]
+We keep our cash largely in U.S. Treasury bills and avoid other short-term securities yielding a few
+more basis points, a policy we adhered to long before the frailties of commercial paper and money market funds
+became apparent in September Year -2. We agree with investment writer Person 38 observation, “More money
+has been lost reaching for yield than at the point of a gun.” At Company X, we don’t rely on bank lines, and we
+don’t enter into contracts that could require postings of collateral except for amounts that are tiny in relation to
+our liquid assets.
+Furthermore, not a dime of cash has left Company X for dividends or share repurchases during the past
+40 years. Instead, we have retained all of our earnings to strengthen our business, a reinforcement now running
+about $1 billion per month. Our net worth has thus increased from $48 million to $157 billion during those four
+decades and our intrinsic value has grown far more. No other American corporation has come close to building
+up its financial strength in this unrelenting way.
+By being so cautious in respect to leverage, we penalize our returns by a minor amount. Having loads of
+liquidity, though, lets us sleep well. Moreover, during the episodes of financial chaos that occasionally erupt in our
+economy, we will be equipped both financially and emotionally to play offense while others scramble for survival.
+That’s what allowed us to invest $15.6 billion in 25 days of panic following the Company 25 bankruptcy in Year -2.
+The Annual Meeting
+The annual meeting will be held on Saturday, April 30 th. Person 22 from our home office will be the
+ringmaster, and her theme this year is Planes, Trains and Automobiles. This gives Subsidiary AS, Subsidiary O and Company 5 a
+chance to show off.
+As always, the doors will open at the Company 31 at 7 a.m., and a new Company X movie will be shown at
+8:30. At 9:30 we will go directly to the question-and-answer period, which (with a break for lunch at the Company 31
+stands) will last until 3:30. After a short recess, the Vice Chairman and I will convene the annual meeting at 3:45. If you decide
+to leave during the day’s question periods, please do so while the Vice Chairman is talking. (Act fast; he can be terse.)
+The best reason to exit, of course, is to shop. We will help you do that by filling the 194,300-square-
+foot hall that adjoins the meeting area with products from dozens of Company X subsidiaries. Last year, you did
+your part, and most locations racked up record sales. In a nine-hour period, we sold 1,053 pairs of Subsidiary AQ boots,
+12,416 pounds of Subsidiary BB candy, 8,000 Subsidiary BF Product 1 and 8,800 Product 2 knives (that’s 16 knives per
+minute). But you can do better. Remember: Anyone who says money can’t buy happiness simply hasn’t learned
+where to shop.
+Subsidiary E will have a booth staffed by a number of its top counselors from around the country, all of
+them ready to supply you with auto insurance quotes. In most cases, Subsidiary E will be able to give you a
+shareholder discount (usually 8%). This special offer is permitted by 44 of the 51 jurisdictions in which we
+operate. (One supplemental point: The discount is not additive if you qualify for another, such as that given
+certain groups.) Bring the details of your existing insurance and check out whether we can save you money. For
+at least half of you, I believe we can.
+Be sure to visit the Company 46. It will carry more than 60 books and DVDs, including the Chinese
+language edition of Product 3, the ever-popular book about my partner. So what if you can’t read
+Chinese? Just buy a copy and carry it around; it will make you look urbane and erudite. Should you need to ship
+your book purchases, a shipping service will be available nearby.
+If you are a big spender – or merely a gawker – visit Company 32 on the east side of the City B
+airport between noon and 5:00 p.m. on Saturday. There we will have a fleet of Subsidiary AS aircraft that will get your
+pulse racing. Come by bus; leave by private jet.
+24
+
+[Document 1, page 27]
+An attachment to the proxy material that is enclosed with this report explains how you can obtain the
+credential you will need for admission to the meeting and other events. As for plane, hotel and car reservations,
+we have again signed up Company 4 ([removed]) to give you special help. Person 23, who
+handles these matters, does a terrific job for us each year, and I thank her for it. Hotel rooms can be hard to find,
+but work with Carol and you will get one.
+Airlines have often jacked up prices – sometimes dramatically so – for the Company X weekend. If you
+are coming from far away, compare the cost of flying to City D versus City B. The drive is about 2 1⁄2 hours
+and it may be that you can save significant money, particularly if you had planned to rent a car in City B.
+At Subsidiary AT, located on a 77-acre site on City R between City S, we
+will again be having Event 2 discount pricing. Last year the store did $33.3 million of business
+during its annual meeting sale, a volume that – as far as I know – exceeds the one-week total of any retail store
+anyplace. To obtain the Company X discount, you must make your purchases between Tuesday, April 26 th and
+Monday, May 2 nd inclusive, and also present your meeting credential. The period’s special pricing will even
+apply to the products of several prestigious manufacturers that normally have ironclad rules against
+discounting but which, in the spirit of our shareholder weekend, have made an exception for you.
+We appreciate their cooperation. Subsidiary AT is open from 10 a.m. to 9 p.m. Monday through Saturday, and 10 a.m.
+to 6 p.m. on Sunday. On Saturday this year, from 5:30 p.m. to 8 p.m., Subsidiary AT is having a picnic to which you are
+all invited.
+At Subsidiary AX, we will again have two shareholder-only events. The first will be a cocktail reception
+f r o m6p . m .t o9p . m .o nF r i d a y ,A p r i l2 9th. The second, the main gala, will be held on Sunday, May 1 st , from
+9 a.m. to 4 p.m. On Saturday, we will be open until 6 p.m. On Sunday, around 1 p.m., I will be at Subsidiary AX
+with a smile and a shoeshine, selling jewelry just as I sold men’s shirts at Company 35 63 years ago.
+I’ve told Person 24, Subsidiary AX CEO, that I’m still a hotshot salesman. But I see doubt in her eyes.
+So cut loose and buy something from me for your wife or sweetheart (presumably the same person). Make me
+look good.
+We will have huge crowds at Subsidiary AX throughout the weekend. For your convenience, therefore,
+shareholder prices will be available from Monday, April 25 th through Saturday, May 7 th. During that period,
+please identify yourself as a shareholder by presenting your meeting credentials or a brokerage statement that
+shows you are a Company X shareholder.
+On Sunday, in the mall outside of Subsidiary AX, a blindfolded Person 25, twice U.S. chess champion,
+will take on all comers – who will have their eyes wide open – in groups of six. Nearby, Person 26, a
+remarkable magician from City E, will bewilder onlookers. Additionally, we will have Person 27 and Person 28, two of the world’s top bridge experts, available to play bridge with our shareholders on Sunday
+afternoon.
+Company 33 and Company 34 will again be open exclusively for Company X shareholders on Sunday, May 1 st.
+Both will be serving until 10 p.m., with Company 33 opening at 1 p.m. and Company 34 opening at 4 p.m. These
+restaurants are my favorites and – still being a growing boy – I will eat at both of them on Sunday evening.
+Remember: To make a reservation at Company 33, call [removed] on April 1 st (but not before ) and at Company 34
+call [removed].
+We will again have the same three financial journalists lead the question-and-answer period, asking
+the Vice Chairman and me questions that shareholders have submitted to them by e-mail. The journalists and their e-mail
+addresses are: Person 29, of Company 28, who may be emailed at [removed]; Person 30, of
+Company 29, at [removed], and Person 31, of Company 30, at
+[removed].
+From the questions submitted, each journalist will choose the dozen or so he or she decides are the
+most interesting and important. The journalists have told me your question has the best chance of being selected
+if you keep it concise, avoid sending it in at the last moment, make it Company X-related and include no more than
+two questions in any email you send them. (In your email, let the journalist know if you would like your name
+mentioned if your question is selected.)
+Neither the Vice Chairman nor I will get so much as a clue about the questions to be asked. We know the
+journalists will pick some tough ones, and that’s the way we like it.
+25
+
+[Document 1, page 28]
+We will again have a drawing at 8:15 a.m. on Saturday at each of 13 microphones for those
+shareholders wishing to ask questions themselves. At the meeting, I will alternate the questions asked by the
+journalists with those from the winning shareholders. We hope to answer at least 60 questions. From our
+standpoint, the more the better. Our goal, which we pursue both through these annual letters and by our meeting
+discussions, is to give you a better understanding of the business that you own.
+************
+For good reason, I regularly extol the accomplishments of our operating managers. Equally important,
+however, are the 20 men and women who work with me at our corporate office (all on one floor, which is the
+way we intend to keep it!).
+This group efficiently deals with a multitude of SEC and other regulatory requirements, files a 14,097-
+page Federal income tax return along with state and foreign returns, responds to countless shareholder and media
+inquiries, gets out the annual report, prepares for the country’s largest annual meeting, coordinates the Board’s
+activities – and the list goes on and on.
+They handle all of these business tasks cheerfully and with unbelievable efficiency, making my life
+easy and joyful. Their efforts go beyond activities strictly related to Company X: They deal with 48 universities
+(selected from 200 applicants) who will send students to City B this school year for a day with me and also
+handle all kinds of requests that I receive, arrange my travel, and even get me hamburgers for lunch. No CEO has
+it better.
+This home office crew has my deepest thanks and deserves yours as well. Come to our Woodstock for
+Capitalism on April 30 th and tell them so.
+February 26, Year +1 the Chairman
+Chairman of the Board
+26
+
+[Document 1, page 29]
+Company X
+and Subsidiaries
+Selected Financial Data for the Past Five Years
+(dollars in millions except per-share data)
+Year 0 Year -1 Year -2 Year -3 Year -4
+Revenues:
+Insurance premiums earned (1) ........................... $ 30,749 $ 27,884 $ 25,525 $ 31,783 $ 23,964
+Sales and service revenues .............................. 67,225 62,555 65,854 58,243 51,803
+Revenues of railroad, utilities and energy businesses (2) ....... 26,364 11,443 13,971 12,628 10,644
+Interest, dividend and other investment income ............. 5,215 5,531 5,140 5,161 4,568
+Interest and other revenues of finance and financial products
+businesses ......................................... 4,286 4,293 4,757 4,921 4,925
+Investment and derivative gains/losses (3) .................. 2,346 787 (7,461) 5,509 2,635
+Total revenues ....................................... $136,185 $112,493 $107,786 $118,245 $ 98,539
+Earnings:
+Net earnings attributable to Company X (3) .......... $ 12,967 $ 8,055 $ 4,994 $ 13,213 $ 11,015
+Net earnings per share attributable to Company X
+shareholders (4) ..................................... $ 7,928 $ 5,193 $ 3,224 $ 8,548 $ 7,144
+Year-end data:
+Total assets .......................................... $372,229 $297,119 $267,399 $273,160 $248,437
+Notes payable and other borrowings:
+Insurance and other businesses ...................... 12,471 4,561 5,149 3,447 4,431
+Railroad, utilities and energy businesses (2) ............. 31,626 19,579 19,145 19,002 16,946
+Finance and financial products businesses .............. 14,477 13,769 12,588 11,377 11,228
+Company X shareholders’ equity .................. 157,318 131,102 109,267 120,733 108,419
+Class A equivalent common shares outstanding, in thousands . . 1,648 1,552 1,549 1,548 1,543
+Company X shareholders’ equity per outstanding
+Class A equivalent common share ...................... $ 95,453 $ 84,487 $ 70,530 $ 78,008 $ 70,281
+(1) Insurance premiums earned in Year -3 included $7.1 billion from a single reinsurance transaction with Company 26.
+(2) On February 12, 2010, Subsidiary O became a wholly-owned subsidiary of Company X and Subsidiary O accounts are included in
+Company X Consolidated Financial Statements beginning as of February 13, Year 0. From December 31, Year -2 to
+February 12, 2010, Company X investment in Subsidiary O common stock was accounted for pursuant to the equity method.
+(3) Investment gains/losses include realized gains and losses and non-cash other-than-temporary impairment losses.
+Derivative gains/losses include significant amounts related to non-cash changes in the fair value of long-term contracts
+arising from short-term changes in equity prices, interest rates and foreign currency rates, among other factors. After-tax
+investment and derivative gains/losses were $1.87 billion in 2010, $486 million in 2009, $(4.65) billion in 2008,
+$3.58 billion in Year -3 and $1.71 billion in Year -4.
+(4) Represents net earnings per equivalent Class A common share. Net earnings per Class B common share is equal to 1/1,500
+of such amount.
+27
+
+[Document 1, page 30]
+Company X
+ACQUISITION CRITERIA
+We are eager to hear from principals or their representatives about businesses that meet all of the following criteria:
+(1) Large purchases (at least $75 million of pre-tax earnings unless the business will fit into one of our existing units),
+(2) Demonstrated consistent earning power (future projections are of no interest to us, nor are “turnaround” situations),
+(3) Businesses earning good returns on equity while employing little or no debt,
+(4) Management in place (we can’t supply it),
+(5) Simple businesses (if there’s lots of technology, we won’t understand it),
+(6) An offering price (we don’t want to waste our time or that of the seller by talking, even preliminarily, about a
+transaction when price is unknown).
+The larger the company, the greater will be our interest: We would like to make an acquisition in the $5-20 billion range.
+We are not interested, however, in receiving suggestions about purchases we might make in the general stock market.
+We will not engage in unfriendly takeovers. We can promise complete confidentiality and a very fast answer – customarily
+within five minutes – as to whether we’re interested. We prefer to buy for cash, but will consider issuing stock when we receive
+as much in intrinsic business value as we give. We don’t participate in auctions .
+the Vice Chairman and I frequently get approached about acquisitions that don’t come close to meeting our tests: We’ve found that if
+you advertise an interest in buying collies, a lot of people will call hoping to sell you their cocker spaniels. A line from a country
+song expresses our feeling about new ventures, turnarounds, or auction-like sales: “When the phone don’t ring, you’ll know it’s
+me.”
+MANAGEMENT’S REPORT ON INTERNAL CONTROL OVER FINANCIAL REPORTING
+Management of Company X is responsible for establishing and maintaining adequate internal control over
+financial reporting, as such term is defined in the Securities Exchange Act of 1934 Rule 13a-15(f). Under the supervision and
+with the participation of our management, including our principal executive officer and principal financial officer, we conducted
+an evaluation of the effectiveness of the Company’s internal control over financial reporting as of December 31, Year 0 as
+required by the Securities Exchange Act of 1934 Rule 13a-15(c). In making this assessment, we used the criteria set forth in the
+framework in Internal Control – Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway
+Commission. Based on our evaluation under the framework in Internal Control – Integrated Framework , our management
+concluded that our internal control over financial reporting was effective as of December 31, Year 0.
+The effectiveness of our internal control over financial reporting as of December 31, Year 0 has been audited by the auditor, an independent registered public accounting firm, as stated in their report which appears on the following page.
+Company X
+February 25, Year +1
+28
+
+[Document 1, page 89]
+Management’s Discussion (Continued)
+Property and casualty losses (Continued)
+Subsidiary F and Subsidiary A
+Property and casualty loss reserves of our Subsidiary F and Subsidiary A underwriting units derive primarily from assumed
+reinsurance. Additional uncertainties are unique to loss reserving processes for reinsurance. The nature, extent, timing and
+perceived reliability of information received from ceding companies varies widely depending on the type of coverage, the
+contractual reporting terms (which are affected by market conditions and practices) and other factors. Due to the lack of
+standardization of contract terms and conditions, the wide variability of coverage needs of individual clients and the tendency
+for those needs to change rapidly in response to market conditions, the ongoing economic impact of such uncertainties, in and of
+themselves, cannot be reliably measured.
+The nature and extent of loss information provided under many facultative, per occurrence excess or retroactive contracts
+may not differ significantly from the information received under a primary insurance contract. This occurs when company
+personnel either work closely with the ceding company in settling individual claims or manage the claims themselves. However,
+loss information from aggregate excess-of-loss contracts, including catastrophe losses and quota-share treaties, is often less
+detailed. Occasionally, loss information is reported in a summary format rather than on an individual claim basis. Loss data is
+usually provided through periodic reports and may include the amount of ceded losses paid where reimbursement is sought as
+well as case loss reserve estimates. Ceding companies infrequently provide IBNR estimates to reinsurers.
+Each of our reinsurance businesses has established practices to identify and gather needed information from clients. These
+practices include, for example, comparison of expected premiums to reported premiums to help identify delinquent client
+reports and claim reviews to facilitate loss reporting and identify inaccurate or incomplete claim reporting. These practices are
+periodically evaluated and changed as conditions, risk factors and unanticipated areas of exposures are identified.
+The timing of claim reporting to reinsurers is delayed in comparison with primary insurance. In some instances there are
+multiple reinsurers assuming and ceding parts of an underlying risk causing multiple contractual intermediaries between us and
+the primary insured. In these instances, the delays in reporting can be compounded. The relative impact of reporting delays on
+the reinsurer varies depending on the type of coverage, contractual reporting terms and other factors. Contracts covering
+casualty losses on a per occurrence excess basis may experience longer delays in reporting due to the length of the claim-tail as
+regards to the underlying claim. In addition, ceding companies may not report claims to the reinsurer until they believe it is
+reasonably possible that the reinsurer will be affected, usually determined as a function of its estimate of the claim amount as a
+percentage of the reinsurance contract retention. However, the timing of reporting large per occurrence excess property losses or
+property catastrophe losses may not vary significantly from primary insurance.
+Under contracts where periodic premium and claims reports are required from ceding companies, such reports are
+generally required at quarterly intervals which in the U.S. range from 30 to 90 days after the end of the accounting period.
+Outside the U.S., reinsurance reporting practices vary. In certain countries clients report annually, often 90 to 180 days after the
+end of the annual period. The different client reporting practices generally do not result in a significant increase in risk or
+uncertainty as the actuarial reserving methodologies are adjusted to compensate for the delays.
+Premium and loss data is provided to us through at least one intermediary (the primary insurer), so there is a risk that the
+loss data provided is incomplete, inaccurate or the claim is outside the coverage terms. Information provided by ceding
+companies is reviewed for completeness and compliance with the contract terms. Reinsurance contracts generally allow us to
+have access to the cedant’s books and records with respect to the subject business and provide us the ability to conduct audits to
+determine the accuracy and completeness of information. Audits are conducted as we deem them appropriate.
+In the normal course of business, disputes with clients occasionally arise concerning whether certain claims are covered
+under our reinsurance policies. We resolve most coverage disputes through the involvement of our claims department personnel
+and the appropriate client personnel or by independent outside counsel. If disputes cannot be resolved, our contracts generally
+specify whether arbitration, litigation, or alternative dispute resolution will be invoked. There are no coverage disputes at this
+time for which an adverse resolution would likely have a material impact on our consolidated results of operations or financial
+condition.
+In summary, the scope, number and potential variability of assumptions required in estimating ultimate losses from
+reinsurance contracts are more uncertain than primary property and casualty insurance due to the factors previously discussed.
+87
+
+[Document 1, page 90]
+Management’s Discussion (Continued)
+Property and casualty losses (Continued)
+Subsidiary F
+Subsidiary F gross and net unpaid losses and loss adjustment expenses and gross reserves by major line of business as of
+December 31, Year 0 are summarized below. Amounts are in millions.
+Type Line of business
+Reported case reserves ........................ $ 8,516 Workers’ compensation (1) ................... $ 3,049
+IBNR reserves ............................... 7,909 Professional liability (2) ...................... 9 4 6
+Gross reserves ............................... 16,425 Mass tort-asbestos/environmental .............. 1,677
+Ceded reserves and deferred charges ............. (735) Auto liability .............................. 3,059
+Net reserves ................................. $15,690 Other casualty (3) ........................... 2,482
+Other general liability ....................... 2,651
+Property .................................. 2,561
+Total .................................... $16,425
+(1) Net of discounts of $2,269 million.
+(2) Includes directors and officers and errors and omissions coverage.
+(3) Includes medical malpractice and umbrella coverage.
+The discussion that follows describes our process of establishing loss reserve estimates at Subsidiary F. Our loss reserve
+estimation process is based upon a ground-up approach, beginning with case estimates and supplemented by additional case
+reserves (“ACRs”) and IBNR reserves. Critical judgments in establishing loss reserves involve the establishment of ACRs by
+claim examiners, the expectation of ultimate loss ratios which drive IBNR reserve amounts and comparison of case reserve
+reporting trends to the expected loss reporting patterns. Recorded reserve amounts are subject to “tail risk” where reported
+losses develop beyond the maximum expected loss emergence pattern time period.
+We do not routinely determine loss reserve ranges because we believe that the techniques necessary to make such
+determinations have not sufficiently developed and that the myriad of assumptions required render such resulting ranges to be
+unreliable. In addition, counts of claims or average amounts per claim are not utilized because clients do not consistently
+provide reliable data in sufficient detail.
+Upon notification of a reinsurance claim from a ceding company, our claim examiners make independent evaluations of
+loss amounts. In some cases, examiners’ estimates differ from amounts reported by ceding companies. If the examiners’
+estimates are significantly greater than the ceding company’s estimates, the claims are further investigated. If deemed
+appropriate, ACRs are established above the amount reported by the ceding company. As of December 31, 2010, ACRs
+aggregated approximately $2.7 billion before discounts and were concentrated in workers’ compensation reserves, and to a
+lesser extent in professional liability reserves. Our examiners also periodically conduct detailed claim reviews of individual
+clients and case reserves are often increased as a result. In 2010, we conducted 314 claim reviews.
+Our actuaries classify all loss and premium data into segments (“reserve cells”) primarily based on product (e.g., treaty,
+facultative and program) and line of business (e.g., auto liability, property, etc.). For each reserve cell, premiums and losses are
+aggregated by accident year, policy year or underwriting year (depending on client reporting practices) and analyzed over time.
+We internally refer to these loss aggregations as loss triangles, which serve as the primary basis for our IBNR reserve
+calculations. We review over 300 reserve cells for our North American business and approximately 900 reserve cells with
+respect to our international business.
+We use loss triangles to determine the expected case loss emergence patterns for most coverages and, in conjunction with
+expected loss ratios by accident year, loss triangles are further used to determine IBNR reserves. While additional calculations
+form the basis for estimating the expected loss emergence pattern, the determination of the expected loss emergence pattern is
+not strictly a mechanical process. In instances where the historical loss data is insufficient, we use estimation formulas along
+with reliance on other loss triangles and judgment. Factors affecting our loss development triangles include but are not limited
+to the following: changes in client claims practices, changes in claim examiners’ use of ACRs or the frequency of client
+company claim reviews, changes in policy terms and coverage (such as client loss retention levels and occurrence and aggregate
+88
+
+[Document 1, page 91]
+Management’s Discussion (Continued)
+Property and casualty losses (Continued)
+Subsidiary F (Continued)
+policy limits), changes in loss trends and changes in legal trends that result in unanticipated losses, as well as other sources of
+statistical variability. Collectively, these factors influence the selection of the expected loss emergence patterns.
+We select expected loss ratios by reserve cell, by accident year, based upon reviewing forecasted losses and indicated
+ultimate loss ratios that are predicted from aggregated pricing statistics. Indicated ultimate loss ratios are calculated using the
+selected loss emergence pattern, reported losses and earned premium. If the selected emergence pattern is not accurate, then the
+indicated ultimate loss ratios may not be accurate, which can affect the selected loss ratios and hence the IBNR reserve. As with
+selected loss emergence patterns, selecting expected loss ratios is not a strictly mechanical process and judgment is used in the
+analysis of indicated ultimate loss ratios and department pricing loss ratios.
+We estimate IBNR reserves by reserve cell, by accident year, using the expected loss emergence patterns and the expected
+loss ratios. The expected loss emergence patterns and expected loss ratios are the critical IBNR reserving assumptions and are
+updated annually. Once the annual IBNR reserves are determined, our actuaries calculate expected case loss emergence for the
+upcoming calendar year. These calculations do not involve new assumptions and use the prior year-end expected loss
+emergence patterns and expected loss ratios. The expected losses are then allocated into interim estimates that are compared to
+actual reported losses in the subsequent year. This comparison provides a test of the adequacy of prior year-end IBNR reserves
+and forms the basis for possibly changing IBNR reserve assumptions during the course of the year.
+In 2010, for prior years’ workers’ compensation losses, our reported claims were less than expected claims by
+$148 million. However, further analysis of the workers’ compensation reserve cells by segment indicated the need for
+additional IBNR. These developments precipitated $123 million of a net increase in nominal IBNR reserve estimates for
+unreported occurrences. After deducting $123 million for the change in net reserve discounts during the year, the net increase
+in workers’ compensation losses from prior years’ occurrences reduced pre-tax earnings in Year 0 by $98 million. To illustrate
+the sensitivity of changes in expected loss emergence patterns and expected loss ratios for our significant excess-of-loss
+workers’ compensation reserve cells, an increase of ten points in the tail of the expected emergence pattern and an increase
+of ten percent in the expected loss ratios would produce a net increase in our nominal IBNR reserves of approximately
+$723 million and $377 million on a discounted basis as of December 31, Year 0. The increase in discounted reserves would
+produce a corresponding decrease in pre-tax earnings. We believe it is reasonably possible for the tail of the expected loss
+emergence patterns and expected loss ratios to increase at these rates.
+Our other casualty and general liability reported losses (excluding mass tort losses) developed downwards in Year 0 relative
+to expectations. Casualty losses tend to be long-tail and it should not be assumed that favorable loss experience in a given year
+means that loss reserve amounts currently established will continue to develop favorably. For our significant other casualty and
+general liability reserve cells (including medical malpractice, umbrella, auto and general liability), an increase of five points in
+the tails of the expected emergence patterns and an increase of five percent in expected loss ratios (one percent for large
+international proportional reserve cells) would produce a net increase in our nominal IBNR reserves and a corresponding
+reduction in pre-tax earnings of approximately $902 million. We believe it is reasonably possible for the tail of the expected loss
+emergence patterns and expected loss ratios to increase at these rates in any of the individual aforementioned reserve cells.
+However, given the diversification in worldwide business, more likely outcomes are believed to be less than $902 million.
+Our property losses were lower than expected in Year 0 but the nature of property loss experience tends to be more volatile
+because of the effect of catastrophes and large individual property losses. In response to favorable claim developments and
+another year of information, estimated remaining World Trade Center losses were reduced by $17 million.
+In certain reserve cells within excess directors and officers and errors and omissions (“D&O and E&O”) coverages,
+IBNR reserves are based on estimated ultimate losses without consideration of expected emergence patterns. These cells
+often involve a spike in loss activity arising from recent industry developments making it difficult to select an expected loss
+emergence pattern. For our large D&O and E&O reserve cells an increase of ten points in the tail of the expected emergence
+pattern (for those cells where emergence patterns are considered) and an increase of ten percent in the expected loss ratios
+would produce a net increase in nominal IBNR reserves and a corresponding reduction in pre-tax earnings of approximately
+$190 million. We believe it is reasonably possible for the tail of the expected loss emergence patterns and expected loss
+ratios to increase at these rates.
+89
+
+[Document 1, page 92]
+Management’s Discussion (Continued)
+Property and casualty losses (Continued)
+Subsidiary F (Continued)
+Overall industry-wide loss experience data and informed judgment are used when internal loss data is of limited reliability,
+such as in setting the estimates for mass tort, asbestos and hazardous waste (collectively, “mass tort”) claims. Unpaid mass tort
+reserves at December 31, Year 0 and Year -1 were approximately $1.7 billion gross and $1.3 billion net of reinsurance. Mass tort net
+claims paid were about $89 million in Year 0. In 2010, ultimate loss estimates for asbestos and environmental claims were
+increased by $70 million. In addition to the previously described methodologies, we consider “survival ratios” based on net
+claim payments in recent years versus net unpaid losses as a rough guide to reserve adequacy. The survival ratio based on claim
+payments made over the last three years was approximately 14 years as of December 31, Year 0. The reinsurance industry’s
+comparable survival ratio for asbestos and pollution reserves was approximately 10 years. Estimating mass tort losses is very
+difficult due to the changing legal environment. Although such reserves are believed to be adequate, significant reserve
+increases may be required in the future if new exposures or claimants are identified, new claims are reported or new theories of
+liability emerge.
+Subsidiary A
+Subsidiary A unpaid losses and loss adjustment expenses as of December 31, Year 0 are summarized as follows. Amounts are
+in millions.
+Property Casualty Total
+Reported case reserves ........................................................... $1,456 $ 2,791 $ 4,247
+IBNR reserves .................................................................. 2,253 3,904 6,157
+Retroactive .................................................................... — 18,720 18,720
+Gross reserves .................................................................. $3,709 $25,415 29,124
+Deferred charges and ceded reserves ................................................ (4,702)
+Net reserves .................................................................... $24,422
+In general, the methodologies we use to establish loss reserves vary widely and encompass many of the common
+methodologies employed in the actuarial field today. Certain traditional methodologies such as paid and incurred loss
+development techniques, incurred and paid loss Bornhuetter-Ferguson techniques and frequency and severity techniques are
+utilized as well as ground-up techniques where appropriate. Additional judgments must also be employed to consider changes in
+contract conditions and terms as well as the incidence of litigation or legal and regulatory change.
+As of December 31, 2010, our gross loss reserves related to retroactive reinsurance policies were predominately for
+casualty or liability losses. Our retroactive policies include excess-of-loss contracts, in which losses (relating to loss events
+occurring before a specified date on or before the contract date) above a contractual retention are indemnified or contracts that
+indemnify all losses paid by the counterparty after the policy effective date. We paid retroactive reinsurance losses and loss
+adjustment expenses of approximately $1.8 billion in Year 0. The classification “reported case reserves” has no practical
+analytical value with respect to retroactive policies since the amount is often derived from reports in bulk from ceding
+companies, who may have inconsistent definitions of “case reserves.” We review and establish loss reserve estimates, including
+estimates of IBNR reserves, in the aggregate by contract.
+In establishing retroactive reinsurance reserves, we often analyze historical aggregate loss payment patterns and project
+losses into the future under various scenarios. The claim-tail is expected to be very long for many policies and may last several
+decades. We assign judgmental probability factors to these aggregate loss payment scenarios and an expectancy outcome is
+determined. We monitor claim payment activity and review ceding company reports and other information concerning the
+underlying losses. Since the claim-tail is expected to be very long for such contracts, we reassess expected ultimate losses as
+significant events related to the underlying losses are reported or revealed during the monitoring and review process. During
+2010, retroactive reserves developed downward by $191 million.
+Subsidiary A liabilities for environmental, asbestos and latent injury losses and loss adjustment expenses were approximately
+$10.7 billion at December 31, Year 0 and $9.1 billion at December 31, Year -1 and were concentrated within retroactive reinsurance
+90
+
+[Document 1, page 104]
+At my death, the the Chairman’s family will not be involved in managing the business but, as very substantial shareholders, will
+help in picking and overseeing the managers who do. Just who those managers will be, of course, depends on the date of my
+death. But I can anticipate what the management structure will be: Essentially my job will be split into two parts. One executive
+will become CEO and responsible for operations. The responsibility for investments will be given to one or more executives. If
+the acquisition of new businesses is in prospect, these executives will cooperate in making the decisions needed, subject, of
+course, to board approval. We will continue to have an extraordinarily shareholder-minded board, one whose interests are
+solidly aligned with yours.
+Were we to need the management structure I have just described on an immediate basis, our directors know my
+recommendations for both posts. All candidates currently work for or are available to Company X and are people in whom I have
+total confidence. Our managerial roster has never been stronger.
+I will continue to keep the directors posted on the succession issue. Since Company X stock will make up virtually my entire
+estate and will account for a similar portion of the assets of various foundations for a considerable period after my death, you
+can be sure that the directors and I have thought through the succession question carefully and that we are well prepared. You
+can be equally sure that the principles we have employed to date in running Company X will continue to guide the managers who
+succeed me and that our unusually strong and well-defined culture will remain intact. As an added assurance that this will be the
+case, I believe it would be wise when I am no longer CEO to have a member of the the Chairman’s family serve as the non-paid,
+non-executive Chairman of the Board. That decision, however, will be the responsibility of the then Board of Directors.
+Lest we end on a morbid note, I also want to assure you that I have never felt better. I love running Company X, and if
+enjoying life promotes longevity, Person 43 record is in jeopardy.
+the Chairman
+Chairman
+STOCK PERFORMANCE GRAPH
+The following chart compares the subsequent value of $100 invested in Company X common stock on December 31, Year -5
+with a similar investment in the Standard and Poor’s 500 Stock Index and in the Standard and Poor’s Property—Casualty
+Insurance Index.**
+DOLLARS
+Year -1 20102008200720062005
+60
+80
+100
+120
+140
+160
+180
+113
+S&P 500 Property & Casualty Insurance Index
+S&P 500 Index
+Company X Inc.H
+E
+B
+100
+124
+116
+122
+97
+160
+69
+109
+77
+97
+112
+136
+84
+E E
+E
+EB
+B
+B
+B
+B
+112
+77
+H
+H
+H H
+H
+E
+HEB
+* Cumulative return for the Standard and Poor’s indices based on reinvestment of dividends.
+** It would be difficult to develop a peer group of companies similar to Company X. The Corporation owns subsidiaries
+engaged in a number of diverse business activities of which the most important is the property and casualty insurance
+business and, accordingly, management has used the Standard and Poor’s Property—Casualty Insurance Index for
+comparative purposes.
+102
+
+[Document 1, page 105]
+Company X
+COMMON STOCK
+General
+Company X has two classes of common stock designated Class A common stock and Class B common stock. Each share of
+Class A common stock is convertible, at the option of the holder, into 1,500 shares of Class B common stock. Shares of Class B
+common stock are not convertible into shares of Class A common stock.
+Stock Transfer Agent
+Company 17, [removed], City F [removed] serves as Transfer Agent and Registrar for the
+Company’s common stock. Correspondence may be directed to Company 17 at the address indicated or at
+[removed]. Telephone inquiries should be directed to the Shareowner Relations Department at
+[removed] between 7:00 A.M. and 7:00 P.M. Central Time. Certificates for re-issue or transfer should be directed to the
+Transfer Department at the address indicated.
+Shareholders of record wishing to convert Class A common stock into Class B common stock may contact Company 17 in
+writing. Along with the underlying stock certificate, shareholders should provide Company 17 with specific written instructions
+regarding the number of shares to be converted and the manner in which the Class B shares are to be registered. We recommend
+that you use certified or registered mail when delivering the stock certificates and written instructions.
+If Class A shares are held in “street name,” shareholders wishing to convert all or a portion of their holding should contact
+their broker or bank nominee. It will be necessary for the nominee to make the request for conversion.
+Shareholders
+Company X had approximately 4,000 record holders of its Class A common stock and 18,000 record holders of its Class B
+common stock at February 16, Year +1. Record owners included nominees holding at least 480,000 shares of Class A common
+stock and 1,045,000,000 shares of Class B common stock on behalf of beneficial-but-not-of-record owners.
+Price Range of Common Stock
+Company X Class A and Class B common stock are listed for trading on the [removed], trading symbol:
+[removed] and [removed]. The following table sets forth the high and low sales prices per share, as reported on the [removed] during the periods indicated:
+Year 0 Year -1
+Class A Class B Class A Class B *
+High Low High Low High Low High Low
+First Quarter ......................... $125,252 $ 97,205 $83.57 $64.72 $102,600 $70,050 $68.40 $44.82
+Second Quarter ....................... 122,908 102,751 81.95 68.48 95,500 83,957 63.10 54.82
+Third Quarter ......................... 128,730 113,622 85.86 75.62 108,450 84,600 71.38 54.66
+Fourth Quarter ........................ 126,568 118,201 84.45 78.72 105,980 97,870 70.00 64.22
+* Adjusted for the 50-for-1 Class B stock split that became effective on January 21, Year 0.
+Dividends
+Company X has not declared a cash dividend since Year -43.
+103
+
+[Document 1, page 106]
+Memo
+To: Company X Managers (“The All-Stars”)
+cc: Company X Directors
+From: the Chairman
+Date: July 26, Year 0
+This is my biennial letter to reemphasize Company X top priority and to get your help on
+succession planning (yours, not mine!).
+The priority is that all of us continue to zealously guard Company X reputation. We can’t be
+perfect but we can try to be. As I’ve said in these memos for more than 25 years: “We can afford to lose
+money – even a lot of money. But we can’t afford to lose reputation – even a shred of reputation.” We
+must continue to measure every act against not only what is legal but also what we would be happy to have
+written about on the front page of a national newspaper in an article written by an unfriendly but intelligent
+reporter.
+Sometimes your associates will say “Everybody else is doing it.” This rationale is almost always
+a bad one if it is the main justification for a business action. It is totally unacceptable when evaluating a
+moral decision. Whenever somebody offers that phrase as a rationale, in effect they are saying that they
+can’t come up with a good reason. If anyone gives this explanation, tell them to try using it with a reporter
+or a judge and see how far it gets them.
+If you see anything whose propriety or legality causes you to hesitate, be sure to give me a call.
+However, it’s very likely that if a given course of action evokes such hesitation, it’s too close to the line
+and should be abandoned. There’s plenty of money to be made in the center of the court. If it’s
+questionable whether some action is close to the line, just assume it is outside and forget it.
+As a corollary, let me know promptly if there’s any significant bad news. I can handle bad news
+but I don’t like to deal with it after it has festered for awhile. A reluctance to face up immediately to bad
+news is what turned a problem at Company 27 from one that could have easily been disposed of into one that
+almost caused the demise of a firm with 8,000 employees.
+104
+
+[Document 1, page 107]
+Somebody is doing something today at Company X that you and I would be unhappy about if we
+knew of it. That’s inevitable: We now employ more than 250,000 people and the chances of that number
+getting through the day without any bad behavior occurring is nil. But we can have a huge effect in
+minimizing such activities by jumping on anything immediately when there is the slightest odor of
+impropriety. Your attitude on such matters, expressed by behavior as well as words, will be the most
+important factor in how the culture of your business develops. Culture, more than rule books, determines
+how an organization behaves.
+In other respects, talk to me about what is going on as little or as much as you wish. Each of you
+does a first-class job of running your operation with your own individual style and you don’t need me to
+help. The only items you need to clear with me are any changes in post-retirement benefits and any
+unusually large capital expenditures or acquisitions.
+************
+I need your help in respect to the question of succession. I’m not looking for any of you to retire
+and I hope you all live to 100. (In the Vice Chairman case, 110.) But just in case you don’t, please send me a letter
+(at home if you wish) giving your recommendation as who should take over tomorrow if you should
+become incapacitated overnight. These letters will be seen by no one but me unless I’m no longer CEO, in
+which case my successor will need the information. Please summarize the strengths and weaknesses of
+your primary candidate as well as any possible alternates you may wish to include. Most of you have
+participated in this exercise in the past and others have offered your ideas verbally. However, it’s
+important to me to get a periodic update, and now that we have added so many businesses, I need to have
+your thoughts in writing rather than trying to carry them around in my memory. Of course, there are a few
+operations that are run by two or more of you – such as the Person 39, the Person 40, the pair at Applied
+Underwriters, etc. – and in these cases, just forget about this item. Your note can be short, informal,
+handwritten, etc. Just mark it “the Chairman.”
+Thanks for your help on all of this. And thanks for the way you run your businesses. You make
+my job easy.
+[removed]
+P.S. Another minor request: Please turn down all proposals for me to speak, make contributions, intercede
+with the Company 36, etc. Sometimes these requests for you to act as intermediary will be
+accompanied by “It can’t hurt to ask.” It will be easier for both of us if you just say “no.” As an added
+favor, don’t suggest that they instead write or call me. Multiply 76 businesses by the periodic “I think he’ll
+be interested in this one” and you can understand why it is better to say no firmly and immediately.
+105
+
+[Document 1, page 108]
+Company X
+OPERATING COMPANIES
+INSURANCE BUSINESSES
+Company Employees Company Employees
+Subsidiary B .... 5 6 9 Subsidiary F .............................. 2,342
+Subsidiary A ....... 5 7 3 Subsidiary L .................... 1 4
+Subsidiary N .............................. 3 7 1 Subsidiary H ........................ 4 0 0
+Subsidiary K .................... 3 0 2 Subsidiary G ......... 4 1 0
+Subsidiary E ................................... 24,805 Subsidiary J ..... 5 5 8
+Insurance total ........................... 30,344
+NON-INSURANCE BUSINESSES
+Company Employees Company Employees
+Subsidiary AI ...................................... 1,845 Subsidiary BM (1) .............................. 6 7
+Subsidiary BN (1) ................................... 2 1 1 Subsidiary BO (1) ................................. 5 0 7
+Subsidiary BP (1) ................................. 3 2 6 Subsidiary BD .............................. 1,644
+Subsidiary I ........................ 4 7 2 Subsidiary AE (4) ..................... 15,987
+Subsidiary AZ .......................... 7 5 0 Subsidiary AB ......................... 14,699
+Subsidiary AG ............................ 2,283 Subsidiary P (2) ................... 3,491
+Subsidiary AX ........................... 1 6 5 Subsidiary P (2) ........... 2 7
+Subsidiary O ................. 38,000 Subsidiary AJ ............................... 1,796
+Subsidiary BA ............................ 7 5 5 Subsidiary AT ................... 2,562
+Subsidiary BI ............................... 5 0 1 Subsidiary AS .................................. 6,238
+Subsidiary X (2) ............................... 3 5 3 Subsidiary U (2) ................... 8 5 4
+Subsidiary BQ (1) ........................ 4 3 8 Subsidiary Q (2) .......... 2,289
+Subsidiary BR (1) ...................... 1 8 0 Subsidiary BS (1) ............................. 5 3
+Subsidiary Y .............................. 10,439 Subsidiary W (2) ............................. 3,111
+Subsidiary BT (1) .................. 7 0 Subsidiary R (2) .......................... 1,153
+Subsidiary AA ...................... 2,074 Subsidiary BG ........................ 7 6 0
+Subsidiary BE ........................... 1,505 Subsidiary BU .................. 1 7 2
+Subsidiary BF ................................ 2,002 Subsidiary BL ........................... 1,749
+Subsidiary BV (1) ........................... 5 7 Subsidiary S (2) .................. 2,078
+Subsidiary AO ......................... 5 9 5 Subsidiary AL (3) ................................ 1,321
+Subsidiary AR ................................ 4,198 Subsidiary BC (1) ............ 1 5 5
+Subsidiary BH ................................ 6,033 Subsidiary BB ............................. 3,000
+Subsidiary BW (1) .................................. 8 6 Subsidiary AF ........................... 24,552
+Subsidiary AK (3) ......................... 30,065 Subsidiary BX (1) .................................. 7 3
+Subsidiary AN ..................................... 4,330 Subsidiary AV ............................ 6 9 8
+Subsidiary AP ..................... 1,250 Subsidiary BK ..................................... 2,952
+Subsidiary BY (1) ................................... 8 7 Subsidiary BZ (1) ....... 1 9 9
+Subsidiary AY ................... 2,191 Subsidiary AM (3) ...................... 2,435
+Subsidiary V (2) .................. 2,270 Subsidiary CA (1) ................... 1 7 1
+Subsidiary BJ ...................................... 10,393 Subsidiary CB ..................... 1 3
+Subsidiary AH .............................. 6,410 Subsidiary CC (1) ..................... 2 7 1
+Subsidiary AW .......................... 7 8 7 Subsidiary AU .............. 2,270
+Subsidiary AQ ............................... 8 7 2 Subsidiary CD (1) ............................ 1 7 7
+Subsidiary T (2) ........................... 1 5 7 Subsidiary Z ................................... 4 8 0
+Non-insurance total ........................ 230,154
+Corporate Office .......................... 2 1
+260,519
+(1) A Subsidiary BC Company
+(2) A Subsidiary P
+(3) A Subsidiary AK Company
+(4) Approximately 130 manufacturing and service businesses that operate within 11 business sectors.
+106
+
+[Document 1, page 109]
+Company X
+DIRECTORS OFFICERS
+the Chairman,
+Chairman and CEO of Company X
+the Chairman, Chairman and CEO
+the Vice Chairman, Vice Chairman
+the CFO, Senior Vice President and CFO
+Officer 1, Vice President
+the Controller, Vice President, Controller
+Officer 2, Vice President
+the Secretary, Secretary
+the Director of Internal Auditing, Director of Internal Auditing
+the Vice Chairman,
+Vice Chairman of Company X
+Director 1,
+President of Company 2
+Director 2,
+Chief Executive Officer of Company 37, a media and
+entertainment company.
+Director 3,
+Former President of Company 38, an internet company.
+Director 4,
+Co-Chair of the Company 36
+Director 5,
+Senior Managing Director of Company 39, an investment advisory firm.
+Director 6,
+Former Chairman of the Board of Directors of
+Company 40, an academic medical center.
+Director 7,
+Chairman of Company 41, an
+investment banking firm.
+Director 8,
+Former Chairman of the Board and CEO of Company 42
+Director 9,
+Partner of the law firm of Company 3
+Director 10,
+Chairman of Company 43, a successor to
+certain businesses of Company 44 which
+is engaged in telecommunications and computer
+outsourcing.
+Letters from Annual Reports (Year -33 through Year 0), quarterly reports, press releases and other information about
+Company X may be obtained on the Internet at [removed].
+
+[Document 1, page 110]
+Company X
+Executive Offices — City A, City B, Region G [removed]

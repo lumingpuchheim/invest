@@ -1,0 +1,4 @@
+# Python bytecode
+__pycache__/
+# Downloaded Yahoo data, re-fetched automatically (30-day cache)
+cache/
