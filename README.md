@@ -63,6 +63,22 @@ After a takeover, merger, new CEO or anything else that changes a company, send 
 The report (`reports/screen_<market>_<date>.html` and `.csv`) has two parts: **To check**
 and **Survived**. Give the "To check" list to the elimination check.
 
+## The weekly routine
+
+1. **Screen:** `python screener.py run` → the report's **To check** list.
+2. **Find the report links:** ask Claude to find the annual-report links for the "To check" list.
+   Claude writes them into `elimination/report_links.csv` (brief: `elimination/link_finder_brief.md`).
+   US companies need no link: the reports come straight from the SEC.
+3. **Download:** `python fetch_reports.py`. The reports land in `elimination/reports/<TICKER>/`,
+   each with a plain-text copy. `elimination/reports/manifest.csv` shows what worked and what failed.
+   (Once: `pip install pypdf`, and put your name and e-mail into `SEC_USER_AGENT` at the top of
+   `fetch_reports.py` — the SEC requires it.)
+4. **Check:** ask Claude to run the elimination check. One AI agent per company reads the full report
+   text (brief: `elimination/agent_brief.md`), plus at most two news searches for lawsuits against
+   critics. Memos go to `elimination/<date>/memos/`, verdicts are added to `elimination/verdicts.csv`.
+
+Next week's screen then hides what was eliminated and lists the survivors separately.
+
 ## Limits
 - Free Yahoo data covers only about 4 years of annual reports, not 10, and is sometimes
   wrong or missing for small companies. Treat the list as a place to start reading, not a verdict.

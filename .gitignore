@@ -2,3 +2,5 @@
 __pycache__/
 # Downloaded Yahoo data, re-fetched automatically (30-day cache)
 cache/
+# Downloaded annual reports (large; re-downloadable). The manifest is kept.
+elimination/reports/*/
