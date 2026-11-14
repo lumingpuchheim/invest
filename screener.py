@@ -7,6 +7,8 @@ Usage
   python screener.py reject TICKER [why] # never show this company again
   python screener.py unreject TICKER     # undo a rejection
   python screener.py rejected            # list rejected companies
+  python screener.py recheck TICKER      # send a checked company back to the elimination check
+                                         # (e.g. after a takeover, merger or new CEO)
 
 Data: Yahoo Finance via the free `yfinance` library (about 4 years of annual figures).
 """
@@ -38,23 +40,27 @@ MARKETS = {
 US_EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
 
 # Step 1: rough pre-filter on Yahoo's own screener (cheap, one request per page)
-PRE_MIN_RETURN_ON_EQUITY = 12      # % return on equity, last 12 months
+PRE_MIN_RETURN_ON_EQUITY = 10      # % return on equity, last 12 months
 PRE_MIN_MARKET_CAP = 50e6          # skip tiny shells (Yahoo's units, roughly USD)
 
-# Step 2: the real test, on several years of annual reports
+# Step 2: the real test, on several years of annual reports. Deliberately loose: the
+# elimination check (AI reading the reports) does the fine sorting afterwards.
 MIN_YEARS = 3                      # need at least this many annual reports
-MIN_ROE_AVG = 0.15                 # average return on equity (Buffett's main test)
-MIN_ROE_WORST = 0.10               # ...and not one bad year below this
-MAX_ROE_AVG = 1.0                  # above 100 % is almost always a data error or a tiny
-                                   # equity base -> left out rather than ranked first
-MAX_MARGIN_SWING = 0.06            # operating margin may not swing more than 6 points (std dev)
-MIN_FCF_TO_PROFIT = 0.70           # profit must turn into cash (free cash flow / net income)
-MAX_CAPEX_TO_DEPRECIATION = 1.5    # capital-light: spending not far above wear and tear
-# Debt: return on equity only counts if it isn't bought with borrowed money.
-MAX_NET_DEBT_TO_EBITDA = 1.0       # debt minus cash: at most 1 year of operating profit
-MAX_DEBT_TO_EQUITY = 0.5           # total debt at most half of shareholders' equity
-MAX_SHARE_GROWTH = 0.02            # max 2 % new shares a year (no dilution)
-MIN_REVENUE_GROWTH = 0.0           # sales not shrinking (per year)
+MIN_RETURN_AVG = 0.12              # average return on equity (Buffett's main test)
+MIN_RETURN_WORST = 0.08            # ...and no year below this
+ROE_DISTORTED_ABOVE = 1.0          # ROE above 100 % (or negative equity) usually means buybacks
+                                   # have shrunk the equity; then return on capital is used:
+                                   # after-tax operating profit / (equity + debt)
+MAX_RETURN_AVG = 1.0               # still above 100 % on that basis -> data error, left out
+MAX_MARGIN_SWING = 0.08            # operating margin may not swing more than 8 points (std dev)
+MAX_NEGATIVE_FCF_YEARS = 1         # at most one year with negative free cash flow
+MIN_FCF_TO_PROFIT = 0.60           # profit must turn into cash (free cash flow / net income)
+MAX_CAPEX_TO_DEPRECIATION = 2.0    # not a capital-hungry business
+# Debt: could the company repay it from its own cash? Debt minus cash, divided by average
+# yearly free cash flow. Unlike debt/equity, buybacks don't distort this.
+MAX_DEBT_YEARS_OF_FCF = 4.0        # repayable within 4 years of free cash flow
+MAX_SHARE_GROWTH = 0.03            # max 3 % new shares a year (no heavy dilution)
+MIN_REVENUE_GROWTH = -0.02         # sales may shrink at most 2 % a year
 
 EUROPE_COUNTRIES = {
     "Germany", "Austria", "Switzerland", "France", "Netherlands", "Belgium", "Luxembourg",
@@ -63,13 +69,15 @@ EUROPE_COUNTRIES = {
     "Cyprus", "Malta", "Czech Republic", "Hungary", "Liechtenstein", "Monaco"}
 EXCLUDED_SECTORS = {"Financial Services", "Real Estate"}  # returns mean little for banks/insurers
 CACHE_DAYS = 30                    # annual reports change rarely; re-download monthly
-TOP_N = 40                         # how many to show
+RECHECK_YEARS = 3                  # a company that survived the elimination check is
+                                   # checked again after this many years
 
 HERE = Path(__file__).resolve().parent
 REJECTED = HERE / "rejected.csv"
 SEEN = HERE / "seen.json"
 CACHE = HERE / "cache"
 REPORTS = HERE / "reports"
+VERDICTS = HERE / "elimination" / "verdicts.csv"   # results of the AI elimination check
 
 
 # ------------------------------------------------------------ small helpers ---
@@ -86,6 +94,36 @@ def save_rejected(rows):
         w.writeheader()
         for r in sorted(rows.values(), key=lambda r: r["ticker"]):
             w.writerow({k: r.get(k, "") for k in ["ticker", "name", "date", "reason", "key"]})
+
+
+def load_verdicts():
+    """Results of the AI elimination check: elimination/verdicts.csv (one row per check)."""
+    if not VERDICTS.exists():
+        return []
+    with VERDICTS.open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def register_status(symbol, name, verdicts):
+    """ELIMINATED (never show again), SURVIVED (checked recently, no need to check again)
+    or TO CHECK (never checked, a weak pass, sent back with `recheck`, or the check is old).
+    Matches by ticker or by company name, so other listings of the same company count too."""
+    key = name_key(name)
+    rows = [v for v in verdicts
+            if v.get("ticker", "").upper() == symbol.upper()
+            or (key and name_key(v.get("name")) == key)]
+    if not rows:
+        return "TO CHECK", None
+    # latest check wins; on the same day, the row written later wins
+    last = max(enumerate(rows), key=lambda iv: (iv[1].get("checked", ""), iv[0]))[1]
+    verdict = last.get("verdict", "").upper()
+    if verdict.startswith("ELIMINATED"):
+        return "ELIMINATED", last
+    if verdict == "SURVIVED":
+        age = (dt.date.today() - dt.date.fromisoformat(last["checked"])).days / 365.25
+        if age < RECHECK_YEARS:
+            return "SURVIVED", last
+    return "TO CHECK", last   # weak pass, RECHECK, or old check
 
 
 def row(df, *names):
@@ -174,8 +212,11 @@ def metrics_from_statements(inc, bs, cf):
         # (usually from buybacks funded with debt) can't be judged -> excluded.
         eq, ni = g(equity), g(net_income)
         roe = ni / eq if (eq and eq > 0 and ni is not None) else None
+        capital = g(equity, 0) + g(debt, 0)
+        roc = e * (1 - tax) / capital if capital > 0 else None
         years.append({
             "roe": roe,
+            "roc": roc,
             "margin": e / rev,
             "fcf": g(fcf),
             "ni": g(net_income),
@@ -185,9 +226,12 @@ def metrics_from_statements(inc, bs, cf):
     if len(years) < MIN_YEARS:
         return None
 
-    if any(y["roe"] is None for y in years):
-        return {"unmeasurable": True}
     roes = [y["roe"] for y in years]
+    basis = "ROE"
+    if any(r is None for r in roes) or statistics.mean(roes) > ROE_DISTORTED_ABOVE:
+        basis, roes = "ROC", [y["roc"] for y in years]   # equity shrunk by buybacks
+        if any(r is None for r in roes):
+            return {"unmeasurable": True}
     margins = [y["margin"] for y in years]
     fcfs = [y["fcf"] for y in years if y["fcf"] is not None]
     fcf_sum = sum(fcfs)
@@ -198,17 +242,24 @@ def metrics_from_statements(inc, bs, cf):
     nd = (debt[last] if debt and debt[last] is not None else 0) - \
          (cash[last] if cash and cash[last] is not None else 0)
     eb = ebitda[last] if ebitda and ebitda[last] else None
-    d_last = debt[last] if debt and debt[last] is not None else 0
+    fcf_avg = statistics.mean(fcfs) if fcfs else None
+    if nd <= 0:
+        debt_years = 0.0                       # more cash than debt
+    elif fcf_avg and fcf_avg > 0:
+        debt_years = nd / fcf_avg
+    else:
+        debt_years = None                      # debt and no cash flow to repay it
 
     return {
         "years": len(years),
-        "roe_avg": statistics.mean(roes),
-        "roe_min": min(roes),
-        "debt_to_equity": d_last / equity[-1],
+        "return_basis": basis,
+        "return_avg": statistics.mean(roes),
+        "return_min": min(roes),
+        "debt_years_fcf": debt_years,
         "margin_avg": statistics.mean(margins),
         "margin_std": statistics.pstdev(margins),
         "min_margin": min(margins),
-        "fcf_all_positive": bool(fcfs) and all(v > 0 for v in fcfs),
+        "negative_fcf_years": sum(1 for v in fcfs if v <= 0) if fcfs else None,
         "fcf_to_profit": (fcf_sum / ni_sum) if ni_sum > 0 else None,
         "capex_to_dep": (capex_sum / dep_sum) if dep_sum > 0 else None,
         "net_debt_to_ebitda": (nd / eb) if eb and eb > 0 else (None if nd > 0 else -1.0),
@@ -223,18 +274,17 @@ def metrics_from_statements(inc, bs, cf):
 def fails(m):
     """Return the list of tests a company fails (empty list = passes)."""
     if m.get("unmeasurable"):
-        return ["no positive equity"]
+        return ["capital not measurable"]
     why = []
-    if m["roe_avg"] < MIN_ROE_AVG: why.append("ROE avg")
-    if m["roe_avg"] > MAX_ROE_AVG: why.append("ROE implausibly high")
-    if m["roe_min"] < MIN_ROE_WORST: why.append("ROE bad year")
-    if m["debt_to_equity"] > MAX_DEBT_TO_EQUITY: why.append("debt vs equity")
+    if m["return_avg"] < MIN_RETURN_AVG: why.append("return avg")
+    if m["return_avg"] > MAX_RETURN_AVG: why.append("return implausibly high")
+    if m["return_min"] < MIN_RETURN_WORST: why.append("return bad year")
+    if m["debt_years_fcf"] is None or m["debt_years_fcf"] > MAX_DEBT_YEARS_OF_FCF: why.append("debt")
     if m["min_margin"] <= 0: why.append("loss year")
     if m["margin_std"] > MAX_MARGIN_SWING: why.append("unstable margin")
-    if not m["fcf_all_positive"]: why.append("negative FCF year")
+    if m["negative_fcf_years"] is None or m["negative_fcf_years"] > MAX_NEGATIVE_FCF_YEARS: why.append("negative FCF years")
     if m["fcf_to_profit"] is None or m["fcf_to_profit"] < MIN_FCF_TO_PROFIT: why.append("weak cash conversion")
     if m["capex_to_dep"] is not None and m["capex_to_dep"] > MAX_CAPEX_TO_DEPRECIATION: why.append("capital heavy")
-    if m["net_debt_to_ebitda"] is None or m["net_debt_to_ebitda"] > MAX_NET_DEBT_TO_EBITDA: why.append("debt")
     if m["share_growth"] is not None and m["share_growth"] > MAX_SHARE_GROWTH: why.append("dilution")
     if m["revenue_growth"] is not None and m["revenue_growth"] < MIN_REVENUE_GROWTH: why.append("shrinking sales")
     return why
@@ -353,43 +403,56 @@ def market_cap_in(quote, fin_currency):
     return mcap * rate if rate else None
 
 
-def write_report(rows, stats, market):
-    REPORTS.mkdir(exist_ok=True)
-    day = dt.date.today().isoformat()
-    path = REPORTS / f"screen_{market}_{day}.html"
-    head = ["", "Ticker", "Company", "Country", "Industry", "ROE avg", "ROE worst",
-            "Op. margin", "FCF / profit", "Capex / depr.", "Net debt / EBITDA",
-            "Debt / equity", "Shares / yr", "Sales / yr", "FCF yield"]
+def _table(rows, extra_head, extra_cell):
+    head = ["", "Ticker", "Company", "Country", "Industry", "Return avg", "Return worst",
+            "Op. margin", "FCF / profit", "Capex / depr.", "Debt (years of FCF)",
+            "Shares / yr", "Sales / yr", "FCF yield", extra_head]
     trs = []
     for r in rows:
         m = r["m"]
+        basis = "" if m["return_basis"] == "ROE" else " (ROC)"
+        dy = m["debt_years_fcf"]
         cells = [
             "NEW" if r["new"] else "",
             f'<a href="https://finance.yahoo.com/quote/{html.escape(r["symbol"])}">{html.escape(r["symbol"])}</a>',
             f'<span title="{html.escape(r["summary"])}">{html.escape(r["name"])}</span>',
             html.escape(r["country"] or ""), html.escape(r["industry"] or ""),
-            fmt(m["roe_avg"], True), fmt(m["roe_min"], True), fmt(m["margin_avg"], True),
+            fmt(m["return_avg"], True) + basis, fmt(m["return_min"], True), fmt(m["margin_avg"], True),
             fmt(m["fcf_to_profit"], True, 0), fmt(m["capex_to_dep"]),
-            "net cash" if (m["net_debt_to_ebitda"] or 0) < 0 else fmt(m["net_debt_to_ebitda"]),
-            fmt(m["debt_to_equity"]), fmt(m["share_growth"], True), fmt(m["revenue_growth"], True),
-            fmt(r["fcf_yield"], True),
+            "net cash" if dy == 0 else fmt(dy), fmt(m["share_growth"], True),
+            fmt(m["revenue_growth"], True), fmt(r["fcf_yield"], True), extra_cell(r),
         ]
         trs.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
+    return f"<table><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr>{''.join(trs)}</table>"
+
+
+def write_report(to_check, survived, stats, market):
+    REPORTS.mkdir(exist_ok=True)
+    day = dt.date.today().isoformat()
+    path = REPORTS / f"screen_{market}_{day}.html"
+    note = lambda r: html.escape((r["verdict_row"] or {}).get("verdict", "") or "never checked")
+    checked = lambda r: html.escape((r["verdict_row"] or {}).get("checked", ""))
     page = f"""<!doctype html><meta charset="utf-8"><title>Screen {day}</title>
 <style>body{{font:14px system-ui,sans-serif;margin:24px;color:#222}}
-table{{border-collapse:collapse}}td,th{{padding:4px 8px;border-bottom:1px solid #ddd;text-align:right}}
+table{{border-collapse:collapse;margin-bottom:32px}}td,th{{padding:4px 8px;border-bottom:1px solid #ddd;text-align:right}}
 td:nth-child(-n+5),th:nth-child(-n+5){{text-align:left}}td:first-child{{color:#c60;font-weight:600}}
 th{{background:#f4f4f4;position:sticky;top:0}}p{{color:#555;max-width:900px}}</style>
 <h1>Buffett-style screen ({market}) — {day}</h1>
-<p>{stats}. Hover a company name for its business description.
-To drop a company for good: <code>python screener.py reject TICKER "reason"</code></p>
-<table><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr>{''.join(trs)}</table>"""
+<p>{stats}. Hover a company name for its business description. "(ROC)" = return on capital
+is shown because buybacks have shrunk the equity. Companies eliminated by the AI check are not shown.</p>
+<h2>To check ({len(to_check)}) — not yet through the elimination check</h2>
+{_table(to_check, "Last check", note)}
+<h2>Survived the elimination check ({len(survived)}) — no need to check again before {RECHECK_YEARS} years</h2>
+{_table(survived, "Checked on", checked)}"""
     path.write_text(page, encoding="utf-8")
+    keys = list((to_check + survived)[0]["m"]) if (to_check or survived) else []
     with (REPORTS / f"screen_{market}_{day}.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["new", "ticker", "name", "country", "industry", *[k for k in rows[0]["m"]] , "fcf_yield"] if rows else ["empty"])
-        for r in rows:
-            w.writerow([r["new"], r["symbol"], r["name"], r["country"], r["industry"], *r["m"].values(), r["fcf_yield"]])
+        w.writerow(["status", "new", "ticker", "name", "country", "industry", *keys, "fcf_yield"])
+        for status, rows in (("TO CHECK", to_check), ("SURVIVED", survived)):
+            for r in rows:
+                w.writerow([status, r["new"], r["symbol"], r["name"], r["country"], r["industry"],
+                            *[r["m"].get(k) for k in keys], r["fcf_yield"]])
     return path
 
 
@@ -409,7 +472,8 @@ def run(market):
     print(f"  {len(pool)} companies (duplicate listings and the {len(rejected)} you rejected removed)")
 
     print("Step 2: checking several years of annual reports (first run is slow, then cached) ...")
-    passed, checked, errors = {}, 0, 0
+    verdicts = load_verdicts()
+    passed, checked, errors, eliminated = {}, 0, 0, 0
     for i, (sym, q) in enumerate(pool.items(), 1):
         print(f"  {i}/{len(pool)} {sym:<12}", end="\r")
         try:
@@ -427,8 +491,13 @@ def run(market):
             continue
         mcap = market_cap_in(q, c["financial_currency"])
         fy = (m["fcf_last"] / mcap) if (mcap and m["fcf_last"] is not None) else None
+        name = q.get("longName") or q.get("shortName") or sym
+        status, vrow = register_status(sym, name, verdicts)
+        if status == "ELIMINATED":
+            eliminated += 1
+            continue
         r = {
-            "symbol": sym, "name": q.get("longName") or q.get("shortName") or sym,
+            "symbol": sym, "name": name, "status": status, "verdict_row": vrow,
             "country": c["country"], "industry": c["industry"], "summary": c["summary"],
             "m": m, "fcf_yield": fy, "new": sym not in seen, "liq": liquidity(q),
         }
@@ -439,20 +508,20 @@ def run(market):
     print()
     passed = list(passed.values())
 
-    passed.sort(key=lambda r: r["m"]["roe_avg"], reverse=True)
-    shown = passed[:TOP_N]
+    passed.sort(key=lambda r: r["m"]["return_avg"], reverse=True)
+    to_check = [r for r in passed if r["status"] == "TO CHECK"]
+    survived = [r for r in passed if r["status"] == "SURVIVED"]
     today = dt.date.today().isoformat()
-    for r in shown:
+    for r in passed:
         seen.setdefault(r["symbol"], today)
     SEEN.write_text(json.dumps(seen, indent=1))
 
-    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed)} passed all tests, "
-             f"showing top {len(shown)} by return on equity; {errors} skipped (data errors)")
-    path = write_report(shown, stats, market)
+    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed) + eliminated} passed the numbers; "
+             f"{eliminated} of those were already eliminated by the AI check and are hidden; "
+             f"{errors} skipped (data errors)")
+    path = write_report(to_check, survived, stats, market)
     print(stats)
-    for r in shown:
-        print(f"  {'NEW ' if r['new'] else '    '}{r['symbol']:<10} {r['name'][:38]:<38} "
-              f"ROE {fmt(r['m']['roe_avg'], True):>6}  FCF yield {fmt(r['fcf_yield'], True):>6}")
+    print(f"  {len(to_check)} to check, {len(survived)} already survived the elimination check")
     print(f"\nReport: {path}")
 
 
@@ -483,6 +552,20 @@ def main(argv):
         rows = load_rejected()
         print("removed" if rows.pop(argv[2].upper(), None) else "not in list")
         save_rejected(rows)
+    elif cmd == "recheck" and len(argv) >= 3:
+        t = argv[2].upper()
+        rows = load_verdicts()
+        match = [v for v in rows if v.get("ticker", "").upper() == t]
+        if not match:
+            print(f"{t} is not in {VERDICTS.name}; it will be checked anyway."); return
+        last = max(match, key=lambda v: v.get("checked", ""))
+        new = {k: "" for k in rows[0]}
+        new.update(ticker=t, name=last.get("name", ""), country=last.get("country", ""),
+                   checked=dt.date.today().isoformat(), verdict="RECHECK",
+                   reason="sent back for a new check: " + " ".join(argv[3:]))
+        with VERDICTS.open("a", newline="", encoding="utf-8") as f:
+            csv.DictWriter(f, fieldnames=list(rows[0])).writerow(new)
+        print(f"{t} will be on the 'to check' list next run.")
     elif cmd == "rejected":
         for r in load_rejected().values():
             print(f"{r['ticker']:<12} {r['date']}  {r['reason']}")

@@ -21,30 +21,47 @@ and `python screener.py unreject KRN.DE` undoes it.
 Your rejections are kept in `rejected.csv`, so keep that file next to the script.
 
 ## What a company must pass (all of these)
+
+The numbers are deliberately loose. The AI elimination check (see `elimination_prompt.md`) does the
+fine sorting afterwards, so the screener only needs to throw out what clearly isn't a good business.
+
 | Test | Default | Why |
 |---|---|---|
-| Return on equity, average | ≥ 15 % | Buffett's main test: profit on shareholders' money |
-| Return on equity in its worst year | ≥ 10 % | not just one lucky year |
-| Return on equity, average | ≤ 100 % | higher is almost always bad data or a tiny equity base |
-| Operating margin | never a loss, swings ≤ 6 points | stable, predictable business |
-| Free cash flow | positive every year, ≥ 70 % of profit | profits are real cash |
-| Capex ÷ depreciation | ≤ 1.5 | doesn't need heavy spending to keep going |
-| Net debt ÷ EBITDA | ≤ 1 | debt minus cash at most one year of operating profit |
-| Total debt ÷ equity | ≤ 0.5 | high returns must not come from borrowed money |
-| New shares | ≤ 2 % a year | no dilution |
-| Sales | not shrinking | |
+| Return on equity, average | ≥ 12 % | Buffett's main test: profit on shareholders' money |
+| Return in the worst year | ≥ 8 % | not just one lucky year |
+| Operating margin | never a loss, swings ≤ 8 points | stable business |
+| Free cash flow | at most one negative year, ≥ 60 % of profit | profits are real cash |
+| Capex ÷ depreciation | ≤ 2 | not a capital-hungry business |
+| Debt minus cash ÷ average free cash flow | ≤ 4 years | the company could repay its debt from its own cash |
+| New shares | ≤ 3 % a year | no heavy dilution |
+| Sales | shrinking at most 2 % a year | |
 
-Return on equity = net profit ÷ shareholders' equity. Debt can pump this number up, which is why
-the two debt rules sit beside it: a company only passes with a high return AND little debt.
-Companies with zero or negative equity (usually from buybacks paid with debt) are left out.
-The same company quoted on several exchanges (e.g. Frankfurt, Vienna, Cboe) is shown only once,
-under its most-traded listing, and rejecting one listing blocks all of them.
+**Why debt is measured in years of free cash flow:** companies like Coca-Cola, Apple or Moody's have
+bought back so many shares that their equity is small, so "debt ÷ equity" looks alarming even when
+the debt is easy to repay. Years of free cash flow isn't distorted by buybacks.
+
+**When return on equity is distorted:** if equity is negative, or return on equity averages above
+100 %, buybacks have shrunk the equity. Then the screener uses return on capital instead
+(after-tax operating profit ÷ (equity + debt)), marked "(ROC)" in the report.
 
 Banks, insurers and real estate are left out, because these returns mean little for them.
-Survivors are ranked by return on equity. FCF yield (last year's free cash flow ÷ market value)
-shows roughly how cheap each one is. It converts currencies where needed (for example a Chinese company that reports in yuan but trades in dollars or Hong Kong dollars).
 
-You can change any of these limits at the top of `screener.py`, and the countries too (`MARKETS`). One reject list covers all markets.
+## The elimination register
+
+`elimination/verdicts.csv` holds the results of the AI elimination check, one row per check.
+The screener reads it on every run:
+
+- **Eliminated** companies are never shown again.
+- **Survived** companies are listed separately and not checked again for 3 years (`RECHECK_YEARS`).
+- Everything else is on the **To check** list: never checked, a weak pass (too much couldn't be
+  checked), or a check older than 3 years.
+
+After a takeover, merger, new CEO or anything else that changes a company, send it back:
+
+    python screener.py recheck BAHN-B.ST "Telenor takeover"
+
+The report (`reports/screen_<market>_<date>.html` and `.csv`) has two parts: **To check**
+and **Survived**. Give the "To check" list to the elimination check.
 
 ## Limits
 - Free Yahoo data covers only about 4 years of annual reports, not 10, and is sometimes
