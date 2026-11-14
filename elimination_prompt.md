@@ -89,12 +89,8 @@ choose it over the alternatives.
   Does it present itself as the victim of attacks or campaigns?
 - **ELIMINATED** if the company answers criticism with lawsuits or a victim story instead of facts.
 
-### Test 5 — Board without expertise
-*Material: the board and top-management biographies — in the annual report, the corporate governance report, or (US) the proxy statement (DEF 14A). A list of names with job titles only is not enough.*
-- Read the board and top-management biographies. Does anyone have real expertise in the company's core
-  business (for example a scientist on a biotech board, engineers on a technology board)?
-- Watch for biographies that say "extensive experience" without naming concrete achievements.
-- **ELIMINATED** if nobody on the board can judge the core product or technology.
+### Test 5 — (not used)
+The board test is left out of this check. Do not run it and do not list it in the results.
 
 ### Test 6 — Unaware of the real risk
 *Material: the risk section of the annual report and the letter.*

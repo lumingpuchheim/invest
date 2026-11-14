@@ -38,3 +38,10 @@ All four companies were recognized by the agents (as in the first pilot), so thi
 on its own. Lesser-known controls and the forward test are still needed.
 
 Memos: `memos_v2/`.
+
+## Update 14 Nov 2026, evening: board test omitted
+
+At the investor's decision, Test 5 (board without expertise) is no longer part of the check.
+Without it, the four pilot verdicts become: Berkshire Hathaway SURVIVED, Constellation Software SURVIVED
+(every remaining test was CLEAN), Varta ELIMINATED, Leoni ELIMINATED: 4 of 4 as expected.
+The proxy-statement download was removed from `fetch_reports.py` again.

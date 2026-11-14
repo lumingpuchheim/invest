@@ -11,10 +11,6 @@ Rules:
   link that serves the PDF). A link to a web page that merely lists reports is not enough.
 - If the shareholder/CEO letter is published as a separate PDF, add it as a second row for the
   same ticker with doc "letter".
-- If the annual report does not contain board and management biographies (only names and titles),
-  find the corporate governance report (or the page/PDF with the board biographies) and add it as
-  another row with doc "governance". US companies need no such row: the script gets their proxy
-  statement from the SEC automatically.
 - At most about 6 tool calls per company. If you can't find a direct link, leave url empty and
   write why in "note".
 

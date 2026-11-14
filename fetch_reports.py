@@ -9,8 +9,7 @@ Usage
 
 Where the reports come from
   - US companies (ticker without a suffix, e.g. ANET, INFY): found automatically on SEC EDGAR
-    (latest 10-K, or 20-F / 40-F for foreign companies, plus the latest proxy statement DEF 14A,
-    which has the board biographies). No link needed.
+    (latest 10-K, or 20-F / 40-F for foreign companies). No link needed.
   - Everyone else: the link in the "url" column of elimination/report_links.csv
     (Claude fills that file in before you run this).
 
@@ -225,10 +224,6 @@ def main(argv):
                 [{"ticker": t} for t in wanted - known]
     if not links:
         print(f"Nothing to do: {LINKS.relative_to(HERE)} is empty or missing."); return
-    # US companies: also fetch the proxy statement (board biographies), unless a row already asks for it
-    for t in sorted({l["ticker"].upper() for l in links if is_us(l["ticker"])}):
-        if not any(l["ticker"].upper() == t and _kind(l.get("doc")) == "_governance" for l in links):
-            links.append({"ticker": t, "doc": "proxy statement"})
     results = []
     for i, link in enumerate(links, 1):
         r = fetch_one(link)
