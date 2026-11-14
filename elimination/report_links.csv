@@ -1,0 +1,21 @@
+ticker,name,url,doc,note
+RMV.L,Rightmove plc,https://plc.rightmove.co.uk/content/uploads/2026/03/RIG004-V2-2025-ARA-WEB-READY-260323.pdf,Annual report 2025,"Annual report and accounts 2025; Chair statement and CEO review are inside, no separate letter PDF"
+TXT.WA,Text S.A.,https://text-investor-relations.netlify.app/uploads/2026-06-management-report-en.pdf,Annual report 2025/26,FY ends 31 Mar; published 26 Jun 2026 as separate PDFs: this is the Management Board report (EN); consolidated financial statements EN: https://text-investor-relations.netlify.app/uploads/2026-25-text-ssf-en.pdf; no separate shareholder letter
+FNX.L,Fonix Plc,,Annual report 2026,FY ends 30 Jun; FY26 final results RNS found but no direct annual report PDF link; fonix.com IR page not reachable (not on fetch allowlist)
+HACK.ST,Hacksaw AB (publ),https://storage.mfn.se/6a3007ff-d6c3-48ad-8bc5-ee59deeeb113/annual-report-2025.pdf,Annual report 2025,Linked from Hacksaw's 'publishes annual report 2025' release (MFN); no separate CEO letter PDF
+SGSN.SW,SGS SA,https://www.sgs.com/-/media/sgscorp/documents/corporate/reports-and-presentations/2020s/2026/sgs-2025-integrated-report-en.cdn.en.pdf,Annual report 2025,"Integrated Report 2025 (EN) linked from sgs.com/en/integrated-report; Chairman/CEO letters are web pages only, no separate PDF"
+PNDORA.CO,Pandora A/S,https://pandora.a.bigcontent.io/v1/static/Annual%20Report%202025,Annual report 2025,'Download the full report' link on pandoragroup.com/investor/reports-and-presentations; CDN URL has no .pdf extension and could not be fetched to verify content type; no separate CEO letter
+ITERA.OL,Itera ASA,,Annual report 2025,"No direct PDF link: itera.com/annual-report-2025 only offers a HubSpot CTA redirect (hs/cta/wi/redirect?...) that could not be resolved, plus ESEF zip https://www.itera.com/hubfs/Investor/Annual%20reports/2025/5967007LIEEXZXFZFK03-2025-12-31-en.zip"
+PLX.PA,Pluxee N.V.,https://www.pluxeegroup.com/media/5711,Annual report 2026,"Fiscal 2026 (FY ended 31 Aug 2026) Annual Report, EN, 364 pp, published 29/10/2026; verified as PDF content; no separate CEO letter found"
+AMC.L,Airtel Mobile Commerce N.V. (Airtel Money),,Annual report,No annual report as a listed company yet (IPO/London listing Oct 2026; first annual report expected after FY ending 31 Mar 2027). No standalone Airtel Money IR annual-report PDF found; parent Airtel Africa plc FY2026 report is not this company's report.
+WKL.AS,Wolters Kluwer N.V.,,Annual report 2025,"PDF link is on https://www.wolterskluwer.com/en/news/wolters-kluwer-releases-2025-annual-report (""Download the PDF""); paste it into url"
+NREST.ST,Nordrest Holding AB (publ),https://storage.mfn.se/6087ac2f-df4b-40a0-99e0-309b45245fb7/arsredovisning-2025-nordrest-holding-ab.pdf,Annual report 2025,Swedish only (no English version found). Linked from MFN/Inderes release 'Nordrest publicerar årsredovisning och hållbarhetsrapport för 2025'. Separate sustainability report: https://storage.mfn.se/41d27230-d918-4dcc-9488-bd9479c85277/hallbarhetsrapport-2025-nordrest-holding-ab.pdf
+BUDA,"Buda Juice, Inc.",,,US: downloaded from the SEC automatically
+FTNT,"Fortinet, Inc.",,,US: downloaded from the SEC automatically
+PXED,"Phoenix Education Partners, Inc.",,,US: downloaded from the SEC automatically
+ITW,Illinois Tool Works Inc.,,,US: downloaded from the SEC automatically
+ATMU,Atmus Filtration Technologies Inc.,,,US: downloaded from the SEC automatically
+KLAC,KLA Corporation,,,US: downloaded from the SEC automatically
+LMT,Lockheed Martin Corporation,,,US: downloaded from the SEC automatically
+ADP,"Automatic Data Processing, Inc.",,,US: downloaded from the SEC automatically
+TPR,"Tapestry, Inc.",,,US: downloaded from the SEC automatically
