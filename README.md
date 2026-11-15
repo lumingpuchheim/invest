@@ -27,7 +27,15 @@ The first run downloads the annual figures of about 5,000 companies and takes a 
 (4 parallel downloads; `DOWNLOAD_WORKERS`). After that, each company's figures are kept in `data/cache/`
 until its next annual report is due (fiscal year end + 15 months), so weekly runs only download
 companies that are new to the list or have a new report out: usually a few minutes.
-The result opens as `screens/screen_<market>_<date>.html`. Companies marked **NEW** weren't on any earlier list.
+Each run writes two ranked overviews (plus a .csv of each):
+- `screens/screen_<market>_<date>_4y.html`: every company that passes on Yahoo's ~4 years, all markets.
+- `screens/screen_<market>_<date>_10y.html`: the US companies judged on up to 10 years of SEC filings.
+
+Both are ranked by average return, highest first; click a column header to sort by it. Each row shows
+the return for every year, what the company does, the figures in one plain sentence, and the elimination
+check result with a link to its memo. At the end, greyed out: (10-year page) companies that fail on the
+longer history, then companies eliminated by the AI check, with the test and the reason.
+Companies marked **NEW** weren't on any earlier list.
 
 ## Rejecting a company
     python screener.py reject KRN.DE "cyclical, depends on one customer"

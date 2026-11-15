@@ -296,6 +296,7 @@ def metrics_from_statements(inc, bs, cf):
         "return_basis": basis,
         "return_avg": statistics.mean(roes),
         "return_min": min(roes),
+        "returns": roes,                       # one per year, oldest first
         "debt_years_fcf": debt_years,
         "margin_avg": statistics.mean(margins),
         "margin_std": statistics.pstdev(margins),
@@ -665,21 +666,21 @@ def sec_history(symbol, cik):
 
 
 def sec_long_history(rows):
-    """Judge US companies again on up to 10 years of SEC figures. Returns the rows that still
-    pass; the others are printed with the rule they fail."""
+    """Judge US companies again on up to 10 years of SEC figures. Adds r["m10"] (the 10-year
+    figures) and r["fail10"] (the rules failed on 10 years, empty = passes); Yahoo's figures
+    in r["m"] are left as they are."""
     us = [r for r in rows if r.get("market") == "us"]
     if not us:
-        return rows
+        return
     if "PUT YOUR" in SEC_USER_AGENT:
         print("  10-year check skipped: set SEC_USER_AGENT at the top of screener.py or fetch_reports.py")
-        return rows
+        return
     try:
         ciks = _sec_ciks()
     except Exception as e:
         print(f"  10-year check skipped: {e}")
-        return rows
+        return
     print(f"Step 3: checking {len(us)} US companies on up to {SEC_HISTORY_YEARS} years of SEC filings ...")
-    dropped = []
     for i, r in enumerate(us, 1):
         print(f"  SEC history {i}/{len(us)}", end="\r")
         cik = ciks.get(r["symbol"].upper().replace("-", "."), ciks.get(r["symbol"].upper()))
@@ -690,34 +691,23 @@ def sec_long_history(rows):
             m = metrics_from_statements(_df_from_json(h["inc"]), _df_from_json(h["bs"]),
                                         _df_from_json(h["cf"])) if h.get("inc") else None
         except Exception:
-            continue                        # SEC data unusable: keep the Yahoo verdict
+            continue                        # SEC data unusable: no 10-year view for this one
         if not m or m.get("unmeasurable") or m["years"] <= r["m"]["years"]:
-            continue                        # no longer history than Yahoo's: keep Yahoo's figures
+            continue                        # no longer history than Yahoo's
         if m["fcf_to_profit"] is None or m["capex_share_ocf"] is None or m["negative_fcf_years"] is None:
-            continue                        # cash-flow lines missing in the SEC data: keep Yahoo's
+            continue                        # cash-flow lines missing in the SEC data
         # Debt is a test of today's balance sheet: Yahoo's is more complete (it includes leases).
         m["debt_years_fcf"] = r["m"]["debt_years_fcf"]
         m["net_debt_to_ebitda"] = r["m"]["net_debt_to_ebitda"]
-        why = fails(m)
-        if why:
-            r["dropped"] = f"fails on {m['years']} years: {', '.join(why)}"
-            dropped.append(r)
-            continue
         m["fingerprint"] = r["m"]["fingerprint"]
-        if r.get("mcap") and m["fcf_last"] is not None:
-            r["fcf_yield"] = m["fcf_last"] / r["mcap"]
-        r["check"] = "; ".join(x for x in r["check"].split("; ")
-                               if x and not x.startswith("check figures: return above"))
-        if m["return_avg"] > CHECK_FIGURES_ABOVE:
-            r["check"] = "; ".join(filter(None, [r["check"], "check figures: return above 100 %"]))
-        r["m"] = m
+        r["m10"], r["fail10"] = m, fails(m)
+        r["fcf_yield10"] = (m["fcf_last"] / r["mcap"]) if r.get("mcap") and m["fcf_last"] is not None else None
     print()
-    if dropped:
-        print(f"  {len(dropped)} US companies pass on Yahoo's 4 years but not on the longer SEC history:")
-        for r in sorted(dropped, key=lambda r: r["symbol"]):
-            print(f"    {r['symbol']:<8} {r['name'][:40]:<40} {r['dropped']}")
-    gone = {id(r) for r in dropped}
-    return [r for r in rows if id(r) not in gone]
+    failed = [r for r in us if r.get("fail10")]
+    if failed:
+        print(f"  {len(failed)} US companies pass on Yahoo's 4 years but not on the longer SEC history:")
+        for r in sorted(failed, key=lambda r: r["symbol"]):
+            print(f"    {r['symbol']:<8} {r['name'][:40]:<40} {', '.join(r['fail10'])}")
 
 
 # ------------------------------------------------------------------- report ---
@@ -760,61 +750,146 @@ def market_cap_in(quote, fin_currency):
     return mcap * rate if rate else None
 
 
-def _table(rows, extra_head, extra_cell):
-    head = ["", "Ticker", "Company", "Country", "Industry", "Return avg", "Return worst",
-            "Op. margin", "FCF / profit", "Capex / op. cash", "Debt (years of FCF)",
-            "Shares / yr", "Sales / yr", "FCF yield", "Check", extra_head]
-    trs = []
-    for r in rows:
-        m = r["m"]
-        basis = "" if m["return_basis"] == "ROE" else " (ROC)"
-        dy = m["debt_years_fcf"]
-        cells = [
-            "NEW" if r["new"] else "",
-            f'<a href="https://finance.yahoo.com/quote/{html.escape(r["symbol"])}">{html.escape(r["symbol"])}</a>',
-            f'<span title="{html.escape(r["summary"])}">{html.escape(r["name"])}</span>',
-            html.escape(r["country"] or ""), html.escape(r["industry"] or ""),
-            fmt(m["return_avg"], True) + basis, fmt(m["return_min"], True), fmt(m["margin_avg"], True),
-            fmt(m["fcf_to_profit"], True, 0), fmt(m["capex_share_ocf"], True, 0),
-            "net cash" if dy == 0 else fmt(dy), fmt(m["share_growth"], True),
-            fmt(m["revenue_growth"], True), fmt(r["fcf_yield"], True),
-            f'<span style="color:#b00">{html.escape(r["check"])}</span>', extra_cell(r),
-        ]
-        trs.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
-    return f"<table><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr>{''.join(trs)}</table>"
+def first_sentence(text, limit=180):
+    t = (text or "").strip()
+    i = t.find(". ")
+    t = t[:i + 1] if 0 < i < limit else t[:limit]
+    return t
 
 
-def write_report(to_check, survived, not_proven, stats, market):
+def in_words(m):
+    """The figures as one plain sentence."""
+    lo, hi = min(m["returns"]), max(m["returns"])
+    basis = "return on equity" if m["return_basis"] == "ROE" else "return on capital"
+    parts = [f"{basis} {lo * 100:.0f}–{hi * 100:.0f}% over {m['years']} years"]
+    parts.append(f"operating margin about {m['margin_avg'] * 100:.0f}%")
+    dy = m["debt_years_fcf"]
+    parts.append("more cash than debt" if dy == 0 else
+                 f"debt = {dy:.1f} years of free cash flow" if dy is not None else "debt not measurable")
+    g = m["share_growth"]
+    if g is not None:
+        parts.append(f"buys back about {-g * 100:.0f}% of its shares a year" if g < -0.005 else
+                     f"issues about {g * 100:.0f}% new shares a year" if g > 0.005 else "share count flat")
+    rg = m["revenue_growth"]
+    if rg is not None:
+        parts.append(f"sales {'+' if rg >= 0 else ''}{rg * 100:.0f}% a year")
+    s = ", ".join(parts)
+    return s[0].upper() + s[1:] + "."
+
+
+def _status_cell(r, fail):
+    v = r["verdict_row"] or {}
+    memo = v.get("memo", "")
+    link = f' <a href="../{html.escape(memo)}">memo</a>' if memo else ""
+    reason = html.escape(v.get("reason", ""))
+    if r["status"] == "ELIMINATED":
+        tests = v.get("eliminating_tests", "")
+        return (f'<b>Eliminated</b> {html.escape(v.get("checked", ""))}'
+                f'{" (Test " + html.escape(tests) + ")" if tests else ""}{link}<br><small>{reason}</small>')
+    if fail:
+        return f'<b>Fails on {r["m10"]["years"]} years</b><br><small>{html.escape(", ".join(fail))}</small>'
+    if r["status"] == "SURVIVED":
+        return f'<b>Survived</b> {html.escape(v.get("checked", ""))}{link}<br><small>{reason}</small>'
+    if r["status"] == "NOT PROVEN":
+        return f'<b>Not proven</b> {html.escape(v.get("checked", ""))}{link}<br><small>{reason}</small>'
+    old = f'<br><small>last check: {html.escape(v.get("verdict", ""))} {html.escape(v.get("checked", ""))}</small>' if v else ""
+    return "To check" + old
+
+
+def write_overview(rows, years, market, stats):
+    """One ranked page. years = "4" (Yahoo's figures) or "10" (SEC history, US only).
+    Order: companies still in the race by average return, then (10 years) those failing on the
+    longer history, then the companies eliminated by the AI check."""
     REPORTS.mkdir(exist_ok=True)
     day = dt.date.today().isoformat()
-    path = REPORTS / f"screen_{market}_{day}.html"
-    note = lambda r: html.escape((r["verdict_row"] or {}).get("verdict", "") or "never checked")
-    checked = lambda r: html.escape((r["verdict_row"] or {}).get("checked", ""))
-    page = f"""<!doctype html><meta charset="utf-8"><title>Screen {day}</title>
-<style>body{{font:14px system-ui,sans-serif;margin:24px;color:#222}}
-table{{border-collapse:collapse;margin-bottom:32px}}td,th{{padding:4px 8px;border-bottom:1px solid #ddd;text-align:right}}
-td:nth-child(-n+5),th:nth-child(-n+5){{text-align:left}}td:first-child{{color:#c60;font-weight:600}}
-th{{background:#f4f4f4;position:sticky;top:0}}p{{color:#555;max-width:900px}}</style>
-<h1>Buffett-style screen ({market}) — {day}</h1>
-<p>{stats}. Hover a company name for its business description. "(ROC)" = return on capital
-is shown because buybacks have shrunk the equity. "Check": figures to verify before trusting them
-(a return above 100 %, or, for US companies, Yahoo's profit or equity differing from the SEC filing). Companies eliminated by the AI check are not shown.</p>
-<h2>To check ({len(to_check)}) — not yet through the elimination check</h2>
-{_table(to_check, "Last check", note)}
-<h2>Survived the elimination check ({len(survived)}) — no need to check again before {RECHECK_YEARS} years</h2>
-{_table(survived, "Checked on", checked)}
-<h2>Not proven ({len(not_proven)}) — too little material to clear them; tried again after {NOT_PROVEN_RECHECK_YEARS} year</h2>
-{_table(not_proven, "Checked on", checked)}"""
+    path = REPORTS / f"screen_{market}_{day}_{years}y.html"
+    long_ = years == "10"
+    fig = (lambda r: r["m10"]) if long_ else (lambda r: r["m"])
+    fail = (lambda r: r["fail10"]) if long_ else (lambda r: [])
+    group = lambda r: 2 if r["status"] == "ELIMINATED" else 1 if fail(r) else 0
+    rows = sorted(rows, key=lambda r: (group(r), -fig(r)["return_avg"]))
+
+    def num(v, pct=True, digits=1):          # (text, sort value)
+        return (fmt(v, pct, digits), "" if v is None else f"{v:.6f}")
+
+    head = ["#", "Status", "Ticker", "Company", "Country", "Industry", "Years", "Return avg",
+            "Return each year (oldest → newest)", "Worst year", "Op. margin", "FCF / profit",
+            "Capex / op. cash", "Debt (yrs of FCF)", "Shares / yr", "Sales / yr", "FCF yield",
+            "In words", "Check"]
+    trs, rank = [], 0
+    for r in rows:
+        m = fig(r)
+        g = group(r)
+        if g == 0:
+            rank += 1
+        basis = "" if m["return_basis"] == "ROE" else " (ROC)"
+        dy = m["debt_years_fcf"]
+        fy = r.get("fcf_yield10") if long_ else r["fcf_yield"]
+        each = " · ".join(f"{x * 100:.0f}" for x in m["returns"])
+        cells = [
+            (str(rank) if g == 0 else "–", str(rank) if g == 0 else "99999"),
+            (_status_cell(r, fail(r)), str(g)),
+            (f'<a href="https://finance.yahoo.com/quote/{html.escape(r["symbol"])}">{html.escape(r["symbol"])}</a>'
+             + (' <span class="new">NEW</span>' if r["new"] else ""), r["symbol"]),
+            (f'<b>{html.escape(r["name"])}</b><br><small title="{html.escape(r["summary"])}">'
+             f'{html.escape(first_sentence(r["summary"]))}</small>', r["name"]),
+            (html.escape(r["country"] or ""), r["country"] or ""),
+            (html.escape(r["industry"] or ""), r["industry"] or ""),
+            (str(m["years"]), str(m["years"])),
+            (fmt(m["return_avg"], True) + basis, f'{m["return_avg"]:.6f}'),
+            (each, f'{min(m["returns"]):.6f}'),
+            num(m["return_min"]), num(m["margin_avg"]), num(m["fcf_to_profit"], True, 0),
+            num(m["capex_share_ocf"], True, 0),
+            ("net cash" if dy == 0 else fmt(dy), "" if dy is None else f"{dy:.6f}"),
+            num(m["share_growth"]), num(m["revenue_growth"]), num(fy),
+            (html.escape(in_words(m)), ""),
+            (f'<span class="chk">{html.escape(r["check"])}</span>', r["check"]),
+        ]
+        cls = ' class="out"' if g else ""
+        trs.append(f"<tr{cls}>" + "".join(f'<td data-v="{html.escape(v)}">{t}</td>' for t, v in cells) + "</tr>")
+    what = ("Yahoo's annual figures (about 4 years), all markets" if not long_ else
+            "the companies' own SEC filings (up to 10 years), US companies only. Debt is from Yahoo's latest balance sheet")
+    page = f"""<!doctype html><meta charset="utf-8"><title>Screen {years} years {day}</title>
+<style>body{{font:13px system-ui,sans-serif;margin:24px;color:#222}}
+table{{border-collapse:collapse}}td,th{{padding:4px 7px;border-bottom:1px solid #ddd;vertical-align:top;text-align:right}}
+td:nth-child(2),td:nth-child(3),td:nth-child(4),td:nth-child(5),td:nth-child(6),td:nth-child(18),td:nth-child(19){{text-align:left}}
+td:nth-child(4){{min-width:260px}}td:nth-child(18){{min-width:300px}}td:nth-child(2){{min-width:170px}}
+th{{background:#f4f4f4;position:sticky;top:0;cursor:pointer;text-align:left}}th:hover{{background:#e6e6e6}}
+small{{color:#666}}.new{{color:#c60;font-weight:600}}.chk{{color:#b00}}tr.out td{{color:#999}}tr.out a{{color:#99a}}
+p{{color:#555;max-width:1000px}}</style>
+<h1>Buffett-style screen ({market}) — {years} years — {day}</h1>
+<p>{stats}.</p>
+<p>Figures from {what}. Ranked by average return; click a column header to sort by it.
+"(ROC)" = return on capital, shown because buybacks have shrunk the equity. Hover a description for more.
+At the end, greyed out: {"companies that pass on 4 years but fail on the longer history, then " if long_ else ""}companies
+eliminated by the AI check. "Check": figures to verify before trusting them.</p>
+<table><thead><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr></thead><tbody>{''.join(trs)}</tbody></table>
+<script>
+document.querySelectorAll("th").forEach((th, col) => th.addEventListener("click", () => {{
+  const tb = document.querySelector("tbody"), rows = [...tb.rows];
+  const dir = th.dataset.dir = th.dataset.dir === "asc" ? "desc" : "asc";
+  const val = r => r.cells[col].dataset.v;
+  rows.sort((a, b) => {{
+    const x = val(a), y = val(b), nx = parseFloat(x), ny = parseFloat(y);
+    if (x === "" && y !== "") return 1; if (y === "" && x !== "") return -1;
+    const c = (!isNaN(nx) && !isNaN(ny)) ? nx - ny : x.localeCompare(y);
+    return dir === "asc" ? c : -c;
+  }});
+  rows.forEach(r => tb.appendChild(r));
+}}));
+</script>"""
     path.write_text(page, encoding="utf-8")
-    everyone = to_check + survived + not_proven
-    keys = list(everyone[0]["m"]) if everyone else []
-    with (REPORTS / f"screen_{market}_{day}.csv").open("w", newline="", encoding="utf-8") as f:
+    keys = [k for k in (list(fig(rows[0])) if rows else []) if k != "returns"]
+    with path.with_suffix(".csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["status", "new", "ticker", "name", "country", "industry", *keys, "fcf_yield", "check"])
-        for status, rows in (("TO CHECK", to_check), ("SURVIVED", survived), ("NOT PROVEN", not_proven)):
-            for r in rows:
-                w.writerow([status, r["new"], r["symbol"], r["name"], r["country"], r["industry"],
-                            *[r["m"].get(k) for k in keys], r["fcf_yield"], r["check"]])
+        w.writerow(["status", "fails_on_long_history", "new", "ticker", "name", "country", "industry",
+                    *keys, "returns_each_year", "fcf_yield", "check"])
+        for r in rows:
+            m = fig(r)
+            w.writerow([r["status"], "; ".join(fail(r)), r["new"], r["symbol"], r["name"], r["country"],
+                        r["industry"], *[m.get(k) for k in keys],
+                        " ".join(f"{x:.4f}" for x in m["returns"]),
+                        r.get("fcf_yield10") if long_ else r["fcf_yield"], r["check"]])
     return path
 
 
@@ -870,9 +945,6 @@ def run(market):
         fy = (m["fcf_last"] / mcap) if (mcap and m["fcf_last"] is not None) else None
         name = q.get("longName") or q.get("shortName") or sym
         status, vrow = register_status(sym, name, verdicts)
-        if status == "ELIMINATED":
-            eliminated += 1
-            continue
         r = {
             "symbol": sym, "name": name, "status": status, "verdict_row": vrow,
             "country": c["country"], "industry": c["industry"], "summary": c["summary"],
@@ -888,29 +960,25 @@ def run(market):
             passed[m["fingerprint"]] = r
     print()
     passed = list(passed.values())
-    before = len(passed)
-    passed = sec_long_history(passed)
-    longer = before - len(passed)
+    sec_long_history(passed)
     sec_check(passed)
+    eliminated = sum(1 for r in passed if r["status"] == "ELIMINATED")
 
-    passed.sort(key=lambda r: r["m"]["return_avg"], reverse=True)
-    to_check = [r for r in passed if r["status"] == "TO CHECK"]
-    survived = [r for r in passed if r["status"] == "SURVIVED"]
-    not_proven = [r for r in passed if r["status"] == "NOT PROVEN"]
     today = dt.date.today().isoformat()
     for r in passed:
         seen.setdefault(r["symbol"], today)
     SEEN.write_text(json.dumps(seen, indent=1))
 
-    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed) + longer + eliminated} passed the numbers; "
-             f"{longer} US companies of those failed on their 10-year SEC history and are hidden; "
-             f"{eliminated} of those were already eliminated by the AI check and are hidden; "
+    long_ = [r for r in passed if r.get("m10")]
+    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed)} passed the numbers on Yahoo's figures "
+             f"({eliminated} of them already eliminated by the AI check, listed at the end); "
              f"{errors} skipped (data errors)")
-    path = write_report(to_check, survived, not_proven, stats, market)
+    p4 = write_overview(passed, "4", market, stats)
+    p10 = write_overview(long_, "10", market,
+                         f"{len(long_)} US companies with a longer history at the SEC; "
+                         f"{sum(1 for r in long_ if not r['fail10'])} of them pass on it")
     print(stats)
-    print(f"  {len(to_check)} to check, {len(survived)} survived the elimination check, "
-          f"{len(not_proven)} not proven")
-    print(f"\nReport: {path}")
+    print(f"\nOverview, 4 years:  {p4}\nOverview, 10 years: {p10}")
 
 
 def main(argv):
