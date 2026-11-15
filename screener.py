@@ -10,7 +10,8 @@ Usage
   python screener.py recheck TICKER      # send a checked company back to the elimination check
                                          # (e.g. after a takeover, merger or new CEO)
 
-Data: Yahoo Finance via the free `yfinance` library (about 4 years of annual figures).
+Data: Yahoo Finance via the free `yfinance` library (about 4 years of annual figures);
+US companies are judged again on up to 10 years from their own SEC filings.
 """
 import csv
 import datetime as dt
@@ -81,6 +82,11 @@ DOWNLOAD_WORKERS = 4               # parallel downloads from Yahoo (lower it if 
 # The SEC asks every program to identify itself: put your name and e-mail here once,
 # e.g. "Ming Lu ming@example.com" (the same as in fetch_reports.py). Without it the check is skipped.
 SEC_USER_AGENT = "PUT YOUR NAME AND E-MAIL HERE"
+if "PUT YOUR" in SEC_USER_AGENT:      # not set here: use the one in fetch_reports.py, if set there
+    try:
+        from fetch_reports import SEC_USER_AGENT
+    except Exception:
+        pass
 SEC_DIFF_LIMIT = 0.10              # mark the company when Yahoo and the SEC differ by more than 10 %
 RECHECK_YEARS = 3                  # a company that survived the elimination check is
                                    # checked again after this many years
@@ -518,6 +524,202 @@ def sec_check(rows):
     print()
 
 
+# ------------------------------------------------ US: 10 years from the SEC ---
+# Yahoo gives only about 4 years of annual figures. US companies file every 10-K in a
+# machine-readable form, so for them the screener judges the same rules on up to
+# SEC_HISTORY_YEARS years instead. Companies that pass on 4 years but fail on 10 are dropped.
+SEC_HISTORY_YEARS = 10
+
+# What we need, and the names companies file it under (the first name that has a value wins,
+# year by year, because companies switch names over time, e.g. for revenue in 2018).
+_GAAP = {
+    "revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
+                "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueGoodsNet"],
+    "ebit": ["OperatingIncomeLoss"],
+    "net_income": ["NetIncomeLoss", "ProfitLoss"],
+    "tax": ["IncomeTaxExpenseBenefit"],
+    "pretax": ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+               "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"],
+    "interest": ["InterestExpense"],
+    "ocf": ["NetCashProvidedByUsedInOperatingActivities",
+            "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
+    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets",
+              "PaymentsToAcquireOtherPropertyPlantAndEquipment"],
+    "dep": ["DepreciationDepletionAndAmortization", "DepreciationAndAmortization",
+            "DepreciationAmortizationAndAccretionNet", "Depreciation"],
+    "shares": ["WeightedAverageNumberOfDilutedSharesOutstanding", "WeightedAverageNumberOfSharesOutstandingBasic"],
+    "equity": ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"],
+    "debt_total": ["LongTermDebt", "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities"],
+    "debt_long": ["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations"],
+    "debt_current": ["LongTermDebtCurrent", "LongTermDebtAndCapitalLeaseObligationsCurrent", "DebtCurrent"],
+    "debt_short": ["ShortTermBorrowings", "CommercialPaper", "OtherShortTermBorrowings"],
+    "cash": ["CashAndCashEquivalentsAtCarryingValue",
+             "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"],
+    "investments": ["ShortTermInvestments", "MarketableSecuritiesCurrent",
+                    "AvailableForSaleSecuritiesDebtSecuritiesCurrent"],
+}
+_FLOWS = {"revenue", "ebit", "net_income", "tax", "pretax", "interest", "ocf", "capex", "dep", "shares"}
+
+
+def _sec_series(facts, concepts, flow):
+    """{fiscal year end: value} from 10-K filings. Flows must cover one year (10-Ks also
+    contain quarters); the latest filing wins, so restated figures replace the original."""
+    gaap = facts.get("facts", {}).get("us-gaap", {})
+    out = {}
+    for concept in concepts:
+        units = gaap.get(concept, {}).get("units", {})
+        entries = units.get("USD") or units.get("shares") or next(iter(units.values()), [])
+        best = {}
+        for e in entries:
+            if e.get("form", "").split("/")[0] != "10-K":
+                continue
+            end = dt.date.fromisoformat(e["end"])
+            if flow:
+                if "start" not in e:
+                    continue
+                if not 340 <= (end - dt.date.fromisoformat(e["start"])).days <= 380:
+                    continue
+            if end not in best or e.get("filed", "") > best[end][1]:
+                best[end] = (float(e["val"]), e.get("filed", ""))
+        for end, (val, _) in best.items():
+            # a year another (earlier-listed) name already covers keeps that value
+            if not any(abs((end - k).days) <= 10 for k in out):
+                out[end] = val
+    return out
+
+
+def _on(series, fye):
+    """The value for fiscal year end `fye` (52/53-week years end a few days apart)."""
+    for k, v in series.items():
+        if abs((k - fye).days) <= 10:
+            return v
+    return None
+
+
+def sec_statements(facts):
+    """SEC company facts -> (income, balance, cash flow) tables shaped like yfinance's,
+    newest year first, so metrics_from_statements() can judge them unchanged."""
+    s = {k: _sec_series(facts, v, k in _FLOWS) for k, v in _GAAP.items()}
+    fyes = sorted(s["net_income"], reverse=True)[:SEC_HISTORY_YEARS]
+    if len(fyes) < MIN_YEARS:
+        return None
+    # Stock splits: the SEC restates only the years in the newest 10-K, so older share counts
+    # are on the old basis. A jump of 1.8x or more between two years is a split: rescale.
+    shares = {fye: _on(s["shares"], fye) for fye in fyes}
+    factor = 1.0
+    for newer, older in zip(fyes, fyes[1:]):
+        a, b = shares[newer], shares[older]
+        if a and b:
+            ratio = a / (b * factor)
+            if ratio >= 1.8 or ratio <= 0.55:
+                factor *= ratio
+        if b:
+            shares[older] = b * factor
+    inc, bs, cf = {}, {}, {}
+    for fye in fyes:
+        v = {k: _on(s[k], fye) for k in s}
+        ebit = v["ebit"]
+        if ebit is None and v["pretax"] is not None:       # no operating income filed
+            ebit = v["pretax"] + (v["interest"] or 0)
+        tax_rate = (v["tax"] / v["pretax"]) if v["tax"] is not None and v["pretax"] else None
+        debt = v["debt_total"]
+        if debt is None and (v["debt_long"] is not None or v["debt_current"] is not None):
+            debt = (v["debt_long"] or 0) + (v["debt_current"] or 0)
+        debt = (debt or 0) + (v["debt_short"] or 0)
+        cash = None if v["cash"] is None else v["cash"] + (v["investments"] or 0)
+        capex = v["capex"]
+        col = pd.Timestamp(fye)
+        inc[col] = {"Total Revenue": v["revenue"], "Operating Income": ebit,
+                    "Net Income": v["net_income"], "Tax Rate For Calcs": tax_rate,
+                    "EBITDA": (ebit + v["dep"]) if ebit is not None and v["dep"] is not None else None}
+        bs[col] = {"Stockholders Equity": v["equity"], "Total Debt": debt,
+                   "Cash And Cash Equivalents": cash, "Ordinary Shares Number": shares[fye]}
+        cf[col] = {"Operating Cash Flow": v["ocf"],
+                   "Capital Expenditure": -capex if capex is not None else None,
+                   "Free Cash Flow": (v["ocf"] - capex) if v["ocf"] is not None and capex is not None else None,
+                   "Depreciation And Amortization": v["dep"]}
+    frame = lambda d: pd.DataFrame(d, dtype="float64")
+    return frame(inc), frame(bs), frame(cf)
+
+
+def sec_history(symbol, cik):
+    """10 years of annual figures from the SEC, cached until the next 10-K is due."""
+    f = CACHE / f"{symbol}.hist.json"
+    if f.exists():
+        try:
+            h = json.loads(f.read_text())
+            age = (dt.date.today() - dt.date.fromisoformat(h["date"])).days
+            fye = dt.date.fromisoformat(h["fye"]) if h.get("fye") else None
+            if age < RECHECK_MISSING_DAYS or (fye and dt.date.today() < fye + dt.timedelta(days=NEW_REPORT_AFTER_DAYS)):
+                return h
+        except Exception:
+            pass
+    facts = _sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")
+    st = sec_statements(facts)
+    h = {"date": dt.date.today().isoformat(), "fye": None, "inc": None, "bs": None, "cf": None}
+    if st:
+        h.update(fye=str(max(st[0].columns).date()),
+                 inc=_df_to_json(st[0]), bs=_df_to_json(st[1]), cf=_df_to_json(st[2]))
+    f.write_text(json.dumps(h))
+    return h
+
+
+def sec_long_history(rows):
+    """Judge US companies again on up to 10 years of SEC figures. Returns the rows that still
+    pass; the others are printed with the rule they fail."""
+    us = [r for r in rows if r.get("market") == "us"]
+    if not us:
+        return rows
+    if "PUT YOUR" in SEC_USER_AGENT:
+        print("  10-year check skipped: set SEC_USER_AGENT at the top of screener.py or fetch_reports.py")
+        return rows
+    try:
+        ciks = _sec_ciks()
+    except Exception as e:
+        print(f"  10-year check skipped: {e}")
+        return rows
+    print(f"Step 3: checking {len(us)} US companies on up to {SEC_HISTORY_YEARS} years of SEC filings ...")
+    dropped = []
+    for i, r in enumerate(us, 1):
+        print(f"  SEC history {i}/{len(us)}", end="\r")
+        cik = ciks.get(r["symbol"].upper().replace("-", "."), ciks.get(r["symbol"].upper()))
+        if not cik:
+            continue
+        try:
+            h = sec_history(r["symbol"], cik)
+            m = metrics_from_statements(_df_from_json(h["inc"]), _df_from_json(h["bs"]),
+                                        _df_from_json(h["cf"])) if h.get("inc") else None
+        except Exception:
+            continue                        # SEC data unusable: keep the Yahoo verdict
+        if not m or m.get("unmeasurable") or m["years"] <= r["m"]["years"]:
+            continue                        # no longer history than Yahoo's: keep Yahoo's figures
+        if m["fcf_to_profit"] is None or m["capex_share_ocf"] is None or m["negative_fcf_years"] is None:
+            continue                        # cash-flow lines missing in the SEC data: keep Yahoo's
+        # Debt is a test of today's balance sheet: Yahoo's is more complete (it includes leases).
+        m["debt_years_fcf"] = r["m"]["debt_years_fcf"]
+        m["net_debt_to_ebitda"] = r["m"]["net_debt_to_ebitda"]
+        why = fails(m)
+        if why:
+            r["dropped"] = f"fails on {m['years']} years: {', '.join(why)}"
+            dropped.append(r)
+            continue
+        m["fingerprint"] = r["m"]["fingerprint"]
+        if r.get("mcap") and m["fcf_last"] is not None:
+            r["fcf_yield"] = m["fcf_last"] / r["mcap"]
+        r["check"] = "; ".join(x for x in r["check"].split("; ")
+                               if x and not x.startswith("check figures: return above"))
+        if m["return_avg"] > CHECK_FIGURES_ABOVE:
+            r["check"] = "; ".join(filter(None, [r["check"], "check figures: return above 100 %"]))
+        r["m"] = m
+    print()
+    if dropped:
+        print(f"  {len(dropped)} US companies pass on Yahoo's 4 years but not on the longer SEC history:")
+        for r in sorted(dropped, key=lambda r: r["symbol"]):
+            print(f"    {r['symbol']:<8} {r['name'][:40]:<40} {r['dropped']}")
+    gone = {id(r) for r in dropped}
+    return [r for r in rows if id(r) not in gone]
+
+
 # ------------------------------------------------------------------- report ---
 _FX = {}
 
@@ -677,6 +879,7 @@ def run(market):
             "m": m, "fcf_yield": fy, "new": sym not in seen, "liq": liquidity(q),
             "check": "check figures: return above 100 %" if m["return_avg"] > CHECK_FIGURES_ABOVE else "",
             "market": q.get("_market"),
+            "mcap": mcap,
             "cache": c,
         }
         # second duplicate check: identical annual reports = same company
@@ -685,6 +888,9 @@ def run(market):
             passed[m["fingerprint"]] = r
     print()
     passed = list(passed.values())
+    before = len(passed)
+    passed = sec_long_history(passed)
+    longer = before - len(passed)
     sec_check(passed)
 
     passed.sort(key=lambda r: r["m"]["return_avg"], reverse=True)
@@ -696,7 +902,8 @@ def run(market):
         seen.setdefault(r["symbol"], today)
     SEEN.write_text(json.dumps(seen, indent=1))
 
-    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed) + eliminated} passed the numbers; "
+    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed) + longer + eliminated} passed the numbers; "
+             f"{longer} US companies of those failed on their 10-year SEC history and are hidden; "
              f"{eliminated} of those were already eliminated by the AI check and are hidden; "
              f"{errors} skipped (data errors)")
     path = write_report(to_check, survived, not_proven, stats, market)

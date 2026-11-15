@@ -38,6 +38,14 @@ Your rejections are kept in `data/rejected.csv`.
 
 ## What a company must pass (all of these)
 
+For US companies the screener first judges Yahoo's ~4 years, then judges the passers again on up to
+10 years of their own SEC filings (step 3). A company that fails on 10 years is hidden, and the run
+prints which rule it failed (e.g. Coca-Cola: one year with a return below 8 %, the 2017 tax charge).
+The debt test always uses Yahoo's latest balance sheet, which includes leases. The SEC needs your
+name and e-mail in `SEC_USER_AGENT` (in `screener.py` or `fetch_reports.py`; one of them is enough).
+The first run downloads the SEC history of each US candidate once (a few minutes); after that it is
+kept in `data/cache/` until the company's next 10-K is due.
+
 The numbers are deliberately loose. The AI elimination check (see `elimination/method/elimination_prompt.md`) does the
 fine sorting afterwards, so the screener only needs to throw out what clearly isn't a good business.
 
