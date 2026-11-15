@@ -59,7 +59,7 @@ Constellation) from adjusted numbers that hide a loss or a one-off (Leoni, Varta
    among the risks that hurt Varta later, so it's worth checking whether a risk is downplayed, not just
    whether it is mentioned. (This is hindsight: treat it as a hint, not proof.)
 
-## Suggested changes to `elimination_prompt.md` (most important first)
+## Suggested changes to `elimination/method/elimination_prompt.md` (most important first)
 
 1. **Test 3 — make the dividing line explicit:** "Adjusted figures are fine when they are reconciled to the
    reported figures near where they are used, and management explains their weaknesses. Eliminate when the

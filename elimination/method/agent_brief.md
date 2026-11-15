@@ -1,6 +1,6 @@
 # Brief for one elimination check (report mode)
 
-You check ONE listed company for an investor, using the method in `elimination_prompt.md`.
+You check ONE listed company for an investor, using the method in `elimination/method/elimination_prompt.md`.
 Read that file in full first and follow it, with the changes below. Today is {date}.
 
 **Company:** {name} — ticker {ticker} — {country} — {industry}

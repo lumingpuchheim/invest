@@ -1,5 +1,19 @@
 # Buffett-style screener for European, US and Hong Kong stocks
 
+## What is where
+
+    screener.py              the weekly screener (figures)
+    fetch_reports.py         downloads the annual reports for the elimination check
+    screens/                 the screener's weekly results (screen_<market>_<date>.html / .csv)
+    elimination/
+        verdicts.csv         the register: every company checked and its verdict
+        report_links.csv     links to annual reports (non-US companies)
+        runs/<date>/         one elimination run: results.md (the table) and memos/ (one memo per company)
+        method/              the method and the briefs the AI agents follow
+        annual_reports/      downloaded reports, full text and short version (not in git)
+    validation/              blind tests of the method on known good and bad companies
+    data/                    the screener's own files: cache, seen list, your rejections
+
 ## Setup (once)
     pip install yfinance pandas
 
@@ -10,21 +24,21 @@
     python screener.py run hk       # only Hong Kong
 
 The first run downloads the annual figures of about 5,000 companies and takes a few hours
-(4 parallel downloads; `DOWNLOAD_WORKERS`). After that, each company's figures are kept in `cache/`
+(4 parallel downloads; `DOWNLOAD_WORKERS`). After that, each company's figures are kept in `data/cache/`
 until its next annual report is due (fiscal year end + 15 months), so weekly runs only download
 companies that are new to the list or have a new report out: usually a few minutes.
-The result opens as `reports/screen_<market>_<date>.html`. Companies marked **NEW** weren't on any earlier list.
+The result opens as `screens/screen_<market>_<date>.html`. Companies marked **NEW** weren't on any earlier list.
 
 ## Rejecting a company
     python screener.py reject KRN.DE "cyclical, depends on one customer"
 
 It never shows up again. `python screener.py rejected` lists what you've rejected,
 and `python screener.py unreject KRN.DE` undoes it.
-Your rejections are kept in `rejected.csv`, so keep that file next to the script.
+Your rejections are kept in `data/rejected.csv`.
 
 ## What a company must pass (all of these)
 
-The numbers are deliberately loose. The AI elimination check (see `elimination_prompt.md`) does the
+The numbers are deliberately loose. The AI elimination check (see `elimination/method/elimination_prompt.md`) does the
 fine sorting afterwards, so the screener only needs to throw out what clearly isn't a good business.
 
 | Test | Default | Why |
@@ -74,25 +88,25 @@ After a takeover, merger, new CEO or anything else that changes a company, send 
 
     python screener.py recheck BAHN-B.ST "Telenor takeover"
 
-The report (`reports/screen_<market>_<date>.html` and `.csv`) has three parts: **To check**,
+The report (`screens/screen_<market>_<date>.html` and `.csv`) has three parts: **To check**,
 **Survived** and **Not proven**. Give the "To check" list to the elimination check.
 
 ## The weekly routine
 
 1. **Screen:** `python screener.py run` → the report's **To check** list.
 2. **Find the report links:** ask Claude to find the annual-report links for the "To check" list.
-   Claude writes them into `elimination/report_links.csv` (brief: `elimination/link_finder_brief.md`).
+   Claude writes them into `elimination/report_links.csv` (brief: `elimination/method/link_finder_brief.md`).
    US companies need no link: the reports come straight from the SEC.
-3. **Download:** `python fetch_reports.py`. The reports land in `elimination/reports/<TICKER>/`,
+3. **Download:** `python fetch_reports.py`. The reports land in `elimination/annual_reports/<TICKER>/`,
    each with a plain-text copy and a short version (`_short.txt`: business, risks and management
    discussion, without the financial statements — about a quarter of the size, so the check costs less).
-   `elimination/reports/manifest.csv` shows what worked and what failed.
+   `elimination/annual_reports/manifest.csv` shows what worked and what failed.
    `python fetch_reports.py --cut` makes the short versions of reports already downloaded.
    (Once: `pip install pypdf`, and put your name and e-mail into `SEC_USER_AGENT` at the top of
    `fetch_reports.py` — the SEC requires it.)
 4. **Check:** ask Claude to run the elimination check. One AI agent per company reads the short report
-   (brief: `elimination/agent_brief.md`), plus at most two news searches for lawsuits against
-   critics. Memos go to `elimination/<date>/memos/`, verdicts are added to `elimination/verdicts.csv`.
+   (brief: `elimination/method/agent_brief.md`), plus at most two news searches for lawsuits against
+   critics. Memos go to `elimination/runs/<date>/memos/`, verdicts are added to `elimination/verdicts.csv`.
 
 Next week's screen then hides what was eliminated and lists the survivors separately.
 

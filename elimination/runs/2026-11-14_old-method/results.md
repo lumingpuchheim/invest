@@ -1,6 +1,6 @@
 # Elimination check — 14 November 2026
 
-40 companies from `reports/screen_all_2026-11-14.csv`, each checked by a separate AI agent with `elimination_prompt.md`
+40 companies from `screens/screen_all_2026-11-14.csv`, each checked by a separate AI agent with `elimination/method/elimination_prompt.md`
 (live mode: web search allowed). Memos are in `memos/`. The permanent register of verdicts is `../verdicts.csv`.
 
 **Result: 2 eliminated, 38 survived** (one of them weakly). See "How much to trust this" below before reading too much into the survivors.

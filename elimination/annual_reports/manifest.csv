@@ -1,0 +1,21 @@
+ticker,status,file,text,source,url,date
+ADP,OK,elimination\annual_reports\ADP\ADP_adp-20260630.htm,elimination\annual_reports\ADP\ADP.txt,10-K 2026-06-30,https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm,2026-11-14
+AMC.L,FAILED: no link in report_links.csv,,,,,2026-11-14
+ATMU,OK,elimination\annual_reports\ATMU\ATMU_atmu-20251231.htm,elimination\annual_reports\ATMU\ATMU.txt,10-K 2025-12-31,https://www.sec.gov/Archives/edgar/data/1921963/000192196326000015/atmu-20251231.htm,2026-11-14
+BUDA,OK,elimination\annual_reports\BUDA\BUDA_form10-k.htm,elimination\annual_reports\BUDA\BUDA.txt,10-K 2025-12-31,https://www.sec.gov/Archives/edgar/data/2079720/000149315226012988/form10-k.htm,2026-11-14
+FNX.L,FAILED: no link in report_links.csv,,,,,2026-11-14
+FTNT,OK,elimination\annual_reports\FTNT\FTNT_ftnt-20251231.htm,elimination\annual_reports\FTNT\FTNT.txt,10-K 2025-12-31,https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm,2026-11-14
+HACK.ST,OK,elimination\annual_reports\HACK.ST\HACK.ST_annual-report-2025.pdf,elimination\annual_reports\HACK.ST\HACK.ST.txt,Annual report 2025,https://storage.mfn.se/6a3007ff-d6c3-48ad-8bc5-ee59deeeb113/annual-report-2025.pdf,2026-11-14
+ITERA.OL,FAILED: no link in report_links.csv,,,,,2026-11-14
+ITW,OK,elimination\annual_reports\ITW\ITW_itw-20251231.htm,elimination\annual_reports\ITW\ITW.txt,10-K 2025-12-31,https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/itw-20251231.htm,2026-11-14
+KLAC,OK,elimination\annual_reports\KLAC\KLAC_klac-20260630.htm,elimination\annual_reports\KLAC\KLAC.txt,10-K 2026-06-30,https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm,2026-11-14
+LMT,OK,elimination\annual_reports\LMT\LMT_lmt-20251231.htm,elimination\annual_reports\LMT\LMT.txt,10-K 2025-12-31,https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm,2026-11-14
+NREST.ST,OK,elimination\annual_reports\NREST.ST\NREST.ST_arsredovisning-2025-nordrest-holding-ab.pdf,elimination\annual_reports\NREST.ST\NREST.ST.txt,Annual report 2025,https://storage.mfn.se/6087ac2f-df4b-40a0-99e0-309b45245fb7/arsredovisning-2025-nordrest-holding-ab.pdf,2026-11-14
+PLX.PA,OK,elimination\annual_reports\PLX.PA\PLX.PA_5711.pdf,elimination\annual_reports\PLX.PA\PLX.PA.txt,Annual report 2026,https://www.pluxeegroup.com/media/5711,2026-11-14
+PNDORA.CO,OK,elimination\annual_reports\PNDORA.CO\PNDORA.CO_Annual%20Report%202025.pdf,elimination\annual_reports\PNDORA.CO\PNDORA.CO.txt,Annual report 2025,https://pandora.a.bigcontent.io/v1/static/Annual%20Report%202025,2026-11-14
+PXED,OK,elimination\annual_reports\PXED\PXED_pxed-20260831.htm,elimination\annual_reports\PXED\PXED.txt,10-K 2026-08-31,https://www.sec.gov/Archives/edgar/data/1600222/000119312526445323/pxed-20260831.htm,2026-11-14
+RMV.L,OK,elimination\annual_reports\RMV.L\RMV.L_RIG004-V2-2025-ARA-WEB-READY-260323.pdf,elimination\annual_reports\RMV.L\RMV.L.txt,Annual report 2025,https://plc.rightmove.co.uk/content/uploads/2026/03/RIG004-V2-2025-ARA-WEB-READY-260323.pdf,2026-11-14
+SGSN.SW,OK,elimination\annual_reports\SGSN.SW\SGSN.SW_sgs-2025-integrated-report-en.cdn.en.pdf,elimination\annual_reports\SGSN.SW\SGSN.SW.txt,Annual report 2025,https://www.sgs.com/-/media/sgscorp/documents/corporate/reports-and-presentations/2020s/2026/sgs-2025-integrated-report-en.cdn.en.pdf,2026-11-14
+TPR,OK,elimination\annual_reports\TPR\TPR_tpr-20260627.htm,elimination\annual_reports\TPR\TPR.txt,10-K 2026-06-27,https://www.sec.gov/Archives/edgar/data/1116132/000111613226000018/tpr-20260627.htm,2026-11-14
+TXT.WA,OK,elimination\annual_reports\TXT.WA\TXT.WA_2026-06-management-report-en.pdf,elimination\annual_reports\TXT.WA\TXT.WA.txt,Annual report 2025/26,https://text-investor-relations.netlify.app/uploads/2026-06-management-report-en.pdf,2026-11-14
+WKL.AS,FAILED: no link in report_links.csv,,,,,2026-11-14

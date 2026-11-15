@@ -1,6 +1,6 @@
 # Python bytecode
 __pycache__/
-# Downloaded Yahoo data, re-fetched automatically (30-day cache)
-cache/
+# Downloaded Yahoo data, re-fetched automatically
+data/cache/
 # Downloaded annual reports (large; re-downloadable). The manifest is kept.
-elimination/reports/*/
+elimination/annual_reports/*/

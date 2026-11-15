@@ -1,6 +1,6 @@
 # Testing the elimination method
 
-Three prompts for checking whether `elimination_prompt.md` gives the right answers:
+Three prompts for checking whether `elimination/method/elimination_prompt.md` gives the right answers:
 
 1. **Anonymize** a historical report, so the AI can't simply remember how the story ended.
 2. **Historical run**: the elimination check in a mode that uses only the given document.
@@ -89,7 +89,7 @@ Pass only part 1 to the next step. Keep the key yourself.
 
 ## Prompt 2 — Historical run
 
-Put this text **in front of** `elimination_prompt.md`, then attach the anonymized document.
+Put this text **in front of** `elimination/method/elimination_prompt.md`, then attach the anonymized document.
 
 ```
 HISTORICAL TEST MODE
@@ -141,7 +141,7 @@ For each case, read the verdict and the "Recognition" answer from the memo. Trea
 4. Look across all cases: does one test cause most of the mistakes? Does any test never eliminate
    anything (so it may be useless)? Does any test eliminate almost every company (so it is too strict)?
 
-5. End with at most five concrete changes to `elimination_prompt.md`, most important first.
+5. End with at most five concrete changes to `elimination/method/elimination_prompt.md`, most important first.
    Plain language, no jargon.
 
 Remember: with this few cases, a single surprise can be luck. Point out patterns, not single cases.

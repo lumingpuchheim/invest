@@ -1,6 +1,6 @@
 # Elimination check with full annual reports — 14 November 2026
 
-The 16 of the first 20 "To check" companies whose annual reports downloaded (7 European, 9 US from the SEC). Method: `elimination_prompt.md`
+The 16 of the first 20 "To check" companies whose annual reports downloaded (7 European, 9 US from the SEC). Method: `elimination/method/elimination_prompt.md`
 (language only; CLEAN / NOT PROVEN / ELIMINATED; board test omitted). One agent per company read the full report text,
 plus at most two news searches for Test 4.
 

@@ -3,7 +3,7 @@
 Buffett-style screener for European, US and Hong Kong stocks.
 
 Usage
-  python screener.py run [europe|us|hk|all] # weekly screen (default: all) -> reports/screen_<market>_<date>.html
+  python screener.py run [europe|us|hk|all] # weekly screen (default: all) -> screens/screen_<market>_<date>.html
   python screener.py reject TICKER [why] # never show this company again
   python screener.py unreject TICKER     # undo a rejection
   python screener.py rejected            # list rejected companies
@@ -88,10 +88,10 @@ NOT_PROVEN_RECHECK_YEARS = 1       # "not proven" (too little material to clear 
                                    # after a year, when a new annual report is out
 
 HERE = Path(__file__).resolve().parent
-REJECTED = HERE / "rejected.csv"
-SEEN = HERE / "seen.json"
-CACHE = HERE / "cache"
-REPORTS = HERE / "reports"
+REJECTED = HERE / "data" / "rejected.csv"
+SEEN = HERE / "data" / "seen.json"
+CACHE = HERE / "data" / "cache"
+REPORTS = HERE / "screens"
 VERDICTS = HERE / "elimination" / "verdicts.csv"   # results of the AI elimination check
 
 
