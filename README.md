@@ -84,11 +84,14 @@ The report (`reports/screen_<market>_<date>.html` and `.csv`) has three parts: *
    Claude writes them into `elimination/report_links.csv` (brief: `elimination/link_finder_brief.md`).
    US companies need no link: the reports come straight from the SEC.
 3. **Download:** `python fetch_reports.py`. The reports land in `elimination/reports/<TICKER>/`,
-   each with a plain-text copy. `elimination/reports/manifest.csv` shows what worked and what failed.
+   each with a plain-text copy and a short version (`_short.txt`: business, risks and management
+   discussion, without the financial statements — about a quarter of the size, so the check costs less).
+   `elimination/reports/manifest.csv` shows what worked and what failed.
+   `python fetch_reports.py --cut` makes the short versions of reports already downloaded.
    (Once: `pip install pypdf`, and put your name and e-mail into `SEC_USER_AGENT` at the top of
    `fetch_reports.py` — the SEC requires it.)
-4. **Check:** ask Claude to run the elimination check. One AI agent per company reads the full report
-   text (brief: `elimination/agent_brief.md`), plus at most two news searches for lawsuits against
+4. **Check:** ask Claude to run the elimination check. One AI agent per company reads the short report
+   (brief: `elimination/agent_brief.md`), plus at most two news searches for lawsuits against
    critics. Memos go to `elimination/<date>/memos/`, verdicts are added to `elimination/verdicts.csv`.
 
 Next week's screen then hides what was eliminated and lists the survivors separately.
