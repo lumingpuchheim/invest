@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Buffett-style screener for European, US and Hong Kong stocks.
+Buffett-style screener for European and US stocks (no Hong Kong).
 
 Usage
-  python screener.py run [europe|us|hk|all] # weekly screen (default: all) -> screens/screen_<market>_<date>.html
+  python screener.py run [europe|us|all]    # weekly screen (default: all) -> screens/screen_<market>_<date>.html
   python screener.py reject TICKER [why] # never show this company again
   python screener.py unreject TICKER     # undo a rejection
   python screener.py rejected            # list rejected companies
@@ -36,7 +36,6 @@ MARKETS = {
     "europe": ["de", "at", "ch", "fr", "nl", "be", "gb", "ie", "it", "es", "pt",
                "se", "dk", "no", "fi", "pl", "gr"],
     "us": ["us"],
-    "hk": ["hk"],
 }
 # US: only real exchanges (Nasdaq, NYSE, NYSE American), no over-the-counter shells
 US_EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
@@ -72,6 +71,8 @@ EUROPE_COUNTRIES = {
     "Portugal", "Sweden", "Denmark", "Norway", "Finland", "Iceland", "Poland", "Greece",
     "Cyprus", "Malta", "Czech Republic", "Hungary", "Liechtenstein", "Monaco"}
 EXCLUDED_SECTORS = {"Financial Services", "Real Estate"}  # returns mean little for banks/insurers
+EXCLUDED_COUNTRIES = {"Hong Kong"}       # never shown, wherever they are listed
+EXCLUDED_SUFFIXES = (".HK",)             # never shown: listings in Hong Kong
 # Speed: annual figures change once a year, so a company's downloaded data is kept until its
 # next annual report is due (fiscal year end + 15 months), then checked at most weekly.
 NEW_REPORT_AFTER_DAYS = 456        # ~15 months after the last fiscal year end
@@ -937,6 +938,8 @@ def run(market):
         checked += 1
         if not m or c["sector"] in EXCLUDED_SECTORS or fails(m):
             continue
+        if c["country"] in EXCLUDED_COUNTRIES or sym.upper().endswith(EXCLUDED_SUFFIXES):
+            continue
         if q.get("_market") == "europe" and c["country"] not in EUROPE_COUNTRIES:
             continue  # e.g. a US company also quoted in Frankfurt
         if m["fingerprint"] in rejected_keys:
@@ -986,7 +989,7 @@ def main(argv):
     if cmd == "run":
         market = argv[2].lower() if len(argv) > 2 else "all"
         if market not in (*MARKETS, "all"):
-            print("market must be: europe, us, hk or all"); return
+            print("market must be: europe, us or all"); return
         run(market)
     elif cmd == "reject" and len(argv) >= 3:
         rows, t = load_rejected(), argv[2].upper()

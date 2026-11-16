@@ -82,7 +82,8 @@ def watchlist():
     if f:
         with f.open(newline="", encoding="utf-8") as fh:
             for r in csv.DictReader(fh):
-                if r["status"] != "ELIMINATED":
+                if (r["status"] != "ELIMINATED" and r.get("country") not in S.EXCLUDED_COUNTRIES
+                        and not r["ticker"].upper().endswith(S.EXCLUDED_SUFFIXES)):
                     out[r["ticker"].upper()] = r
     for t, r in load_manual().items():
         if r["action"] == "remove":

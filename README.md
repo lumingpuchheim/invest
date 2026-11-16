@@ -1,4 +1,4 @@
-# Buffett-style screener for European, US and Hong Kong stocks
+# Buffett-style screener for European and US stocks
 
 ## What is where
 
@@ -21,7 +21,9 @@
     python screener.py run          # all markets together
     python screener.py run europe   # only Europe
     python screener.py run us       # only US (Nasdaq, NYSE, NYSE American; no over-the-counter stocks)
-    python screener.py run hk       # only Hong Kong
+
+Hong Kong companies (listed in Hong Kong, or based there) are never shown, in the screener or the watch
+(`EXCLUDED_COUNTRIES` / `EXCLUDED_SUFFIXES` in `screener.py`).
 
 The first run downloads the annual figures of about 5,000 companies and takes a few hours
 (4 parallel downloads; `DOWNLOAD_WORKERS`). After that, each company's figures are kept in `data/cache/`
@@ -102,7 +104,7 @@ the debt is easy to repay. Years of free cash flow isn't distorted by buybacks.
 companies, the screener also compares Yahoo's latest profit and equity with the company's own SEC
 filing and marks differences above 10 %. For that, put your name and e-mail into `SEC_USER_AGENT`
 at the top of `screener.py` (the SEC requires it; without it this comparison is skipped).
-There is no free equivalent for Europe and Hong Kong.
+There is no free equivalent for Europe.
 
 The screener judges the figures; the elimination check judges only the language.
 
