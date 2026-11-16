@@ -37,6 +37,27 @@ check result with a link to its memo. At the end, greyed out: (10-year page) com
 longer history, then companies eliminated by the AI check, with the test and the reason.
 Companies marked **NEW** weren't on any earlier list.
 
+## Price watch: is a good company cheap today?
+    python watch.py                  # today's prices -> screens/watch_<date>.html
+    python watch.py add KO "note"    # watch a company the screener doesn't list
+    python watch.py remove KO        # stop watching it
+
+It watches every company in the newest screen that the AI check hasn't eliminated, plus your additions.
+For each it works out a buy price from what the company has really earned in cash, no forecasts:
+
+1. average free cash flow (up to 10 years for US companies, about 4 for the others);
+2. its value if you want 10 % a year and it grows at its sales growth, but at most 3 % a year
+   (about 14.7 x the average cash), minus net debt;
+3. buy price = that value minus a 30 % margin of safety.
+
+Companies below their buy price are listed first (green), then those within 10 % of it ("close").
+The four numbers are at the top of `watch.py` (`WANTED_RETURN`, `MAX_GROWTH`, `MARGIN_OF_SAFETY`,
+`CLOSE_WITHIN`). Great companies are rarely this cheap, so expect an empty green list most days:
+that is the point. A price usually falls for a reason, so read the latest report and news before buying.
+
+**Daily, automatically:** double-click `schedule_watch.cmd` once. Windows then runs the watch every weekday
+at 08:40; when a company drops below its buy price you get a notification and the page opens.
+
 ## Rejecting a company
     python screener.py reject KRN.DE "cyclical, depends on one customer"
 

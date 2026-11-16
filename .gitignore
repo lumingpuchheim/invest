@@ -4,3 +4,6 @@ __pycache__/
 data/cache/
 # Downloaded annual reports (large; re-downloadable). The manifest is kept.
 elimination/annual_reports/*/
+# The price watch: daily pages and its memory of who was below the buy price
+screens/watch_*
+data/watch_state.json
