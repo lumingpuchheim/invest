@@ -30,6 +30,10 @@ REPORTS = HERE / "elimination" / "annual_reports"
 MAX_SEARCHES = 2
 
 
+class LimitReached(Exception):
+    """Claude's five-hour or weekly usage limit is reached: stop asking until it resets."""
+
+
 # -------------------------------------------------------------- the figures ---
 def table(c, key):
     """{row name: [values oldest -> newest]}, years oldest -> newest, from the screener's cache."""
@@ -244,6 +248,13 @@ def check(ticker, again=False, brief_only=False):
                        input=b.read_text(encoding="utf-8"), capture_output=True, text=True,
                        encoding="utf-8", errors="replace", timeout=900)
     if p.returncode != 0 or not p.stdout.strip():
+        msg = p.stdout or p.stderr or ""
+        try:
+            msg = json.loads(p.stdout).get("result", msg)
+        except (ValueError, AttributeError):
+            pass
+        if "limit" in msg.lower():
+            raise LimitReached(msg.strip()[:300])
         print(f"Claude did not answer (exit code {p.returncode}).")
         print((p.stderr or p.stdout or "no message").strip()[:2000])
         print("If it asks you to sign in: run `claude` once in a terminal, then /login.")

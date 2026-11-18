@@ -7,6 +7,8 @@ Usage
   python watch.py --notify         # the same, plus a Windows notification when a company
                                    # joins the buy list (for the daily scheduled task)
   python watch.py --no-deep        # don't run new language-model checks this time
+  python watch.py --deep 100       # run up to 100 new language-model checks this time
+                                   # (default DEEP_CHECKS_PER_RUN; stops by itself at Claude's usage limit)
 
 Three stages
   1. screener.py: are the past figures excellent?
@@ -274,7 +276,7 @@ def notify(title, text):
 
 
 # ---------------------------------------------------------------------- main ---
-def deep_checks(results, allowed):
+def deep_checks(results, allowed, limit=None):
     """The three questions (deep_check.py) for every watched company: earlier answers are reused
     (one check per annual report); at most DEEP_CHECKS_PER_RUN new ones per run, companies below
     the buy price first, then the best businesses. Corrects each buy price with the shareholders'
@@ -282,7 +284,10 @@ def deep_checks(results, allowed):
     import deep_check as D
     todo = sorted((r for r in results if "problem" not in r),
                   key=lambda r: (label(r)[1] != 0, -r.get("quality", 0)))
-    budget, waiting = (DEEP_CHECKS_PER_RUN if allowed else 0), 0
+    budget, waiting = ((DEEP_CHECKS_PER_RUN if limit is None else limit) if allowed else 0), 0
+    if budget:
+        n_new = sum(1 for r in todo if not D.done_before(r["ticker"], D.fiscal_year_end(r["ticker"])))
+        print(f"Deep check: up to {min(budget, n_new)} new companies this run ({n_new} not checked yet) ...")
     for r in todo:
         t = r["ticker"]
         try:
@@ -290,6 +295,9 @@ def deep_checks(results, allowed):
             if not d and budget > 0:
                 budget -= 1
                 d = D.check(t)
+        except D.LimitReached as e:
+            print(f"  Claude's usage limit is reached, no more checks this run: {e}")
+            budget, d = 0, None
         except Exception as e:
             print(f"  deep check {t} failed: {e}")
             d = None
@@ -349,7 +357,7 @@ td,th{{padding:6px 14px;border-bottom:1px solid #ddd;text-align:left}}th{{backgr
     return passed, buy
 
 
-def run(notify_me, allow_deep=True):
+def run(notify_me, allow_deep=True, deep_limit=None):
     companies, screen_file = watchlist()
     if not companies:
         print("Nothing to watch: run screener.py first, or add a company: python watch.py add KO")
@@ -364,7 +372,7 @@ def run(notify_me, allow_deep=True):
     below = {r["ticker"] for r in results if label(r)[1] == 0}
     old = json.loads(STATE.read_text()) if STATE.exists() else {}
     new_below = below - set(old.get("below", []))
-    waiting = deep_checks(results, allow_deep)
+    waiting = deep_checks(results, allow_deep, deep_limit)
     path, n_below, n_close = write_page(results, screen_file, new_below)
     passed, buy = write_lists(results, waiting)
     tickers = sorted(r["ticker"] for r in buy)
@@ -391,7 +399,13 @@ def main(argv):
         save_manual(rows)
         print(f"{t}: {'watched' if argv[1] == 'add' else 'not watched any more'}")
         return
-    run("--notify" in argv, allow_deep="--no-deep" not in argv)
+    limit = None
+    if "--deep" in argv:
+        try:
+            limit = int(argv[argv.index("--deep") + 1])
+        except (IndexError, ValueError):
+            print("--deep needs a number, e.g. python watch.py --deep 100"); return
+    run("--notify" in argv, allow_deep="--no-deep" not in argv, deep_limit=limit)
 
 
 if __name__ == "__main__":

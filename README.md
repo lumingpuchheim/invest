@@ -67,7 +67,8 @@ spare cash (customer money doesn't count)?
   "too expensive (x% above)". This is the list of companies worth owning.
 - `screens/buy_list.html`: only the cheap ones.
 
-`python watch.py --no-deep` skips new checks. The deep check needs Claude Code installed and signed in;
+`python watch.py --deep 100` runs up to 100 new checks this time (it stops by itself when Claude's usage
+limit is reached and continues on the next run); `python watch.py --no-deep` skips new checks. The deep check needs Claude Code installed and signed in;
 `python deep_check.py TICKER` checks one company by hand.
 
 **Daily, automatically:** double-click `schedule_watch.cmd` once. Windows then runs the watch every weekday
