@@ -232,11 +232,28 @@ def main(argv):
     if not exe:
         print("Claude Code is not installed, so the brief was written but not sent.")
         return
-    p = subprocess.run([exe, "-p", b.read_text(encoding="utf-8"), "--output-format", "json",
-                        "--allowedTools", "WebSearch,Read"], capture_output=True, text=True, timeout=900)
-    out = json.loads(p.stdout)
+    # The brief goes in through standard input: on Windows `claude` is a .cmd file, and a
+    # multi-line prompt passed as an argument gets cut at the first line break.
+    print("Asking Claude (a minute or two) ...")
+    p = subprocess.run([exe, "-p", "--output-format", "json", "--allowedTools", "WebSearch,Read"],
+                       input=b.read_text(encoding="utf-8"), capture_output=True, text=True,
+                       encoding="utf-8", errors="replace", timeout=900)
+    if p.returncode != 0 or not p.stdout.strip():
+        print(f"Claude did not answer (exit code {p.returncode}).")
+        print((p.stderr or p.stdout or "no message").strip()[:2000])
+        print("If it asks you to sign in: run `claude` once in a terminal and sign in.")
+        return
+    try:
+        out = json.loads(p.stdout)
+    except ValueError:
+        print("Claude's reply was not the expected format:\n" + p.stdout[:2000])
+        return
     text = out.get("result", "")
-    answer = json.loads(text[text.find("{"):text.rfind("}") + 1])
+    try:
+        answer = json.loads(text[text.find("{"):text.rfind("}") + 1])
+    except ValueError:
+        print("Claude answered, but not with the JSON asked for:\n" + text[:2000])
+        return
     u = out.get("usage", {})
     tokens = sum(u.get(k, 0) for k in ("input_tokens", "output_tokens", "cache_read_input_tokens",
                                         "cache_creation_input_tokens"))
