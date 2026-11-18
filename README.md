@@ -57,12 +57,16 @@ The four numbers are at the top of `watch.py` (`WANTED_RETURN`, `MAX_GROWTH`, `M
 `CLOSE_WITHIN`). Great companies are rarely this cheap, so expect an empty green list most days:
 that is the point. A price usually falls for a reason, so read the latest report and news before buying.
 
-**Buy list.** For companies below their buy price, the watch also runs the deep check (`deep_check.py`):
-a short language-model check with three questions (whose cash is it, does it survive a bad year, will it
-earn this cash in 10 years). At most `DEEP_CHECKS_PER_RUN` (5) new checks per run, best businesses first;
-each company is checked once per annual report. The buy price is then corrected with the shareholders'
-own spare cash, so customer money doesn't count. `screens/buy_list.html` lists only the companies that
-passed the deep check and are below the corrected buy price: ticker, company, price, buy below.
+**Three stages.** 1. The screener: are the past figures excellent? 2. The deep check (`deep_check.py`, run by
+the watch): whose cash is it, does it survive a bad year, will it still earn this cash in 10 years? Every watched
+company is checked once per annual report, at most `DEEP_CHECKS_PER_RUN` (5) new checks per run: cheap companies
+first, then the best businesses. 3. The price: is it below the buy price, corrected for the shareholders' own
+spare cash (customer money doesn't count)?
+
+- `screens/passed.html`: every company that passed the three questions, with price, buy price and "cheap" or
+  "too expensive (x% above)". This is the list of companies worth owning.
+- `screens/buy_list.html`: only the cheap ones.
+
 `python watch.py --no-deep` skips new checks. The deep check needs Claude Code installed and signed in;
 `python deep_check.py TICKER` checks one company by hand.
 
