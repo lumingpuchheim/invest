@@ -57,8 +57,17 @@ The four numbers are at the top of `watch.py` (`WANTED_RETURN`, `MAX_GROWTH`, `M
 `CLOSE_WITHIN`). Great companies are rarely this cheap, so expect an empty green list most days:
 that is the point. A price usually falls for a reason, so read the latest report and news before buying.
 
+**Buy list.** For companies below their buy price, the watch also runs the deep check (`deep_check.py`):
+a short language-model check with three questions (whose cash is it, does it survive a bad year, will it
+earn this cash in 10 years). At most `DEEP_CHECKS_PER_RUN` (5) new checks per run, best businesses first;
+each company is checked once per annual report. The buy price is then corrected with the shareholders'
+own spare cash, so customer money doesn't count. `screens/buy_list.html` lists only the companies that
+passed the deep check and are below the corrected buy price: ticker, company, price, buy below.
+`python watch.py --no-deep` skips new checks. The deep check needs Claude Code installed and signed in;
+`python deep_check.py TICKER` checks one company by hand.
+
 **Daily, automatically:** double-click `schedule_watch.cmd` once. Windows then runs the watch every weekday
-at 08:40; when a company drops below its buy price you get a notification and the page opens.
+at 08:40; when a company joins the buy list you get a notification and the list opens.
 
 ## Rejecting a company
     python screener.py reject KRN.DE "cyclical, depends on one customer"

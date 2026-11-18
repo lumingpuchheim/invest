@@ -5,7 +5,11 @@ Price watch: tells you when a good company from the screener is for sale at a ch
 Usage
   python watch.py                  # check today's prices, write screens/watch_<date>.html
   python watch.py --notify         # the same, plus a Windows notification when a company
-                                   # drops below its buy price (for the daily scheduled task)
+                                   # joins the buy list (for the daily scheduled task)
+  python watch.py --no-deep        # don't run new language-model checks this time
+
+The buy list (screens/buy_list.html): companies below their buy price that also passed the deep
+check (deep_check.py), with the buy price corrected for the shareholders' own spare cash.
   python watch.py add KO "note"    # watch a company the screener doesn't list
   python watch.py remove KO        # stop watching a company
 
@@ -45,11 +49,14 @@ MAX_GROWTH = 0.03             # growth assumed at most (even if sales grew faste
 MARGIN_OF_SAFETY = 0.30       # buy price = value x (1 - this)
 CLOSE_WITHIN = 0.10           # "close" when the price is less than 10 % above the buy price
 PRICE_WORKERS = 6             # parallel price downloads from Yahoo
+DEEP_CHECKS_PER_RUN = 5       # language-model checks per run, for companies below the buy price
+                              # (each about 50,000-80,000 tokens; 0 = never; the rest wait for the next run)
 
 HERE = Path(__file__).resolve().parent
 WATCHLIST = HERE / "data" / "watchlist.csv"      # your additions and removals
 STATE = HERE / "data" / "watch_state.json"       # who was below the buy price last time
 OUT = HERE / "screens"
+BUY_LIST = OUT / "buy_list.html"                 # the short list: companies you can invest in today
 
 
 # ----------------------------------------------------------------- watchlist ---
@@ -174,7 +181,8 @@ def judge(ticker, row):
     fair_price = price * v["value"] / mcap
     return {**r, "price": price, "currency": cur, "buy_price": buy_price, "fair_price": fair_price,
             "distance": price / buy_price - 1, "cash_yield": v["avg_fcf"] / mcap,
-            "growth": v["growth"], "source": v["source"],
+            "growth": v["growth"], "source": v["source"], "mcap": mcap, "avg_fcf": v["avg_fcf"],
+            "quality": float(row.get("return_avg") or 0),
             "net_debt_share": v["net_debt"] / (v["value"] + v["net_debt"]) if v["value"] + v["net_debt"] else None}
 
 
@@ -210,7 +218,8 @@ def write_page(rows, screen_file, new_below):
                      money(r["price"], r["currency"]), money(r["buy_price"], r["currency"]),
                      dist(r["distance"]),
                      money(r["fair_price"], r["currency"]),
-                     f'{r["cash_yield"] * 100:.1f}%', f'{r["growth"] * 100:.0f}%', r["source"], ""]
+                     f'{r["cash_yield"] * 100:.1f}%', f'{r["growth"] * 100:.0f}%', r["source"],
+                     html.escape(r.get("note", ""))]
         trs.append(f'<tr class="{cls}">' + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
     head = ["", "Ticker", "Company", "Screener status", "Price", "Buy below", "Price vs buy price",
             "Fair value", "Cash yield today", "Growth used", "Cash from", "Note"]
@@ -257,7 +266,65 @@ def notify(title, text):
 
 
 # ---------------------------------------------------------------------- main ---
-def run(notify_me):
+def deep_checks(results, allowed):
+    """Language-model check for the companies below the buy price: earlier answers are reused
+    (one check per annual report); at most DEEP_CHECKS_PER_RUN new ones, best businesses first.
+    Corrects each buy price with the shareholders' own spare cash the check found."""
+    import deep_check as D
+    below = sorted((r for r in results if label(r)[1] == 0), key=lambda r: -r.get("quality", 0))
+    budget, waiting = (DEEP_CHECKS_PER_RUN if allowed else 0), 0
+    for r in below:
+        t = r["ticker"]
+        try:
+            d = D.done_before(t, D.fiscal_year_end(t))
+            if not d and budget > 0:
+                budget -= 1
+                d = D.check(t)
+        except Exception as e:
+            print(f"  deep check {t} failed: {e}")
+            d = None
+        if not d:
+            waiting += 1
+            r["note"] = "deep check: not yet"
+            continue
+        r["deep"] = d["verdict"]
+        r["note"] = f"deep check: {d['verdict']} ({d['checked']})"
+        try:
+            own = float(d["own_spare_cash"])
+        except (TypeError, ValueError):
+            own = None
+        r["buy_price_checked"] = r["buy_price"]
+        if own is not None:
+            # same formula as company_value(), but with the shareholders' own spare cash
+            # instead of all cash minus debt (customer money no longer counts)
+            g = r["growth"]
+            value = r["avg_fcf"] * (1 + g) / (WANTED_RETURN - g) + own
+            r["buy_price_checked"] = r["price"] * value * (1 - MARGIN_OF_SAFETY) / r["mcap"] if value > 0 else 0.0
+    return waiting
+
+
+def write_buy_list(results, waiting):
+    """Only the companies you can invest in today: passed the deep check and below the corrected
+    buy price."""
+    day = dt.date.today().isoformat()
+    buy = sorted((r for r in results if r.get("deep") == "PASS" and r["price"] <= r.get("buy_price_checked", 0)),
+                 key=lambda r: r["price"] / r["buy_price_checked"])
+    rows = "".join(
+        f'<tr><td><a href="https://finance.yahoo.com/quote/{html.escape(r["ticker"])}">{html.escape(r["ticker"])}</a></td>'
+        f'<td>{html.escape(r["name"])}</td><td>{r["price"]:,.2f} {html.escape(r["currency"])}</td>'
+        f'<td>{r["buy_price_checked"]:,.2f} {html.escape(r["currency"])}</td></tr>' for r in buy)
+    empty = "" if buy else "<p>No company today.</p>"
+    wait = f"<p>{waiting} cheap companies are still waiting for their deep check.</p>" if waiting else ""
+    BUY_LIST.write_text(f"""<!doctype html><meta charset="utf-8"><title>Buy list {day}</title>
+<style>body{{font:15px system-ui,sans-serif;margin:32px;color:#222}}table{{border-collapse:collapse}}
+td,th{{padding:6px 14px;border-bottom:1px solid #ddd;text-align:left}}th{{background:#f4f4f4}}p{{color:#666}}</style>
+<h1>Buy list — {day}</h1>
+<table><tr><th>Ticker</th><th>Company</th><th>Price</th><th>Buy below</th></tr>{rows}</table>{empty}{wait}""",
+                        encoding="utf-8")
+    return buy
+
+
+def run(notify_me, allow_deep=True):
     companies, screen_file = watchlist()
     if not companies:
         print("Nothing to watch: run screener.py first, or add a company: python watch.py add KO")
@@ -270,19 +337,24 @@ def run(notify_me):
             results.append(r)
     print()
     below = {r["ticker"] for r in results if label(r)[1] == 0}
-    before = set(json.loads(STATE.read_text()).get("below", [])) if STATE.exists() else set()
-    new_below = below - before
+    old = json.loads(STATE.read_text()) if STATE.exists() else {}
+    new_below = below - set(old.get("below", []))
+    waiting = deep_checks(results, allow_deep)
     path, n_below, n_close = write_page(results, screen_file, new_below)
-    STATE.write_text(json.dumps({"date": dt.date.today().isoformat(), "below": sorted(below)}, indent=1))
-    print(f"{n_below} below the buy price, {n_close} close. Report: {path}")
-    for r in sorted((r for r in results if r["ticker"] in below), key=lambda r: r["distance"]):
+    buy = write_buy_list(results, waiting)
+    tickers = sorted(r["ticker"] for r in buy)
+    new_buy = set(tickers) - set(old.get("buy", []))
+    STATE.write_text(json.dumps({"date": dt.date.today().isoformat(), "below": sorted(below),
+                                 "buy": tickers}, indent=1))
+    print(f"{n_below} below the buy price, {n_close} close. All companies: {path}")
+    print(f"\nBuy list ({len(buy)}): {BUY_LIST}" + (f"   ({waiting} still waiting for a deep check)" if waiting else ""))
+    for r in buy:
         print(f"  {r['ticker']:<10} {r['name'][:40]:<40} {r['price']:,.2f} {r['currency']}  "
-              f"buy below {r['buy_price']:,.2f}  ({r['distance'] * 100:+.0f}%)")
-    if notify_me and new_below:
-        names = ", ".join(sorted(new_below)[:5]) + (" ..." if len(new_below) > 5 else "")
-        notify("Below the buy price", f"{len(new_below)} new: {names}. See {path.name}")
+              f"buy below {r['buy_price_checked']:,.2f}")
+    if notify_me and new_buy:
+        notify("New on your buy list", ", ".join(sorted(new_buy)[:5]) + (" ..." if len(new_buy) > 5 else ""))
         if os.name == "nt":
-            os.startfile(path)                      # open the page in the browser
+            os.startfile(BUY_LIST)                  # open the list in the browser
 
 
 def main(argv):
@@ -292,7 +364,7 @@ def main(argv):
         save_manual(rows)
         print(f"{t}: {'watched' if argv[1] == 'add' else 'not watched any more'}")
         return
-    run("--notify" in argv)
+    run("--notify" in argv, allow_deep="--no-deep" not in argv)
 
 
 if __name__ == "__main__":

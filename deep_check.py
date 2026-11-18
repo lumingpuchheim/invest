@@ -191,6 +191,13 @@ PASS only if questions 2 and 3 are "yes". FAIL if either is "no".
 
 
 # ------------------------------------------------------------------ register ---
+def fiscal_year_end(ticker):
+    """End of the latest fiscal year in the screener's figures (no download)."""
+    c = json.loads((CACHE / f"{ticker}.json").read_text())
+    _, years = table(c, "inc")
+    return years[-1] if years else None
+
+
 def done_before(ticker, fye):
     if not REGISTER.exists():
         return None
@@ -212,55 +219,59 @@ def record(ticker, f, answer, tokens):
                     answer.get("cash_in_10_years"), answer.get("reason"), tokens])
 
 
-def main(argv):
-    if len(argv) < 2:
-        print(__doc__); return
-    ticker = argv[1].upper()
+def check(ticker, again=False, brief_only=False):
+    """Run the deep check for one company (or return the earlier answer for the same annual
+    report). Returns the register row as a dict, or None when there is no answer."""
+    ticker = ticker.upper()
     DEEP.mkdir(parents=True, exist_ok=True)
     f = facts(ticker)
     old = done_before(ticker, f["fiscal_year_end"])
-    if old and "--again" not in argv:
-        print(f"{ticker} was checked on {old['checked']} for the {old['fiscal_year_end']} report: "
-              f"{old['verdict']}. {old['reason']}  (use --again to ask again)")
-        return
+    if old and not again:
+        return old
     b = DEEP / f"{ticker}_brief.md"
     b.write_text(brief(ticker, f), encoding="utf-8")
     print(f"Brief: {b}")
-    if "--brief" in argv:
-        return
+    if brief_only:
+        return None
     exe = shutil.which("claude")
     if not exe:
         print("Claude Code is not installed, so the brief was written but not sent.")
-        return
+        return None
     # The brief goes in through standard input: on Windows `claude` is a .cmd file, and a
     # multi-line prompt passed as an argument gets cut at the first line break.
-    print("Asking Claude (a minute or two) ...")
+    print(f"Asking Claude about {ticker} (a minute or two) ...")
     p = subprocess.run([exe, "-p", "--output-format", "json", "--allowedTools", "WebSearch,Read"],
                        input=b.read_text(encoding="utf-8"), capture_output=True, text=True,
                        encoding="utf-8", errors="replace", timeout=900)
     if p.returncode != 0 or not p.stdout.strip():
         print(f"Claude did not answer (exit code {p.returncode}).")
         print((p.stderr or p.stdout or "no message").strip()[:2000])
-        print("If it asks you to sign in: run `claude` once in a terminal and sign in.")
-        return
+        print("If it asks you to sign in: run `claude` once in a terminal, then /login.")
+        return None
     try:
         out = json.loads(p.stdout)
-    except ValueError:
-        print("Claude's reply was not the expected format:\n" + p.stdout[:2000])
-        return
-    text = out.get("result", "")
-    try:
+        text = out.get("result", "")
         answer = json.loads(text[text.find("{"):text.rfind("}") + 1])
     except ValueError:
-        print("Claude answered, but not with the JSON asked for:\n" + text[:2000])
-        return
+        print("Claude's reply was not the JSON asked for:\n" + p.stdout[:2000])
+        return None
     u = out.get("usage", {})
     tokens = sum(u.get(k, 0) for k in ("input_tokens", "output_tokens", "cache_read_input_tokens",
                                         "cache_creation_input_tokens"))
     (DEEP / f"{ticker}.json").write_text(json.dumps({"answer": answer, "usage": u,
                                                       "cost_usd": out.get("total_cost_usd")}, indent=1))
     record(ticker, f, answer, tokens)
-    print(f"{ticker}: {answer['verdict']}. {answer['reason']}  ({tokens:,} tokens)")
+    return done_before(ticker, f["fiscal_year_end"])
+
+
+def main(argv):
+    if len(argv) < 2:
+        print(__doc__); return
+    ticker = argv[1].upper()
+    r = check(ticker, again="--again" in argv, brief_only="--brief" in argv)
+    if r:
+        print(f"{ticker} ({r['fiscal_year_end']} report, checked {r['checked']}): {r['verdict']}. "
+              f"{r['reason']}  ({int(float(r['tokens'] or 0)):,} tokens)")
 
 
 if __name__ == "__main__":
