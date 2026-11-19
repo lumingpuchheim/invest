@@ -58,7 +58,8 @@ The four numbers are at the top of `watch.py` (`WANTED_RETURN`, `MAX_GROWTH`, `M
 that is the point. A price usually falls for a reason, so read the latest report and news before buying.
 
 **Three stages.** 1. The screener: are the past figures excellent? 2. The deep check (`deep_check.py`, run by
-the watch): whose cash is it, does it survive a bad year, will it still earn this cash in 10 years? Every watched
+the watch): Claude is asked one open question, "Check <company> like Buffett. Is it a good company, or is
+the price good?", and searches as it sees fit. Its full answer is kept in `elimination/deep/<TICKER>.md`. Every watched
 company is checked once per annual report, at most `DEEP_CHECKS_PER_RUN` (5) new checks per run: cheap companies
 first, then the best businesses. 3. The price: is it below the buy price, corrected for the shareholders' own
 spare cash (customer money doesn't count)?
