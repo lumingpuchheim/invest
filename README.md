@@ -72,8 +72,9 @@ spare cash (customer money doesn't count)?
 limit is reached and continues on the next run); `python watch.py --no-deep` skips new checks. The deep check needs Claude Code installed and signed in;
 `python deep_check.py TICKER` checks one company by hand.
 
-**Daily, automatically:** double-click `schedule_watch.cmd` once. Windows then runs the watch every weekday
-at 08:40; when a company joins the buy list you get a notification and the list opens.
+**Automatically:** double-click `schedule_watch.cmd` once. Windows then runs the watch every day at 01:00, 06:00
+and 11:00 with up to 10 new deep checks each time (one Claude five-hour window each, mostly while you
+don't chat). When a company joins the buy list you get a notification and the list opens.
 
 ## Rejecting a company
     python screener.py reject KRN.DE "cyclical, depends on one customer"
