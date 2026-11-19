@@ -9,10 +9,10 @@ if not defined PY for /f "delims=" %%p in ('where python') do if not defined PY 
 if not defined PY (echo Python not found. & pause & exit /b 1)
 rem the old single weekday task, if it exists
 schtasks /Delete /TN "Buffett price watch" /F >nul 2>&1
-for %%t in (01:00 06:00 11:00) do (
-  schtasks /Create /F /SC DAILY /ST %%t /TN "Buffett price watch %%t" /TR "\"%PY%\" \"%~dp0watch.py\" --notify --deep 10"
-)
+schtasks /Create /F /SC DAILY /ST 01:00 /TN "Buffett price watch 01h" /TR "\"%PY%\" \"%~dp0watch.py\" --notify --deep 10"
+schtasks /Create /F /SC DAILY /ST 06:00 /TN "Buffett price watch 06h" /TR "\"%PY%\" \"%~dp0watch.py\" --notify --deep 10"
+schtasks /Create /F /SC DAILY /ST 11:00 /TN "Buffett price watch 11h" /TR "\"%PY%\" \"%~dp0watch.py\" --notify --deep 10"
 echo.
 echo Done: the price watch runs every day at 01:00, 06:00 and 11:00, with up to 10 deep checks each time.
-echo To remove them: schtasks /Delete /TN "Buffett price watch 01:00" /F   (same for 06:00 and 11:00)
+echo To remove them: schtasks /Delete /TN "Buffett price watch 01h" /F   (same for 06h and 11h)
 pause
