@@ -219,25 +219,25 @@ def write_page(rows, screen_file, new_below):
         cls = {0: "below", 1: "close", 2: "", 3: "out"}[grp]
         flag = " ★ new" if r["ticker"] in new_below else ""
         if "problem" in r:
-            cells = [lab, r["ticker"], html.escape(r["name"]), html.escape(r["screen_status"]),
+            cells = [lab, r["ticker"], html.escape(r["name"]),
                      "", "", "", "", "", "", "", html.escape(r["problem"])]
         else:
             cells = [lab + flag,
                      f'<a href="https://finance.yahoo.com/quote/{html.escape(r["ticker"])}">{html.escape(r["ticker"])}</a>',
-                     html.escape(r["name"]), html.escape(r["screen_status"]),
+                     html.escape(r["name"]),
                      money(r["price"], r["currency"]), money(r["buy_price"], r["currency"]),
                      dist(r["distance"]),
                      money(r["fair_price"], r["currency"]),
                      f'{r["cash_yield"] * 100:.1f}%', f'{r["growth"] * 100:.0f}%', r["source"],
                      html.escape(r.get("note", ""))]
         trs.append(f'<tr class="{cls}">' + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
-    head = ["", "Ticker", "Company", "Screener status", "Price", "Buy below", "Price vs buy price",
+    head = ["", "Ticker", "Company", "Price", "Buy below", "Price vs buy price",
             "Fair value", "Cash yield today", "Growth used", "Cash from", "Note"]
     n_below = sum(1 for r in rows if label(r)[1] == 0)
     n_close = sum(1 for r in rows if label(r)[1] == 1)
     page = f"""<!doctype html><meta charset="utf-8"><title>Watch {day}</title>
 <style>body{{font:13px system-ui,sans-serif;margin:24px;color:#222}}table{{border-collapse:collapse}}
-td,th{{padding:4px 8px;border-bottom:1px solid #ddd;text-align:right}}td:nth-child(-n+4),th{{text-align:left}}
+td,th{{padding:4px 8px;border-bottom:1px solid #ddd;text-align:right}}td:nth-child(-n+3),td:last-child,th{{text-align:left}}
 th{{background:#f4f4f4;position:sticky;top:0}}tr.below td{{background:#e3f6e3;font-weight:600}}
 tr.close td{{background:#fff7dc}}tr.out td{{color:#999}}p{{color:#555;max-width:950px}}</style>
 <h1>Price watch — {day}</h1>
@@ -250,7 +250,7 @@ read the latest report and news before buying.</p>
 <table><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr>{''.join(trs)}</table>"""
     path.write_text(page, encoding="utf-8")
     with path.with_suffix(".csv").open("w", newline="", encoding="utf-8") as f:
-        keys = ["ticker", "name", "screen_status", "price", "currency", "buy_price", "distance", "fair_price",
+        keys = ["ticker", "name", "price", "currency", "buy_price", "distance", "fair_price",
                 "cash_yield", "growth", "source", "problem"]
         w = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore")
         w.writeheader()
