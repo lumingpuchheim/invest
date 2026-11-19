@@ -29,7 +29,10 @@ HERE = Path(__file__).resolve().parent
 CACHE = HERE / "data" / "cache"
 DEEP = HERE / "elimination" / "deep"
 REGISTER = DEEP / "checks.csv"
-METHOD = "open2"          # the open "like Buffett" question, verdict on the business only (2026-11-19)
+MODEL = "opus"            # the model to ask; "sonnet" is faster and uses less of your plan
+METHOD = "chat"           # asked like the chat: your question, research instructions instead of
+                          # Claude Code's programming ones (2026-11-19)
+_OLD_METHOD = "open2"          # the open "like Buffett" question, verdict on the business only (2026-11-19)
                           # older rows: "open" (verdict let a cheap price count) and the narrow 3 questions
 SCREENS = HERE / "screens"
 REPORTS = HERE / "elimination" / "annual_reports"
@@ -140,18 +143,38 @@ def money(v, cur):
     return f"{v / 1e9:,.1f} bn {cur}" if abs(v) >= 1e9 else f"{v / 1e6:,.0f} m {cur}"
 
 
+import re
+_LEGAL = re.compile(r"[,.]?\s+(inc|corp|corporation|company|co|plc|ltd|limited|ag|se|sa|s\.a|asa|ab|nv|n\.v|"
+                    r"spa|s\.p\.a|holdings?|group|nyrt|oyj|a/s|gmbh|kgaa|s\.a\.p\.i\. de c\.v)\.?$", re.I)
+
+
+def common_name(name):
+    """'American Express Company' -> 'American Express', 'Waberer's International Nyrt.' -> 'Waberer's International'."""
+    n = (name or "").strip()
+    while True:
+        m = _LEGAL.sub("", n)
+        if m == n:
+            return n
+        n = m.strip()
+
+
 def brief(ticker, f):
-    """The question, as open as possible: "like Buffett" lets the model bring the whole method
-    (owners, moat, management, politics, price). No figures and no opinion are handed over,
-    so nothing steers the answer. Only the last line has a fixed form, for the program."""
+    """Your question, as you would type it in the chat."""
+    country = f.get("country")
+    return (f"Check the company {common_name(f['name'])}{' (' + country + ')' if country else ''} like Buffett. "
+            f"Is it a good company, or is the price good?\n")
+
+
+def system_prompt(f):
+    """Replaces Claude Code's own (programming) instructions, so it works like the chat:
+    research the company, answer in plain language, and end with one line for the program."""
     cur = f["currency"]
-    where = ", ".join(x for x in (f.get("country"), f.get("industry")) if x)
-    return f"""Check {f['name']} (ticker {ticker}{', ' + where if where else ''}) like Buffett.
-Is it a good company, or is the price good?
+    return f"""You are Claude, answering a private investor's question about a listed company.
+Today is {dt.date.today().isoformat()}. Research the company on the web as you see fit (current news,
+its reports, its owners and management), then answer in plain language, the way a knowledgeable
+analyst would talk to a friend. Be concise.
 
-Today is {dt.date.today().isoformat()}.
-
-At the very end, after your answer, add one line of JSON in exactly this form, so a program can read it:
+After your answer, add one line of JSON in exactly this form, so a program can read it:
 {{"verdict": "<PASS, FAIL or UNSURE>", "own_spare_cash": <number>, "reason": "<text>"}}
 - verdict: judge the business only, not the price (the price is checked separately).
   "PASS" if Buffett would want to own this business, whatever its price; "FAIL" if not (a cheap
@@ -221,10 +244,16 @@ def check(ticker, again=False, brief_only=False):
         return None
     # The brief goes in through standard input: on Windows `claude` is a .cmd file, and a
     # multi-line prompt passed as an argument gets cut at the first line break.
-    print(f"Asking Claude about {ticker} (a minute or two) ...")
-    p = subprocess.run([exe, "-p", "--output-format", "json", "--allowedTools", "WebSearch,WebFetch"],
+    sp = DEEP / "_system_prompt.md"
+    sp.write_text(system_prompt(f), encoding="utf-8")
+    print(f"Asking Claude ({MODEL}): {b.read_text(encoding='utf-8').strip()}")
+    t0 = dt.datetime.now()
+    p = subprocess.run([exe, "-p", "--output-format", "json", "--model", MODEL,
+                        "--system-prompt-file", str(sp), "--allowedTools", "WebSearch,WebFetch"],
                        input=b.read_text(encoding="utf-8"), capture_output=True, text=True,
                        encoding="utf-8", errors="replace", timeout=1800)
+    seconds = (dt.datetime.now() - t0).seconds
+    print(f"  answered in {seconds // 60} min {seconds % 60} s")
     if p.returncode != 0 or not p.stdout.strip():
         msg = p.stdout or p.stderr or ""
         try:
