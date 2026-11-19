@@ -29,7 +29,8 @@ HERE = Path(__file__).resolve().parent
 CACHE = HERE / "data" / "cache"
 DEEP = HERE / "elimination" / "deep"
 REGISTER = DEEP / "checks.csv"
-METHOD = "open"           # the open "like Buffett" question (2026-11-19); older rows: narrow 3 questions
+METHOD = "open2"          # the open "like Buffett" question, verdict on the business only (2026-11-19)
+                          # older rows: "open" (verdict let a cheap price count) and the narrow 3 questions
 SCREENS = HERE / "screens"
 REPORTS = HERE / "elimination" / "annual_reports"
 MAX_SEARCHES = 2
@@ -152,8 +153,9 @@ Today is {dt.date.today().isoformat()}.
 
 At the very end, after your answer, add one line of JSON in exactly this form, so a program can read it:
 {{"verdict": "<PASS, FAIL or UNSURE>", "own_spare_cash": <number>, "reason": "<text>"}}
-- verdict: "PASS" if it is a good company you would want to own at the right price, "FAIL" if not,
-  "UNSURE" if you cannot tell.
+- verdict: judge the business only, not the price (the price is checked separately).
+  "PASS" if Buffett would want to own this business, whatever its price; "FAIL" if not (a cheap
+  but ordinary business is "FAIL"); "UNSURE" if you cannot tell.
 - own_spare_cash: the shareholders' own cash minus all debt, in {cur} (the currency of its annual
   reports), as a plain number; negative if the debt is larger. Money that belongs to customers does not count.
 - reason: one or two plain sentences.
