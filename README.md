@@ -169,3 +169,13 @@ Next week's screen then hides what was eliminated and lists the survivors separa
 - Free Yahoo data covers only about 4 years of annual reports, not 10, and is sometimes
   wrong or missing for small companies. Treat the list as a place to start reading, not a verdict.
 - It finds good economics. It can't judge the moat or management, so that's your job.
+
+## Known issues
+
+- **Growing customer money inflates the cash flow (watch).** For companies that hold customers' money
+  (payment firms like Wise, platforms like PDD, contractors, travel agencies), the yearly growth of those
+  balances counts as operating cash flow. Free cash flow can then be many times the profit (Wise: about
+  $7.5bn against $0.5bn profit in 2026), and the watch's buy price comes out far too high. It lasts only as
+  long as the customer base keeps growing, and nobody knows for how long. Treat a very low price/buy-price
+  ratio for such companies with suspicion. (The deep check's spare-cash figure corrects the cash pile,
+  not this yearly inflow.)
