@@ -5,6 +5,11 @@
 The plan only finds the bottleneck. Whether to buy is a separate decision.
 Everything is done by searching and reading what is published.
 
+## One order, one result
+"Run the plan for X" is the whole order. Follow every trail to its end without asking and without handing a trail back.
+The answer is finished: the companies (several are fine), best first, or "nothing found", each with the reason.
+Trails that end without a name go into the notes.
+
 ## Steps
 
 **1. Collect the crying.** Nobody picks the product or the industry, the sources name it:
