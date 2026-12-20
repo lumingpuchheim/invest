@@ -31,6 +31,10 @@ log, start with 1. A missed week therefore skips nothing.
 7. Recheck every open lead.
 8. Write the results to the log and commit.
 
+**One run a day at most.** If `runs/<today>.md` already exists, stop at once and write nothing.
+On 20 Dec 2026 only the run started by hand counts (its start message says "manual first run");
+the scheduled 9:40 run that day stops at once without searching or writing.
+
 **At most one new lead a week. "Nothing found" is a normal result and is logged too.**
 
 ## Sources
