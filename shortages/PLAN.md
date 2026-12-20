@@ -102,8 +102,10 @@ The estimated chance and the reason are written **before** the result is known a
 
 ## Still open
 
-- **TED isn't reachable for Claude yet.** `api.ted.europa.eu` must be allowed on the Claude website under
-  Settings > Capabilities, then tested. The weekly run can start without it.
+- **TED works through normal web search and page reading, no setting needed** (tested 20 Dec 2026: notices with
+  "no tenders received" can be found and read). The search is incomplete: it can't count all bids or compare
+  bidder numbers with last year. That would need TED's own search service (`api.ted.europa.eu`), only worth
+  setting up if TED turns out to give good leads.
 - **The weekly run needs access to this log:** either this computer is on and connected at that time,
   or Claude gets write access to the GitHub repo.
 - The weekly task itself has not been created.
