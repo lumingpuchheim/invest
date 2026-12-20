@@ -1,0 +1,38 @@
+product,input,role,status,source,where,checked_on
+transformer,electrical steel,material,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 2-13,2026-12-20
+transformer,copper winding wire,material,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 3, 7, 11",2026-12-20
+transformer,bushing,part,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 3, 11, 17",2026-12-20
+transformer,tap changer,part,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 3, 7, 11, 17",2026-12-20
+transformer,pressboard,material,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 3-4, 17",2026-12-20
+transformer,kraft paper,material,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 3-4,2026-12-20
+transformer,insulating oil,material,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 4-8,2026-12-20
+transformer,steel tank,part,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 3, 9, 11",2026-12-20
+transformer,"radiators, pumps and fans",part,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 3-4, 9",2026-12-20
+transformer,monitoring system,part,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,"p. 4, 10",2026-12-20
+transformer,winding machine,machine,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 9,2026-12-20
+transformer,core cutting and stacking machine,machine,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 9-10,2026-12-20
+transformer,drying and vacuum oil-filling equipment,machine,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 10,2026-12-20
+transformer,high-voltage test equipment,machine,checked,https://docs.nlr.gov/docs/fy26osti/96742.pdf,p. 9-10,2026-12-20
+bushing,hollow insulator,part,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,,2026-12-20
+bushing,kraft paper,material,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,oil type,2026-12-20
+bushing,crepe paper,material,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,resin type,2026-12-20
+bushing,aluminium foil,material,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,,2026-12-20
+bushing,epoxy resin,material,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,resin type,2026-12-20
+bushing,insulating oil,material,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,oil type,2026-12-20
+bushing,conductor rod,part,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,,2026-12-20
+bushing,winding machine,machine,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,"special, dust-free room",2026-12-20
+bushing,drying autoclave,machine,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,7 to 15 days per batch,2026-12-20
+bushing,high-voltage test equipment,machine,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,test hall,2026-12-20
+hollow insulator,glass fibre,material,checked,US patent 7943853,composite type,2026-12-20
+hollow insulator,epoxy resin,material,checked,US patent 7943853,composite type,2026-12-20
+hollow insulator,silicone rubber,material,checked,US patent 7943853,composite type,2026-12-20
+hollow insulator,aluminium flange,part,checked,US patent 7943853,composite type,2026-12-20
+hollow insulator,porcelain,material,checked,https://frontiermap.substack.com/p/transformer-bushings-the-paper-core,porcelain type,2026-12-20
+hollow insulator,filament winding machine,machine,assumed,,,
+hollow insulator,rubber injection machine,machine,checked,US patent 7728230,,2026-12-20
+silicone rubber,aluminium hydroxide,material,checked,US patent 7728230,filler,2026-12-20
+silicone rubber,fumed silica,material,checked,US patent 7728230,"""white carbon black""",2026-12-20
+tap changer,diverter switch,part,checked,https://www.manualslib.com/manual/2616554/Abb-Vucg-N.html?page=6,,2026-12-20
+tap changer,tap selector,part,checked,https://www.manualslib.com/manual/2616554/Abb-Vucg-N.html?page=6,,2026-12-20
+tap changer,motor drive,part,checked,https://www.manualslib.com/manual/2616554/Abb-Vucg-N.html?page=6,,2026-12-20
+diverter switch,vacuum interrupter,part,checked,https://new.abb.com/news/detail/49370/new-vacuum-on-load-tap-changer-portfolio,vacuum types only,2026-12-20
