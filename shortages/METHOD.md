@@ -7,8 +7,12 @@ Everything is done by searching and reading what is published.
 
 ## Steps
 
-**1. Collect the crying.** About 10 fresh complaints "we can't get X", from people who need X.
-Any industry, last three months, in English, German, Chinese, Japanese and Korean. At most three from chips and AI.
+**1. Collect the crying.** Nobody picks the product or the industry, the sources name it:
+- surveys across all industries: US ISM (goods in short supply), ifo (industries short of material), SEMI (electronics);
+- searches for the complaint only ("can't get", "production stopped, part missing"), without any product or industry,
+  in English, German, Chinese, Japanese and Korean.
+
+Follow what is new or rising compared with the month before. Last three months only. Skip what everyone already writes about.
 
 **2. Find who makes X,** and search each maker by name. What does it say about deliveries?
 
@@ -39,9 +43,9 @@ If the reason it can't deliver stays unknown, say so.
 - New links go into the network, so nothing is looked up twice.
 - Silent makers stay on a list and are searched again in the next run.
 
-## Silent points to look at first (from the second run, 20 Dec 2026)
-1. Zinc selenide optics for CO2 lasers: who is late, and why?
-2. Cover glass for satellites: is anyone really waiting?
+## Silent points to look at first (from the third run, 20 Dec 2026)
+1. Ceramic housings for crystal timing parts: is a second crystal maker waiting? How long?
+2. Zinc selenide optics for CO2 lasers: who is late, and why?
 3. The bought-in parts of VAT's vacuum valves: which one is short?
 4. Precision motors and drivers from Japan: which maker?
-5. Insulators for transformer bushings.
+5. Cover glass for satellites: is anyone really waiting?
