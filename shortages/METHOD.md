@@ -23,6 +23,12 @@ Follow what is new or rising compared with the month before. Last three months o
 | "We can't make more" | bottleneck found, but a talking one |
 | nothing | **candidate: go to step 3** |
 
+**Is X the maker's main product?** Check this first, before any further search: at least about half of its sales.
+- Yes: keep going.
+- No: drop the company, but follow the chain. Its supplier may be a small company that makes only the missing part.
+- Not published: say so and give the best estimate with its source.
+- Not listed on a stock exchange: note it, and follow the chain.
+
 **3. Ask the neighbours of the silent maker.** Search its customers, competitors and own suppliers by name.
 - Are at least two customers crying, independently of each other?
 - Why can't it deliver?
@@ -34,7 +40,7 @@ Follow what is new or rising compared with the month before. Last three months o
 **4. If nobody names the maker or the part,** use the network: what goes into the product, and who makes each part?
 Cross out every maker that can deliver. Look at who is left.
 
-**5. Name the result.** One maker, or "one of these", with the reason and the sources for each. Never a guess.
+**5. Name the result.** Only companies whose main product is the scarce one. One maker, or "one of these", with the reason and the sources for each. Never a guess.
 If the reason it can't deliver stays unknown, say so.
 
 ## After each run
