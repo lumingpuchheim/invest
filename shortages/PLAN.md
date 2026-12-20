@@ -1,6 +1,6 @@
 # Shortage search: plan
 
-Status: first run on 20 Dec 2026, then every Sunday at 9:40 (Athens time) from 27 Dec 2026, on this computer.
+Status: **stopped on 20 Dec 2026, weekly task paused.** Replaced by the draft in `METHOD.md`. Kept as a record.
 
 ## The idea
 
