@@ -1,6 +1,6 @@
 # Shortage search: plan
 
-Status: plan only. Nothing runs automatically yet.
+Status: first run on 20 Dec 2026, then every Sunday at 9:40 (Athens time) from 27 Dec 2026, on this computer.
 
 ## The idea
 
@@ -12,14 +12,15 @@ That is a guess until the log proves it. **Paper only: no money until the test b
 
 One group of industries, so each group comes back every four weeks and is compared with its own last run.
 
-| Week | Industries | First run |
-|---|---|---|
-| 1 | power grid, cables, heavy electrical | 27 Dec 2026 |
-| 2 | chemicals, plastics, glass, ceramics | 3 Jan 2027 |
-| 3 | machines, castings, bearings, aircraft and defence parts | 10 Jan 2027 |
-| 4 | medical, food, farming, building materials | 17 Jan 2027 |
+| Group | Industries |
+|---|---|
+| 1 | power grid, cables, heavy electrical |
+| 2 | chemicals, plastics, glass, ceramics |
+| 3 | machines, castings, bearings, aircraft and defence parts |
+| 4 | medical, food, farming, building materials |
 
-Then week 1 again on 24 Jan 2027, and so on.
+**Which group is next:** the one after the group on the last line of `leads.csv`; after 4 comes 1; with an empty
+log, start with 1. A missed week therefore skips nothing.
 
 1. Read the log: what was already known, and which leads are open.
 2. Search the early sources for this week's industries, in English, German and Chinese.
@@ -78,7 +79,12 @@ Not used: LinkedIn, WeChat and other closed groups.
 
 ## The log
 
-`leads.csv`, one line per lead, plus one line for each week with nothing found (status `none`).
+`leads.csv`, one line per lead, plus one line for each run with nothing found (status `none`).
+The `industry` column starts with the group number, e.g. `1 power grid`.
+
+`runs/<date>.md` holds each run's notes: every specific complaint found, with the waiting time, source and date,
+what was dropped and why. The next run of the same group compares against it.
+
 The estimated chance and the reason are written **before** the result is known and never changed afterwards.
 
 - **The bet:** within 12 months of the log date the stock, dividends included, beats the MSCI World
@@ -86,7 +92,7 @@ The estimated chance and the reason are written **before** the result is known a
 - `chance_pct` is the estimated chance of exactly that.
 - **Status:** `open`, `won`, `lost`, or `none`. A bankrupt or delisted company counts with what
   shareholders actually got. A lead that turns out wrong stays in the log until its 12 months are over.
-- Leads that fail a test aren't logged as bets, only named in the weekly commit message.
+- Leads that fail a test aren't logged as bets, only named in that run's notes.
 
 ## From paper to money
 
@@ -106,6 +112,4 @@ The estimated chance and the reason are written **before** the result is known a
   "no tenders received" can be found and read). The search is incomplete: it can't count all bids or compare
   bidder numbers with last year. That would need TED's own search service (`api.ted.europa.eu`), only worth
   setting up if TED turns out to give good leads.
-- **The weekly run needs access to this log:** either this computer is on and connected at that time,
-  or Claude gets write access to the GitHub repo.
-- The weekly task itself has not been created.
+- **The weekly run needs this computer on, with the Claude app open.** If it is off, the run is late or skipped.
