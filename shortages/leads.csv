@@ -1,1 +1,2 @@
 id,logged_on,status,industry,missing_part,buyers_complaining,company,ticker,price,currency,chance_pct,reason,warnings,sources,result_date,result_vs_msci_world_pct
+1,2026-12-20,none,1 power grid,,,,,,,,"Baseline run, no company passed all tests; see runs/2026-12-20.md",TED result notices could not be read,runs/2026-12-20.md,,
