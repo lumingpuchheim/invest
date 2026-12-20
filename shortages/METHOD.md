@@ -47,6 +47,7 @@ If the reason it can't deliver stays unknown, say so.
 
 - Notes in `runs/<date>.md`: every chain, where it ended and why.
 - New links go into the network, so nothing is looked up twice.
+- Every result goes into `leads.csv` with status "candidate", the date and the share price of that day. `CHECK.md` then checks it every month.
 - Silent makers stay on a list and are searched again in the next run.
 
 ## Silent points to look at first (from the third run, 20 Dec 2026)
