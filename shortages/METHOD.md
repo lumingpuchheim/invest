@@ -39,8 +39,9 @@ If the reason it can't deliver stays unknown, say so.
 - New links go into the network, so nothing is looked up twice.
 - Silent makers stay on a list and are searched again in the next run.
 
-## Silent points to look at first (from 20 Dec 2026)
-
-1. The Japanese core part for laser machines: 40 months' wait, part and maker not named.
-2. Vacuum valves for chip machines: 16 to 18 months' wait.
-3. Insulators for transformer bushings.
+## Silent points to look at first (from the second run, 20 Dec 2026)
+1. Zinc selenide optics for CO2 lasers: who is late, and why?
+2. Cover glass for satellites: is anyone really waiting?
+3. The bought-in parts of VAT's vacuum valves: which one is short?
+4. Precision motors and drivers from Japan: which maker?
+5. Insulators for transformer bushings.
