@@ -1,6 +1,6 @@
 # The check: were we right, and what did we miss?
 
-Once a month, takes no input. The check only writes numbers and codes into tables; `score.py` turns them into verdicts and charts
+Once a week (Monday), takes no input. The check only writes numbers and codes into tables; `score.py` turns them into verdicts and charts
 (`score.html`). Nobody reads the notes in `runs/` for the check.
 
 ## The tables
@@ -8,7 +8,7 @@ Once a month, takes no input. The check only writes numbers and codes into table
 |---|---|---|
 | `parts.csv` | part a run looked at, with its decision | each run |
 | `claims.csv` | part we call a bottleneck; company filled = we say it lives from the part, empty = no listed company does | each run |
-| `verdicts.csv` | claim and monthly check | the check |
+| `verdicts.csv` | claim and weekly check | the check |
 | `misses.csv` | new big shortage | the check |
 
 Codes in `parts.csv` decision: `candidate` (bottleneck with a company to buy), `real_no_company` (bottleneck, no listed company lives from it),

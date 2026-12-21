@@ -55,7 +55,7 @@ If the reason it can't deliver stays unknown, say so.
 - Every part the run looked at: one row in `parts.csv` with its decision code (codes in `CHECK.md`).
 - Every bottleneck the run claims (decision `candidate` or `real_no_company`): one row in `claims.csv`. For `candidate` with the company,
   ticker, closing price, currency, its date, and URTH's closing price that day; for `real_no_company` the company columns stay empty.
-  `CHECK.md` checks the bottleneck and the company claim every month.
+  `CHECK.md` checks the bottleneck and the company claim every week.
 - Only codes and values in these tables; explanations stay in the notes.
 - Silent makers stay on a list and are searched again in the next run.
 
