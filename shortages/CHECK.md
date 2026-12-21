@@ -1,6 +1,8 @@
 # The check: were we right, and what did we miss?
 
-Two parts, both once a month:
+Two parts, both once a month.
+Every line of leads.csv makes two claims: the part is a bottleneck, and either "this company lives from it" (company_claim "named")
+or "no listed company lives from it" (company_claim "none listed found"). Both can be proven wrong.
 - **Part A, false alarms:** start from our list, look in the news.
 - **Part B, misses:** start from the news, look in our list.
 
@@ -21,15 +23,28 @@ Runs by itself once a month. By hand: write "check the candidates".
    - one or two: **undecided**, check again next month
    - none: **not yet**, check again next month
    - still fewer than three 12 months after `logged_on`: **not confirmed**. That doesn't prove there was no shortage.
-4. Look up the share price and the change since the starting price, adjusted for splits. It doesn't decide the verdict.
+   - the articles show three or more sites already called it scarce before `logged_on`: **known before**. Final; counts neither right nor wrong.
+4. Only if there is a company: look up the share price and the change since the starting price, adjusted for splits. It doesn't decide the verdict.
+5. **Company verdict**, only for company_claim "none listed found", and only once the verdict is right.
+   Read the articles counted in step 2 for who makes the part. For each maker named:
+   - listed on a stock market on `logged_on`, the part about half of its sales or more, and searchable by name then: **wrong: <maker>**.
+     We missed a company we could have bought (like a level 2 miss in part B).
+   - listed only after `logged_on`: **new listing: <maker>**. Not our mistake, but a fresh chance: say so in the report.
+   - not listed, or the part is a small share of its sales: **held**.
+   - share of sales can't be found: **unclear**. Never guess.
+   - no maker named: **open**, look again next month; 12 months after `logged_on`: **open, no maker named**.
 
 **Control, once per run, for both parts:** do the same search for a bottleneck everybody knows at that time. If it finds nothing,
 the search isn't working: give no verdicts.
 
 ## Where the results of part A go
 - `checks.csv`: one new line per candidate and run. Old lines are never changed.
-- `leads.csv`: only when the verdict is final (right or not confirmed): set status to it and fill in result_date. Nothing else is changed.
-- The score so far: how many right, how many not confirmed, how many open.
+- `checks.csv`: the company verdict goes in the column company_verdict.
+- `leads.csv`: only when the verdict is final (right, not confirmed or known before): set status to it and fill in result_date.
+  For company_claim "none listed found": fill in company_result once the company verdict is final (wrong, new listing, held, or open, no maker named). Nothing else is changed.
+- The score so far, two separate counts:
+  bottleneck: right, not confirmed, known before, open;
+  no company: held, wrong, new listing, unclear, open.
 
 ## Tried on 20 Dec 2026
 | Product | Well-known news sites |
