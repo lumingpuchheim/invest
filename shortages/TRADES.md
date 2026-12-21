@@ -7,6 +7,8 @@ Once a week (Tuesday), takes no input. Paper only: nothing is ever bought or sol
 - **Sell** it at the closing price of the check day on which its bottleneck becomes `right`, `known_before` or `not_confirmed`
   (if the stock exchange was closed that day, the last trading day before). That is when our head start is gone.
 - **Each pick is bought once.** After the sell it is never bought again. A new buy only comes from a new claim.
+- **The result is shown separately for each reason of the sale** (right, known_before, not_confirmed): only `right` tests the method,
+  the others show luck or a late start.
 - **Result:** the share's change minus the change of the MSCI World ETF URTH (USD) over the same days. Fixed once sold.
 
 **Steps**

@@ -33,7 +33,7 @@ For every row of `claims.csv`, add one row to `verdicts.csv` (checked_on, claim_
   `maker_share_pct` = the part's share of the maker's sales in %. Unknown: leave empty, never guess.
   Several makers: one row each.
 
-score.py decides: bottleneck `right` (3+ after), `known_before` (3+ before), `not_confirmed` (under 3 after 12 months), else `open`.
+score.py decides: bottleneck `right` (3+ after), `known_before` (3+ before), `not_confirmed` (under 3 after 6 months, two quarterly reports), else `open`.
 no company: `wrong` (listed, part 50 %+), `new_listing`, `held` (not listed or under 50 %), `unclear`, `open`, or `not_tested` while the bottleneck isn't right.
 Prices are not part of the check: see `TRADES.md`.
 

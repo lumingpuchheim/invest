@@ -7,7 +7,7 @@ Each row of claims.csv is a part we call a bottleneck. Company filled: we say th
 Company empty: we say no listed company lives from it.
 Rules (the same as in CHECK.md):
 - bottleneck: 3+ well-known news sites before the claim date -> known_before; 3+ after -> right;
-  otherwise not_confirmed 12 months after the claim, before that open.
+  otherwise not_confirmed 6 months after the claim (two quarterly reports), before that open.
 - no company, tested only once its bottleneck is right: no maker named -> open; maker listed only later -> new_listing;
   listed and the part at least 50 % of its sales -> wrong; not listed, or under 50 % -> held; listed, share unknown -> unclear.
 - pick, paper trade in trades.csv: buy at the close of the first trading day after the claim, once per claim, never again.
@@ -22,6 +22,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TODAY = date.today().isoformat()
 FINAL = ("right", "known_before", "not_confirmed")
+LIMIT = 6  # months until an unconfirmed claim counts as wrong
 
 
 def read(name):
@@ -66,7 +67,7 @@ def bottleneck(c, day):
         return "known_before"
     if after is not None and after >= 3:
         return "right"
-    return "not_confirmed" if months(c["claimed_on"], day) >= 12 else "open"
+    return "not_confirmed" if months(c["claimed_on"], day) >= LIMIT else "open"
 
 
 def final_day(c):
@@ -137,6 +138,10 @@ now_b = over_time[TODAY]
 now_n = Counter(none_listed(c, TODAY) for c in claims if not c["company"])
 pk = [(c, *trade(c)) for c in claims if c["company"]]
 sold = [p[4] for p in pk if p[1] == "sold"]
+by_reason = {}
+for p in pk:
+    if p[1] == "sold":
+        by_reason.setdefault(p[3]["reason"] or "?", []).append(p[4])
 miss = Counter(m["result"] for m in misses if m["result"] != "old_news")
 
 
@@ -202,7 +207,9 @@ def line(counter, order):
     return ", ".join(f"{s.replace('_', ' ')} {counter[s]}" for s in order if counter[s]) or "nothing yet"
 
 
-trade_line = (f"{len(sold)} sold, on average {sum(sold) / len(sold):+.1f} % against the market; " if sold else "none sold yet; ") + \
+trade_line = (f"{len(sold)} sold, on average {sum(sold) / len(sold):+.1f} % against the market"
+              + "".join(f" ({r}: {len(v)}, {sum(v) / len(v):+.1f} %)" for r, v in sorted(by_reason.items())) + "; "
+              if sold else "none sold yet; ") + \
              f"{sum(p[1] == 'holding' for p in pk)} holding, {sum(p[1] == 'not bought yet' for p in pk)} not bought yet"
 imgs = "".join(f"<h2>{html.escape(t)}</h2><img src='data:image/png;base64,{b}'>" for t, b in charts())
 page = f"""<!doctype html><meta charset="utf-8"><title>Shortage search: score</title>
