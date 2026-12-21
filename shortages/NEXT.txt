@@ -1,0 +1,2 @@
+Industry: power grid
+For this run: don't read manuals, studies, patents or makers' parts lists to find out what goes into a product (skip step 4 of the plan). Follow only the complaints and the parts they name. The network files may still be used for what is already in them.
