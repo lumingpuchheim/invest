@@ -2,10 +2,12 @@
 
     python score.py
 
+Each row of claims.csv is a part we call a bottleneck. Company filled: we say this company lives from it (a pick).
+Company empty: we say no listed company lives from it.
 Rules (the same as in CHECK.md):
-- bottleneck claim: 3+ well-known news sites before the claim date -> known_before; 3+ after -> right;
+- bottleneck: 3+ well-known news sites before the claim date -> known_before; 3+ after -> right;
   otherwise not_confirmed 12 months after the claim, before that open.
-- none_listed claim, tested only once its bottleneck is right: no maker named -> open; maker listed only later -> new_listing;
+- no company, tested only once its bottleneck is right: no maker named -> open; maker listed only later -> new_listing;
   listed and the part at least 50 % of its sales -> wrong; not listed, or under 50 % -> held; listed, share unknown -> unclear.
 - pick: share price change against the MSCI World ETF (URTH, in USD) since the start price. Currencies are not converted.
 """
@@ -57,12 +59,8 @@ def bottleneck(c, day):
     return "not_confirmed" if months(c["claimed_on"], day) >= 12 else "open"
 
 
-def partner(c, kind):
-    return next(x for x in claims if x["part_id"] == c["part_id"] and x["claim"] == kind)
-
-
 def none_listed(c, day):
-    if bottleneck(partner(c, "bottleneck"), day) != "right":
+    if bottleneck(c, day) != "right":
         return "not_tested"
     v = latest(c["claim_id"], day)
     if not v or not v["maker"]:
@@ -94,11 +92,11 @@ M_ORDER = ["found", "found_no_company", "1a", "1b", "2", "3", "not_knowable", "u
 COL = {"right": "#2e7d32", "known_before": "#9e9e9e", "not_confirmed": "#c62828", "open": "#90caf9",
        "held": "#2e7d32", "wrong": "#c62828", "new_listing": "#f9a825", "unclear": "#bdbdbd", "not_tested": "#e0e0e0"}
 
-bott = [c for c in claims if c["claim"] == "bottleneck"]
+bott = claims
 over_time = OrderedDict((d, Counter(bottleneck(c, d) for c in bott if c["claimed_on"] <= d)) for d in days)
 now_b = over_time[TODAY]
-now_n = Counter(none_listed(c, TODAY) for c in claims if c["claim"] == "none_listed")
-pk = [(c, *pick(c, TODAY)) for c in claims if c["claim"] == "pick"]
+now_n = Counter(none_listed(c, TODAY) for c in claims if not c["company"])
+pk = [(c, *pick(c, TODAY)) for c in claims if c["company"]]
 miss = Counter(m["result"] for m in misses if m["result"] != "old_news")
 
 
@@ -148,15 +146,14 @@ def charts():
 def table():
     rows = []
     for c in claims:
-        if c["claim"] == "bottleneck":
-            s = bottleneck(c, TODAY)
-        elif c["claim"] == "none_listed":
+        b = bottleneck(c, TODAY)
+        if not c["company"]:
             s = none_listed(c, TODAY)
         else:
             _, stock, rel = next(p for p in pk if p[0] is c)
             s = "no price checked yet" if rel is None else f"share {stock:+.1f} %, vs market {rel:+.1f} %"
         rows.append(f"<tr><td>{c['claim_id']}</td><td>{c['claimed_on']}</td><td>{html.escape(c['industry'])}</td>"
-                    f"<td>{html.escape(c['part'])}</td><td>{c['claim']}</td><td>{html.escape(c['company'])}</td><td>{s}</td></tr>")
+                    f"<td>{html.escape(c['part'])}</td><td>{b}</td><td>{html.escape(c['company']) or 'none listed'}</td><td>{s}</td></tr>")
     return "\n".join(rows)
 
 
@@ -175,7 +172,7 @@ h2{{font-size:16px;margin-top:28px}}img{{max-width:100%}}</style>
 <b>'No listed company' claims:</b> {line(now_n, N_ORDER)}.<br>
 <b>Misses:</b> {line(miss, M_ORDER)}.</p>
 <p>Most claims only get a verdict after some months; a real hit rate needs about a year.</p>
-{imgs}<h2>All claims</h2><table><tr><th>id</th><th>date</th><th>industry</th><th>part</th><th>claim</th><th>company</th><th>now</th></tr>
+{imgs}<h2>All claims</h2><table><tr><th>id</th><th>date</th><th>industry</th><th>part</th><th>bottleneck</th><th>company</th><th>company result</th></tr>
 {table()}</table>"""
 (HERE / "score.html").write_text(page, encoding="utf-8")
 print("bottleneck:", line(now_b, B_ORDER))

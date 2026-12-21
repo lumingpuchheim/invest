@@ -1,31 +1,16 @@
-claim_id,part_id,claimed_on,industry,part,claim,company,ticker,start_price,currency,price_date,index_start,index_date
-C001,P028,2026-12-20,electronics,zinc selenide optics for CO2 lasers,bottleneck,,,,,,,
-C002,P028,2026-12-20,electronics,zinc selenide optics for CO2 lasers,pick,Sumitomo Electric,5802.T,1520,JPY,2026-12-18,195.71,2026-12-18
-C003,P036,2026-12-20,electronics,ceramic housings for crystal timing parts,bottleneck,,,,,,,
-C004,P036,2026-12-20,electronics,ceramic housings for crystal timing parts,pick,Sanhuan (Chaozhou Three-Circle),6951.HK,57.40,HKD,2026-12-18,195.71,2026-12-18
-C005,P042,2026-12-20,defence,image intensifier tubes for night vision,bottleneck,,,,,,,
-C006,P042,2026-12-20,defence,image intensifier tubes for night vision,pick,Exosens,EXENS.PA,65.60,EUR,2026-12-18,195.71,2026-12-18
-C007,P049,2026-12-20,defence,infrared lenses for drones and missiles,bottleneck,,,,,,,
-C008,P049,2026-12-20,defence,infrared lenses for drones and missiles,pick,LightPath Technologies,LPTH,7.27,USD,2026-12-18,195.71,2026-12-18
-C009,P053,2026-12-20,defence,rocket motor nozzles,bottleneck,,,,,,,
-C010,P053,2026-12-20,defence,rocket motor nozzles,none_listed,,,,,,,
-C011,P057,2026-12-20,defence,ball screws for missile steering,bottleneck,,,,,,,
-C012,P057,2026-12-20,defence,ball screws for missile steering,none_listed,,,,,,,
-C013,P058,2026-12-20,defence,special heat-resistant steel for ball screws,bottleneck,,,,,,,
-C014,P058,2026-12-20,defence,special heat-resistant steel for ball screws,none_listed,,,,,,,
-C015,P060,2026-12-20,defence,thermal batteries for missiles,bottleneck,,,,,,,
-C016,P060,2026-12-20,defence,thermal batteries for missiles,none_listed,,,,,,,
-C017,P061,2026-12-20,defence,small jet engines for strike drones,bottleneck,,,,,,,
-C018,P061,2026-12-20,defence,small jet engines for strike drones,none_listed,,,,,,,
-C019,P064,2026-12-20,defence,samarium cobalt magnets,bottleneck,,,,,,,
-C020,P064,2026-12-20,defence,samarium cobalt magnets,none_listed,,,,,,,
-C021,P065,2026-12-20,defence,155 mm gun barrels,bottleneck,,,,,,,
-C022,P065,2026-12-20,defence,155 mm gun barrels,none_listed,,,,,,,
-C023,P066,2026-12-20,defence,"castings, forgings and special fasteners for defence",bottleneck,,,,,,,
-C024,P066,2026-12-20,defence,"castings, forgings and special fasteners for defence",none_listed,,,,,,,
-C025,P070,2026-12-20,steel,large steel beams for US buildings,bottleneck,,,,,,,
-C026,P070,2026-12-20,steel,large steel beams for US buildings,pick,Yamato Kogyo,5444.T,11170,JPY,2026-12-18,195.71,2026-12-18
-C027,P074,2026-12-20,steel,"US steel plate, 1/4 inch",bottleneck,,,,,,,
-C028,P074,2026-12-20,steel,"US steel plate, 1/4 inch",none_listed,,,,,,,
-C029,P076,2026-12-20,steel,US square and round steel tube,bottleneck,,,,,,,
-C030,P076,2026-12-20,steel,US square and round steel tube,none_listed,,,,,,,
+claim_id,part_id,claimed_on,industry,part,company,ticker,start_price,currency,price_date,index_start,index_date
+C001,P028,2026-12-20,electronics,zinc selenide optics for CO2 lasers,Sumitomo Electric,5802.T,1520,JPY,2026-12-18,195.71,2026-12-18
+C002,P036,2026-12-20,electronics,ceramic housings for crystal timing parts,Sanhuan (Chaozhou Three-Circle),6951.HK,57.40,HKD,2026-12-18,195.71,2026-12-18
+C003,P042,2026-12-20,defence,image intensifier tubes for night vision,Exosens,EXENS.PA,65.60,EUR,2026-12-18,195.71,2026-12-18
+C004,P049,2026-12-20,defence,infrared lenses for drones and missiles,LightPath Technologies,LPTH,7.27,USD,2026-12-18,195.71,2026-12-18
+C005,P053,2026-12-20,defence,rocket motor nozzles,,,,,,,
+C006,P057,2026-12-20,defence,ball screws for missile steering,,,,,,,
+C007,P058,2026-12-20,defence,special heat-resistant steel for ball screws,,,,,,,
+C008,P060,2026-12-20,defence,thermal batteries for missiles,,,,,,,
+C009,P061,2026-12-20,defence,small jet engines for strike drones,,,,,,,
+C010,P064,2026-12-20,defence,samarium cobalt magnets,,,,,,,
+C011,P065,2026-12-20,defence,155 mm gun barrels,,,,,,,
+C012,P066,2026-12-20,defence,"castings, forgings and special fasteners for defence",,,,,,,
+C013,P070,2026-12-20,steel,large steel beams for US buildings,Yamato Kogyo,5444.T,11170,JPY,2026-12-18,195.71,2026-12-18
+C014,P074,2026-12-20,steel,"US steel plate, 1/4 inch",,,,,,,
+C015,P076,2026-12-20,steel,US square and round steel tube,,,,,,,

@@ -7,7 +7,7 @@ Once a month, takes no input. The check only writes numbers and codes into table
 | File | One row per | Written by |
 |---|---|---|
 | `parts.csv` | part a run looked at, with its decision | each run |
-| `claims.csv` | claim; each bottleneck part gives two rows: `bottleneck`, and `pick` (a company) or `none_listed` | each run |
+| `claims.csv` | part we call a bottleneck; company filled = we say it lives from the part, empty = no listed company does | each run |
 | `verdicts.csv` | claim and monthly check | the check |
 | `misses.csv` | new big shortage | the check |
 
@@ -24,18 +24,18 @@ Open or date-check each article. Not counted: blogs, stock tips, market research
 # Part A: our claims
 For every row of `claims.csv`, add one row to `verdicts.csv` (checked_on, claim_id, then only the columns below):
 
-- **`bottleneck`**: search <part> shortage Reuters Bloomberg Nikkei, also in the language that fits (Chinese, Japanese, Korean, German).
+- **Bottleneck, every row**: search <part> shortage Reuters Bloomberg Nikkei, also in the language that fits (Chinese, Japanese, Korean, German).
   `sites_after` = number of sites with articles dated after `claimed_on`; `sites_before` = number before it; `links`.
-  Skip the claim once score.py shows it final (right, known_before, not_confirmed).
-- **`pick`**: `price` (closing price, adjusted for splits), `currency`, and `index_price` = the MSCI World ETF URTH in USD, same day.
-- **`none_listed`**: only once its bottleneck is right. Read the counted articles for who makes the part:
+  Skip this search once score.py shows it final (right, known_before, not_confirmed).
+- **Company filled**: `price` (closing price, adjusted for splits), `currency`, and `index_price` = the MSCI World ETF URTH in USD, same day.
+- **Company empty**: only once its bottleneck is right. Read the counted articles for who makes the part:
   `maker`, `maker_ticker`, `maker_listed` (`yes` = listed on `claimed_on`, `later` = listed after it, `no`),
   `maker_share_pct` = the part's share of the maker's sales in %. Unknown: leave empty, never guess.
   Several makers: one row each.
 
 score.py decides: bottleneck `right` (3+ after), `known_before` (3+ before), `not_confirmed` (under 3 after 12 months), else `open`.
-none_listed `wrong` (listed, part 50 %+), `new_listing`, `held` (not listed or under 50 %), `unclear`, `open`, or `not_tested` while the bottleneck isn't right.
-pick: share price change against URTH since the start (currencies not converted).
+no company: `wrong` (listed, part 50 %+), `new_listing`, `held` (not listed or under 50 %), `unclear`, `open`, or `not_tested` while the bottleneck isn't right.
+company: share price change against URTH since the start (currencies not converted).
 
 # Part B: what did we miss?
 1. Search: shortage bottleneck supply <month year> Reuters Bloomberg Financial Times; then the same once per industry in `parts.csv`.
