@@ -7,8 +7,6 @@ Usage
   python screener.py reject TICKER [why] # never show this company again
   python screener.py unreject TICKER     # undo a rejection
   python screener.py rejected            # list rejected companies
-  python screener.py recheck TICKER      # send a checked company back to the elimination check
-                                         # (e.g. after a takeover, merger or new CEO)
 
 Data: Yahoo Finance via the free `yfinance` library (about 4 years of annual figures);
 US companies are judged again on up to 10 years from their own SEC filings.
@@ -44,8 +42,7 @@ US_EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
 PRE_MIN_RETURN_ON_EQUITY = 10      # % return on equity, last 12 months
 PRE_MIN_MARKET_CAP = 50e6          # skip tiny shells (Yahoo's units, roughly USD)
 
-# Step 2: the real test, on several years of annual reports. Deliberately loose: the
-# elimination check (AI reading the reports) does the fine sorting afterwards.
+# Step 2: the real test, on several years of annual reports.
 MIN_YEARS = 3                      # need at least this many annual reports
 MIN_RETURN_AVG = 0.12              # average return on equity (Buffett's main test)
 MIN_RETURN_WORST = 0.08            # ...and no year below this
@@ -89,17 +86,12 @@ if "PUT YOUR" in SEC_USER_AGENT:      # not set here: use the one in fetch_repor
     except Exception:
         pass
 SEC_DIFF_LIMIT = 0.10              # mark the company when Yahoo and the SEC differ by more than 10 %
-RECHECK_YEARS = 3                  # a company that survived the elimination check is
-                                   # checked again after this many years
-NOT_PROVEN_RECHECK_YEARS = 1       # "not proven" (too little material to clear it): try again
-                                   # after a year, when a new annual report is out
 
 HERE = Path(__file__).resolve().parent
 REJECTED = HERE / "data" / "rejected.csv"
 SEEN = HERE / "data" / "seen.json"
 CACHE = HERE / "data" / "cache"
 REPORTS = HERE / "screens"
-VERDICTS = HERE / "elimination" / "verdicts.csv"   # results of the AI elimination check
 
 
 # ------------------------------------------------------------ small helpers ---
@@ -116,38 +108,6 @@ def save_rejected(rows):
         w.writeheader()
         for r in sorted(rows.values(), key=lambda r: r["ticker"]):
             w.writerow({k: r.get(k, "") for k in ["ticker", "name", "date", "reason", "key"]})
-
-
-def load_verdicts():
-    """Results of the AI elimination check: elimination/verdicts.csv (one row per check)."""
-    if not VERDICTS.exists():
-        return []
-    with VERDICTS.open(newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
-
-
-def register_status(symbol, name, verdicts):
-    """ELIMINATED (never show again), SURVIVED (checked recently, no need to check again),
-    NOT PROVEN (too little material to clear it; tried again after a year)
-    or TO CHECK (never checked, an old-method pass, sent back with `recheck`, or the check is old).
-    Matches by ticker or by company name, so other listings of the same company count too."""
-    key = name_key(name)
-    rows = [v for v in verdicts
-            if v.get("ticker", "").upper() == symbol.upper()
-            or (key and name_key(v.get("name")) == key)]
-    if not rows:
-        return "TO CHECK", None
-    # latest check wins; on the same day, the row written later wins
-    last = max(enumerate(rows), key=lambda iv: (iv[1].get("checked", ""), iv[0]))[1]
-    verdict = last.get("verdict", "").upper()
-    if verdict.startswith("ELIMINATED"):
-        return "ELIMINATED", last
-    age = (dt.date.today() - dt.date.fromisoformat(last["checked"])).days / 365.25
-    if verdict == "SURVIVED" and age < RECHECK_YEARS:
-        return "SURVIVED", last
-    if verdict == "NOT PROVEN" and age < NOT_PROVEN_RECHECK_YEARS:
-        return "NOT PROVEN", last
-    return "TO CHECK", last   # old-method pass, RECHECK, or old check
 
 
 def row(df, *names):
@@ -778,42 +738,28 @@ def in_words(m):
     return s[0].upper() + s[1:] + "."
 
 
-def _status_cell(r, fail):
-    v = r["verdict_row"] or {}
-    memo = v.get("memo", "")
-    link = f' <a href="../{html.escape(memo)}">memo</a>' if memo else ""
-    reason = html.escape(v.get("reason", ""))
-    if r["status"] == "ELIMINATED":
-        tests = v.get("eliminating_tests", "")
-        return (f'<b>Eliminated</b> {html.escape(v.get("checked", ""))}'
-                f'{" (Test " + html.escape(tests) + ")" if tests else ""}{link}<br><small>{reason}</small>')
+def _long_history_cell(fail):
     if fail:
-        return f'<b>Fails on {r["m10"]["years"]} years</b><br><small>{html.escape(", ".join(fail))}</small>'
-    if r["status"] == "SURVIVED":
-        return f'<b>Survived</b> {html.escape(v.get("checked", ""))}{link}<br><small>{reason}</small>'
-    if r["status"] == "NOT PROVEN":
-        return f'<b>Not proven</b> {html.escape(v.get("checked", ""))}{link}<br><small>{reason}</small>'
-    old = f'<br><small>last check: {html.escape(v.get("verdict", ""))} {html.escape(v.get("checked", ""))}</small>' if v else ""
-    return "To check" + old
+        return '<b>Fails</b><br><small>' + html.escape(", ".join(fail)) + '</small>'
+    return "Passes"
 
 
 def write_overview(rows, years, market, stats):
     """One ranked page. years = "4" (Yahoo's figures) or "10" (SEC history, US only).
-    Order: companies still in the race by average return, then (10 years) those failing on the
-    longer history, then the companies eliminated by the AI check."""
+    Order: by average return; on the 10-year page, the companies failing on the longer history come last."""
     REPORTS.mkdir(exist_ok=True)
     day = dt.date.today().isoformat()
     path = REPORTS / f"screen_{market}_{day}_{years}y.html"
     long_ = years == "10"
     fig = (lambda r: r["m10"]) if long_ else (lambda r: r["m"])
     fail = (lambda r: r["fail10"]) if long_ else (lambda r: [])
-    group = lambda r: 2 if r["status"] == "ELIMINATED" else 1 if fail(r) else 0
+    group = lambda r: 1 if fail(r) else 0
     rows = sorted(rows, key=lambda r: (group(r), -fig(r)["return_avg"]))
 
     def num(v, pct=True, digits=1):          # (text, sort value)
         return (fmt(v, pct, digits), "" if v is None else f"{v:.6f}")
 
-    head = ["#", "Status", "Ticker", "Company", "Country", "Industry", "Years", "Return avg",
+    head = ["#", *(["10 years"] if long_ else []), "Ticker", "Company", "Country", "Industry", "Years", "Return avg",
             "Return each year (oldest → newest)", "Worst year", "Op. margin", "FCF / profit",
             "Capex / op. cash", "Debt (yrs of FCF)", "Shares / yr", "Sales / yr", "FCF yield",
             "In words", "Check"]
@@ -829,7 +775,7 @@ def write_overview(rows, years, market, stats):
         each = " · ".join(f"{x * 100:.0f}" for x in m["returns"])
         cells = [
             (str(rank) if g == 0 else "–", str(rank) if g == 0 else "99999"),
-            (_status_cell(r, fail(r)), str(g)),
+            *([(_long_history_cell(fail(r)), str(g))] if long_ else []),
             (f'<a href="https://finance.yahoo.com/quote/{html.escape(r["symbol"])}">{html.escape(r["symbol"])}</a>'
              + (' <span class="new">NEW</span>' if r["new"] else ""), r["symbol"]),
             (f'<b>{html.escape(r["name"])}</b><br><small title="{html.escape(r["summary"])}">'
@@ -847,14 +793,19 @@ def write_overview(rows, years, market, stats):
             (f'<span class="chk">{html.escape(r["check"])}</span>', r["check"]),
         ]
         cls = ' class="out"' if g else ""
-        trs.append(f"<tr{cls}>" + "".join(f'<td data-v="{html.escape(v)}">{t}</td>' for t, v in cells) + "</tr>")
+        off = 1 if long_ else 0
+        left = {1 + off: "l", 2 + off: "l co", 3 + off: "l", 4 + off: "l", 16 + off: "l w", 17 + off: "l"}
+        if long_:
+            left[1] = "l"
+        trs.append(f"<tr{cls}>" + "".join(
+            f'<td{" class=" + chr(34) + left[i] + chr(34) if i in left else ""} data-v="{html.escape(v)}">{t}</td>'
+            for i, (t, v) in enumerate(cells)) + "</tr>")
     what = ("Yahoo's annual figures (about 4 years), all markets" if not long_ else
             "the companies' own SEC filings (up to 10 years), US companies only. Debt is from Yahoo's latest balance sheet")
     page = f"""<!doctype html><meta charset="utf-8"><title>Screen {years} years {day}</title>
 <style>body{{font:13px system-ui,sans-serif;margin:24px;color:#222}}
 table{{border-collapse:collapse}}td,th{{padding:4px 7px;border-bottom:1px solid #ddd;vertical-align:top;text-align:right}}
-td:nth-child(2),td:nth-child(3),td:nth-child(4),td:nth-child(5),td:nth-child(6),td:nth-child(18),td:nth-child(19){{text-align:left}}
-td:nth-child(4){{min-width:260px}}td:nth-child(18){{min-width:300px}}td:nth-child(2){{min-width:170px}}
+td.l{{text-align:left}}td.co{{min-width:260px}}td.w{{min-width:300px}}
 th{{background:#f4f4f4;position:sticky;top:0;cursor:pointer;text-align:left}}th:hover{{background:#e6e6e6}}
 small{{color:#666}}.new{{color:#c60;font-weight:600}}.chk{{color:#b00}}tr.out td{{color:#999}}tr.out a{{color:#99a}}
 p{{color:#555;max-width:1000px}}</style>
@@ -862,8 +813,7 @@ p{{color:#555;max-width:1000px}}</style>
 <p>{stats}.</p>
 <p>Figures from {what}. Ranked by average return; click a column header to sort by it.
 "(ROC)" = return on capital, shown because buybacks have shrunk the equity. Hover a description for more.
-At the end, greyed out: {"companies that pass on 4 years but fail on the longer history, then " if long_ else ""}companies
-eliminated by the AI check. "Check": figures to verify before trusting them.</p>
+{"At the end, greyed out: companies that pass on 4 years but fail on the longer history. " if long_ else ""}"Check": figures to verify before trusting them.</p>
 <table><thead><tr>{''.join(f'<th>{h}</th>' for h in head)}</tr></thead><tbody>{''.join(trs)}</tbody></table>
 <script>
 document.querySelectorAll("th").forEach((th, col) => th.addEventListener("click", () => {{
@@ -883,11 +833,11 @@ document.querySelectorAll("th").forEach((th, col) => th.addEventListener("click"
     keys = [k for k in (list(fig(rows[0])) if rows else []) if k != "returns"]
     with path.with_suffix(".csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["status", "fails_on_long_history", "new", "ticker", "name", "country", "industry",
+        w.writerow(["fails_on_long_history", "new", "ticker", "name", "country", "industry",
                     *keys, "returns_each_year", "fcf_yield", "check"])
         for r in rows:
             m = fig(r)
-            w.writerow([r["status"], "; ".join(fail(r)), r["new"], r["symbol"], r["name"], r["country"],
+            w.writerow(["; ".join(fail(r)), r["new"], r["symbol"], r["name"], r["country"],
                         r["industry"], *[m.get(k) for k in keys],
                         " ".join(f"{x:.4f}" for x in m["returns"]),
                         r.get("fcf_yield10") if long_ else r["fcf_yield"], r["check"]])
@@ -910,8 +860,7 @@ def run(market):
     print(f"  {len(pool)} companies (duplicate listings and the {len(rejected)} you rejected removed)")
 
     print("Step 2: checking several years of annual reports (first run is slow, then cached) ...")
-    verdicts = load_verdicts()
-    passed, checked, errors, eliminated = {}, 0, 0, 0
+    passed, checked, errors = {}, 0, 0
     data = {s: cached(s) for s in pool}
     todo = [s for s, c in data.items() if c is None]
     print(f"  {len(pool) - len(todo)} from the local cache, {len(todo)} to download")
@@ -947,9 +896,8 @@ def run(market):
         mcap = market_cap_in(q, c["financial_currency"])
         fy = (m["fcf_last"] / mcap) if (mcap and m["fcf_last"] is not None) else None
         name = q.get("longName") or q.get("shortName") or sym
-        status, vrow = register_status(sym, name, verdicts)
         r = {
-            "symbol": sym, "name": name, "status": status, "verdict_row": vrow,
+            "symbol": sym, "name": name,
             "country": c["country"], "industry": c["industry"], "summary": c["summary"],
             "m": m, "fcf_yield": fy, "new": sym not in seen, "liq": liquidity(q),
             "check": "check figures: return above 100 %" if m["return_avg"] > CHECK_FIGURES_ABOVE else "",
@@ -965,7 +913,6 @@ def run(market):
     passed = list(passed.values())
     sec_long_history(passed)
     sec_check(passed)
-    eliminated = sum(1 for r in passed if r["status"] == "ELIMINATED")
 
     today = dt.date.today().isoformat()
     for r in passed:
@@ -973,8 +920,7 @@ def run(market):
     SEEN.write_text(json.dumps(seen, indent=1))
 
     long_ = [r for r in passed if r.get("m10")]
-    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed)} passed the numbers on Yahoo's figures "
-             f"({eliminated} of them already eliminated by the AI check, listed at the end); "
+    stats = (f"{len(pool)} candidates, {checked} checked, {len(passed)} passed the numbers on Yahoo's figures; "
              f"{errors} skipped (data errors)")
     p4 = write_overview(passed, "4", market, stats)
     p10 = write_overview(long_, "10", market,
@@ -1011,20 +957,6 @@ def main(argv):
         rows = load_rejected()
         print("removed" if rows.pop(argv[2].upper(), None) else "not in list")
         save_rejected(rows)
-    elif cmd == "recheck" and len(argv) >= 3:
-        t = argv[2].upper()
-        rows = load_verdicts()
-        match = [v for v in rows if v.get("ticker", "").upper() == t]
-        if not match:
-            print(f"{t} is not in {VERDICTS.name}; it will be checked anyway."); return
-        last = max(match, key=lambda v: v.get("checked", ""))
-        new = {k: "" for k in rows[0]}
-        new.update(ticker=t, name=last.get("name", ""), country=last.get("country", ""),
-                   checked=dt.date.today().isoformat(), verdict="RECHECK",
-                   reason="sent back for a new check: " + " ".join(argv[3:]))
-        with VERDICTS.open("a", newline="", encoding="utf-8") as f:
-            csv.DictWriter(f, fieldnames=list(rows[0])).writerow(new)
-        print(f"{t} will be on the 'to check' list next run.")
     elif cmd == "rejected":
         for r in load_rejected().values():
             print(f"{r['ticker']:<12} {r['date']}  {r['reason']}")

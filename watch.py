@@ -15,8 +15,8 @@ The numbers decide, the language model only advises
   screens/watch_<date>.html  all watched companies with price, buy price and fair value
 
 Which companies
-  Every company in the newest screen (screens/screen_all_<date>_4y.csv) that the AI check has
-  not eliminated, plus the ones you added; minus the ones you removed (data/watchlist.csv).
+  Every company in the newest screen (screens/screen_all_<date>_4y.csv), plus the ones you added;
+  minus the ones you removed (data/watchlist.csv).
 
 What a company is worth (no forecasts, only what it has earned in cash)
   1. Average free cash flow over the years we have: up to 10 for US companies (SEC),
@@ -92,7 +92,7 @@ def watchlist():
     if f:
         with f.open(newline="", encoding="utf-8") as fh:
             for r in csv.DictReader(fh):
-                if (r["status"] != "ELIMINATED" and r.get("country") not in S.EXCLUDED_COUNTRIES
+                if (r.get("status") != "ELIMINATED" and r.get("country") not in S.EXCLUDED_COUNTRIES
                         and not r["ticker"].upper().endswith(S.EXCLUDED_SUFFIXES)):
                     out[r["ticker"].upper()] = r
     for t, r in load_manual().items():

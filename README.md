@@ -55,7 +55,7 @@ Needs Claude Code installed and signed in (`claude`, then `/login`).
     run_deep_check.cmd       double-click: the watch with 20 new business checks
     screens/                 results: screener overviews, watch pages, buy_list.html
     elimination/deep/        Claude's answers (<TICKER>.md) and their register (checks.csv)
-    elimination/verdicts.csv the old elimination check's verdicts (eliminated companies stay hidden)
+    elimination/verdicts.csv the old elimination check's verdicts (no longer read by any program)
     data/                    the screener's own files: cache, your rejections, your watch additions
     validation/              old blind tests of the elimination method
 
@@ -76,8 +76,7 @@ name and e-mail in `SEC_USER_AGENT` (in `screener.py` or `fetch_reports.py`; one
 The first run downloads the SEC history of each US candidate once (a few minutes); after that it is
 kept in `data/cache/` until the company's next 10-K is due.
 
-The numbers are deliberately loose. The AI elimination check (see `elimination/method/elimination_prompt.md`) does the
-fine sorting afterwards, so the screener only needs to throw out what clearly isn't a good business.
+The numbers are deliberately loose: the screener only throws out what clearly isn't a good business.
 
 | Test | Default | Why |
 |---|---|---|
@@ -105,8 +104,6 @@ filing and marks differences above 10 %. For that, put your name and e-mail into
 at the top of `screener.py` (the SEC requires it; without it this comparison is skipped).
 There is no free equivalent for Europe.
 
-The screener judges the figures; the elimination check judges only the language.
-
 Banks, insurers and real estate are left out, because these returns mean little for them.
 
 
@@ -129,9 +126,8 @@ reason, so read the latest report and news before buying.
 ## The old elimination check (no longer used)
 
 Before the price watch, an AI agent read each company's annual report and judged its language
-(`elimination/method/`, `elimination/runs/`, `fetch_reports.py`). Its verdicts in `elimination/verdicts.csv`
-still hide companies it eliminated from the screener and the watch. `python screener.py recheck TICKER "reason"`
-sends a company back.
+(`elimination/method/`, `elimination/runs/`, `fetch_reports.py`). Its verdicts are kept in `elimination/verdicts.csv`,
+but no program reads them any more: the screener and the watch show every company that passes the numbers.
 
 ## Limits
 - Free Yahoo data covers only about 4 years of annual reports outside the US, and is sometimes
