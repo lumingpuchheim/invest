@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Deep check: asks Claude one open question about a company, the way you would ask it yourself:
-"Check <company> like Buffett. Is it a good company, or is the price good?"
+"Check <company> like Buffett. Is it a good company?" (the price is the screener's job)
 Nothing is handed over and nothing is ruled out: the model searches as it sees fit. Only the last
 line of its answer has a fixed form (verdict, the shareholders' own spare cash, a reason), so the
 watch can sort the companies and correct the buy price.
@@ -162,7 +162,7 @@ def brief(ticker, f):
     """Your question, as you would type it in the chat."""
     country = f.get("country")
     return (f"Check the company {common_name(f['name'])}{' (' + country + ')' if country else ''} like Buffett. "
-            f"Is it a good company, or is the price good?\n")
+            f"Is it a good company?\n")
 
 
 def system_prompt(f):
@@ -176,7 +176,7 @@ analyst would talk to a friend. Be concise.
 
 After your answer, add one line of JSON in exactly this form, so a program can read it:
 {{"verdict": "<PASS, FAIL or UNSURE>", "own_spare_cash": <number>, "reason": "<text>"}}
-- verdict: judge the business only, not the price (the price is checked separately).
+- verdict: judge the business only. Leave the share price out of your answer: a program checks it.
   "PASS" if Buffett would want to own this business, whatever its price; "FAIL" if not (a cheap
   but ordinary business is "FAIL"); "UNSURE" if you cannot tell.
 - own_spare_cash: the shareholders' own cash minus all debt, in {cur} (the currency of its annual
